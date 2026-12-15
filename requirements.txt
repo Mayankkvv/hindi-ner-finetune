@@ -1,0 +1,8 @@
+datasets
+pandas
+numpy
+tqdm
+matplotlib
+huggingface_hub
+transformers
+sentencepiece

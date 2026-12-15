@@ -1,0 +1,25 @@
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets: NEVER commit tokens
+.env
+*.token
+
+# Local data and model weights (these go on the Hugging Face Hub, not GitHub)
+data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+wandb/
+runs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
