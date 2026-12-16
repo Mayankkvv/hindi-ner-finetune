@@ -109,3 +109,23 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Slip in my own work worth recording: the first version of score_run contained a tangled
   expression for the type-ignoring diagnostic; it was replaced by a helper (untyped_overall)
   before any numbers were produced. Tests and sanity checks were run on the corrected file only.
+
+  
+## Step 7: Candidate models and Hindi tokenizer efficiency (src/model_candidates.py -> outputs/model_candidates.json)
+- Measured on a fixed random sample of 2,000 TRAIN sentences (seed 0, mean 22.2 words);
+  the test split was not used for model selection.
+- Tokens per Hindi sentence (mean / p95), tokens per word, chars per token, answer-JSON tokens:
+  Gemma-3-1b-it 28.3 / 61, 1.28, 3.87, 36.3 | Qwen3.5-0.8B 46.2 / 99, 2.08, 2.37, 41.9 |
+  Qwen2.5-1.5B-Instruct 99.6 / 212, 4.49, 1.10, 52.1 | Qwen3-1.7B identical to Qwen2.5 (same tokenizer).
+- Sentence + answer tokens per example: Gemma 64.6, Qwen3.5 88.1, Qwen2.5 151.7 (2.35x Gemma).
+  Answer tokens (generated one at a time): Gemma 36.3, Qwen2.5 52.1 (1.44x).
+- Hub total parameters: Qwen2.5-1.5B 1.544B, Qwen3-1.7B 2.032B (model card says 1.7B), Qwen3.5-0.8B
+  0.873B, Gemma-3-1b-it 1.000B, Llama-3.2-1B-Instruct 1.236B. Qwen3-1.7B dropped: the card says 1.7B but the
+  Hub count exceeds 2B, and its tokenizer has no advantage over Qwen2.5.
+- Round-trip decode(encode(text)) == text: Gemma 100%, all Qwen tokenizers 99.80% (4 of 2,000).
+  Hypothesis (unverified): Qwen tokenizers NFC-normalise. To check on the data in the cleaning step.
+- Llama-3.2-1B-Instruct: HTTP 403, licence acceptance not granted at the time of the run. Not measured.
+- Gemma 3 precision risk: reported to overflow in float16 on GPUs without bfloat16 (T4); to test on the GPU.
+- Local machine has no PyTorch (warning is harmless); training runs on Colab/Kaggle.
+- Provisional shortlist for the T4 feasibility probe: Gemma-3-1b-it, Qwen3.5-0.8B, Qwen2.5-1.5B-Instruct.
+  Final model decision pending the probe.

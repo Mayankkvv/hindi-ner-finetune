@@ -14,4 +14,8 @@
   I ran, reviewed and can explain all code in this repo.
 
 ## Libraries, tutorials, notebooks, papers
-- (add each one here as you use it)
+- Model cards read for candidate selection: Qwen/Qwen2.5-1.5B-Instruct, Qwen/Qwen3-1.7B, Qwen/Qwen3.5-0.8B,
+  google/gemma-3-1b-it, meta-llama/Llama-3.2-1B-Instruct (all on huggingface.co)
+- Unsloth, "Gemma 3: How to Run & Fine-tune" (float16 overflow of Gemma 3 on T4-class GPUs):
+  https://docs.unsloth.ai/basics/gemma-3-how-to-run-and-fine-tune
+- Qwen3.5 requirements (transformers >= 5.2.0): NVIDIA Megatron Bridge Qwen 3.5 docs
