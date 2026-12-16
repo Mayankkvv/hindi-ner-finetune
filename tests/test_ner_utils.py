@@ -60,3 +60,22 @@ def test_json_format_matches_spec():
 
 def test_empty_target_format():
     assert dumps(to_target([])) == '{"entities": []}'
+
+
+
+def test_nfc_composes_base_plus_nukta():
+    assert clean_token("\u0928\u093c") == "\u0929"  # न + nukta -> ऩ
+    assert clean_token("\u0930\u093c") == "\u0931"  # र + nukta -> ऱ
+
+
+def test_nfc_reorders_nukta_before_virama():
+    assert clean_token("\u092b\u094d\u093c\u092b") == "\u092b\u093c\u094d\u092b"
+
+
+def test_nfc_decomposes_composition_exclusions():
+    assert clean_token("\u0958") == "\u0915\u093c"  # क़ (U+0958) is excluded from recomposition
+
+
+def test_clean_token_is_idempotent():
+    for s in ["\u200e\u0928\u093c ", "\u092b\u094d\u093c\u092b", "मोदी", "x\u200f"]:
+        assert clean_token(clean_token(s)) == clean_token(s)

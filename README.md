@@ -27,9 +27,11 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 ## 2. Data decisions
 
 ### Entity definition (implemented in `src/ner_utils.py`, covered by `tests/test_ner_utils.py`)
-1. **Token cleaning:** remove U+200E, U+200F, U+2061, U+202A (the only invisible characters found in the
-   raw data) and strip edge whitespace. ZWNJ/ZWJ are kept (legitimate in Devanagari). Tokens that
-   become empty are dropped together with their tags. Applied identically to train, val and test.
+1. **Token cleaning:** remove U+200E, U+200F, U+2061, U+202A (the only invisible characters found in raw data),
+   normalise to Unicode NFC, and strip edge whitespace. NFC only rewrites canonically equivalent text. It changes
+   940 of 22.0M train tokens (908 rows) and 26 val tokens, and **0 test tokens**, so the test gold is identical to
+   the raw data. ZWNJ/ZWJ are kept (legitimate in Devanagari). Tokens that become empty are dropped together with
+   their tags. Applied identically to train, val and test.
 2. **Sentence text** = cleaned tokens joined by a single space.
 3. **Entity text** = the entity's tokens joined by a single space (always a substring of the sentence).
 4. **BIO decoding (lenient):** an `I-X` continues the current entity only if that entity has type X,

@@ -4,6 +4,7 @@ The rules here are documented in the README ("Data decisions").
 """
 import json
 import re
+import unicodedata
 from typing import Iterator
 
 ENTITY_TYPES = ("PER", "ORG", "LOC")
@@ -16,9 +17,8 @@ INVISIBLE = re.compile("[\u200e\u200f\u2061\u202a]")
 
 
 def clean_token(token: str) -> str:
-    """Rule 1: drop the four invisible characters, then strip edge whitespace."""
-    return INVISIBLE.sub("", token).strip()
-
+    """Rule 1: drop the four invisible characters, normalise to Unicode NFC, strip edge whitespace."""
+    return unicodedata.normalize("NFC", INVISIBLE.sub("", token)).strip()
 
 def clean_row(words: list, tags: list) -> tuple:
     """Rules 1-2: clean every token; drop tokens that become empty (with their tags)."""

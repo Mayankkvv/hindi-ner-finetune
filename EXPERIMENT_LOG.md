@@ -129,3 +129,26 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Local machine has no PyTorch (warning is harmless); training runs on Colab/Kaggle.
 - Provisional shortlist for the T4 feasibility probe: Gemma-3-1b-it, Qwen3.5-0.8B, Qwen2.5-1.5B-Instruct.
   Final model decision pending the probe.
+
+
+## Step 8: Llama added; Unicode normalisation audit (src/check_normalisation.py -> outputs/normalisation_check.json)
+- Llama-3.2-1B-Instruct access granted. Hub total 1.236B params, licence llama3.2.
+- Final tokenizer table on the same 2,000 train sentences (before the NFC rule): tokens per sentence mean/p95,
+  tokens per word, chars per token, answer-JSON tokens, round-trip:
+  Gemma 28.3/61, 1.28, 3.87, 36.3, 100% | Qwen3.5-0.8B 46.2/99, 2.08, 2.37, 41.9, 99.80% |
+  Llama-3.2-1B 57.6/121, 2.59, 1.91, 43.0, 100% | Qwen2.5-1.5B (= Qwen3) 99.6/212, 4.49, 1.10, 52.1, 99.80%.
+- Tokens + answer per example, relative to Gemma (64.6): Qwen3.5 1.36x, Llama 1.56x, Qwen2.5 2.35x.
+- Round-trip failures: all 4 of 2,000 for the Qwen tokenizers are exactly the NFC form of the original
+  (Llama 0, Gemma 0), so the Qwen tokenizers normalise internally.
+- What differs: base letter + nukta sequences that NFC merges (U+0928 U+093C -> U+0929, U+0930 U+093C -> U+0931,
+  U+0933 U+093C -> U+0934) and nukta/virama order (U+094D U+093C -> U+093C U+094D). My first guess (precomposed
+  U+0958..U+095F) was wrong about which letters, right about the cause. Examples look like a source-text error:
+  the nukta of ड़ placed after the following न in words such as छोड़ने, लड़ने, जुड़ने. NFC does not repair it.
+- Prevalence (tokens not in NFC): train 940 / 22,029,396 (0.0043%, 908 rows); val 26 / 304,282 (0.0085%, 24 rows);
+  test 0 / 19,893. Gold test entities not in NFC: 0 of 1,929.
+- Decision: NFC-normalise every token in all splits as part of token cleaning (rule 1 in src/ner_utils.py).
+  It does not change any test token; verified by an identical SHA-256 of data/processed/test_gold.jsonl before
+  and after (hash:07889DA1731A62CCA03D0D44582C2DB28E267E812535BA3BE9991CFE2D8A40EC) and an unchanged outputs/gold_stats.json.
+- After the rule: pytest 41 passed; re-run of model_candidates round-trip = 100% for all five tokenizers.
+- Model shortlist for the GPU feasibility probe: Llama-3.2-1B-Instruct, Gemma-3-1b-it, Qwen3.5-0.8B.
+  Fallback Qwen2.5-1.5B-Instruct. Dropped Qwen3-1.7B (Hub count 2.032B vs card 1.7B, no tokenizer advantage).

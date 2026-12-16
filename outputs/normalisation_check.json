@@ -1,0 +1,141 @@
+{
+  "part_a": {
+    "train": {
+      "tokens": 22029396,
+      "tokens_not_in_NFC": 940,
+      "rows_with_a_non_NFC_token": 908,
+      "characters_removed_by_NFC": {
+        "U+093C": 784,
+        "U+0928": 456,
+        "U+0930": 284,
+        "U+0308": 14,
+        "U+006F": 12,
+        "U+037E": 8,
+        "U+0933": 4,
+        "U+0653": 3,
+        "U+0075": 2,
+        "U+0301": 2
+      },
+      "examples": [
+        {
+          "row": 422,
+          "before": "U+0909 U+0928 U+093C U+094D U+0939 U+094B U+0902 U+0928 U+0947",
+          "after_NFC": "U+0909 U+0929 U+094D U+0939 U+094B U+0902 U+0928 U+0947"
+        },
+        {
+          "row": 2983,
+          "before": "U+091B U+094B U+0921 U+0928 U+093C U+0947",
+          "after_NFC": "U+091B U+094B U+0921 U+0929 U+0947"
+        },
+        {
+          "row": 3504,
+          "before": "U+0932 U+0921 U+0928 U+093C U+0947",
+          "after_NFC": "U+0932 U+0921 U+0929 U+0947"
+        }
+      ]
+    },
+    "val": {
+      "tokens": 304282,
+      "tokens_not_in_NFC": 26,
+      "rows_with_a_non_NFC_token": 24,
+      "characters_removed_by_NFC": {
+        "U+093C": 21,
+        "U+0928": 14,
+        "U+0930": 7
+      },
+      "examples": [
+        {
+          "row": 738,
+          "before": "U+091C U+0941 U+0921 U+0928 U+093C U+0947",
+          "after_NFC": "U+091C U+0941 U+0921 U+0929 U+0947"
+        },
+        {
+          "row": 1300,
+          "before": "U+091C U+094B U+0921 U+0928 U+093C U+0947",
+          "after_NFC": "U+091C U+094B U+0921 U+0929 U+0947"
+        },
+        {
+          "row": 1739,
+          "before": "U+0914 U+0930 U+093C",
+          "after_NFC": "U+0914 U+0931"
+        }
+      ]
+    },
+    "test": {
+      "tokens": 19893,
+      "tokens_not_in_NFC": 0,
+      "rows_with_a_non_NFC_token": 0,
+      "characters_removed_by_NFC": {},
+      "examples": []
+    },
+    "test_gold_entities": {
+      "entities": 1929,
+      "not_in_NFC": 0,
+      "rows_affected": 0
+    }
+  },
+  "part_b": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "failures": 4,
+      "failures_explained_by_NFC": 4,
+      "examples": [
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+0921 U+0928 U+093C U+0947",
+          "decoded_around_first_diff": "U+0921 U+0929 U+0947 U+0020"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+0020 U+0930 U+093C U+0916",
+          "decoded_around_first_diff": "U+0020 U+0931 U+0916 U+094B"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+094D U+0930 U+093C U+0947",
+          "decoded_around_first_diff": "U+094D U+0931 U+0947 U+0902"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+092B U+094D U+093C U+092B",
+          "decoded_around_first_diff": "U+092B U+093C U+094D U+092B"
+        }
+      ]
+    },
+    "Qwen/Qwen3.5-0.8B": {
+      "failures": 4,
+      "failures_explained_by_NFC": 4,
+      "examples": [
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+0921 U+0928 U+093C U+0947",
+          "decoded_around_first_diff": "U+0921 U+0929 U+0947 U+0020"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+0020 U+0930 U+093C U+0916",
+          "decoded_around_first_diff": "U+0020 U+0931 U+0916 U+094B"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+094D U+0930 U+093C U+0947",
+          "decoded_around_first_diff": "U+094D U+0931 U+0947 U+0902"
+        },
+        {
+          "decoded_equals_NFC_of_original": true,
+          "original_around_first_diff": "U+092B U+094D U+093C U+092B",
+          "decoded_around_first_diff": "U+092B U+093C U+094D U+092B"
+        }
+      ]
+    },
+    "meta-llama/Llama-3.2-1B-Instruct": {
+      "failures": 0,
+      "failures_explained_by_NFC": 0,
+      "examples": []
+    },
+    "google/gemma-3-1b-it": {
+      "failures": 0,
+      "failures_explained_by_NFC": 0,
+      "examples": []
+    }
+  }
+}
