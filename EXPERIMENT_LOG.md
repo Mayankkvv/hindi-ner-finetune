@@ -91,3 +91,21 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   count-aware (multiset) matching, each gold entity matched at most once.
 - The Windows console draws gaps inside some Hindi words and even inside English words
   next to Devanagari. The substring check above proves the data itself is clean.
+
+  
+## Step 6: Scorer (src/score.py, tests/test_score.py, src/sanity_check_scorer.py)
+- Built the scorer before any model run, so baseline and fine-tuned model use identical rules
+  (rules are written in the README under "Evaluation protocol").
+- Rules: strict JSON validity; invalid output = no entities for that row (recall pays, precision
+  unaffected); match = same type + same text after NFC/strip/whitespace-collapse; count-aware
+  duplicates; micro overall plus macro; percentile bootstrap CIs (2,000 resamples, seed 0);
+  paired bootstrap for baseline vs fine-tuned.
+- Unit tests: 37 passing in total (13 for ner_utils, 24 for the scorer).
+- Sanity check on the real gold file with fake predictions of known score:
+  perfect F1 1.0000 (CI [1.0, 1.0]); empty predictions F1 0.0000; garbage = 867 invalid, F1 0.0000;
+  half garbage = 433 invalid, P 1.0000, R 0.5132, F1 0.6783; relabelling every PER as ORG
+  gives F1 0.5905 (= 1,139 / 1,929 by hand), ORG precision 0.3992, PER recall 0.0000, and
+  type-ignoring F1 1.0000.
+- Slip in my own work worth recording: the first version of score_run contained a tangled
+  expression for the type-ignoring diagnostic; it was replaced by a helper (untyped_overall)
+  before any numbers were produced. Tests and sanity checks were run on the corrected file only.

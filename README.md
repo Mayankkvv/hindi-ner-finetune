@@ -9,8 +9,20 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 
 **Status:** work in progress
 
-## 1. Results
-_TBD_
+## 1. Results (keep _TBD_ for the table itself):
+### Evaluation protocol (`src/score.py`, covered by `tests/test_score.py`)
+- **Valid output:** a JSON object with exactly the key `entities`, a list of objects with exactly `text`
+  (non-empty string) and `type` (PER/ORG/LOC). Text around the JSON, markdown fences or extra keys = invalid.
+- **Invalid outputs** count as "no entities predicted" for that row (gold entities become misses, so
+  recall drops and precision is unaffected). The share of invalid outputs is reported with every run.
+- **Matching:** same type AND same text after Unicode NFC + strip + whitespace collapsing
+  (case-sensitive). A "strict" score without normalisation is reported alongside.
+- **Duplicates:** count-aware. Each gold entity can be matched once, so a gold entity occurring twice in
+  a sentence must be predicted twice (39 of 864 non-empty test rows contain a repeated entity).
+- **Overall** = micro average (pooled counts over PER/ORG/LOC); macro average reported too.
+  Zero denominators give 0.0. All 867 test rows are scored, including the 3 empty ones.
+- **Variance:** bootstrap over test rows (2,000 resamples, seed 0, percentile 95% intervals).
+  Baseline vs fine-tuned uses a paired bootstrap on identical resamples.
 
 ## 2. Data decisions
 
