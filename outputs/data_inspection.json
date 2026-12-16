@@ -1,0 +1,218 @@
+{
+  "splits": {
+    "train": {
+      "rows_read": 985787,
+      "valid_rows": 985787,
+      "rejected_rows": 0,
+      "rejection_reasons": {},
+      "unknown_tags_seen": {},
+      "keys_seen": {
+        "ner,words": 985787
+      },
+      "tag_counts": {
+        "O": 18099478,
+        "I-ORG": 825713,
+        "B-PER": 767003,
+        "B-LOC": 731183,
+        "I-PER": 712403,
+        "B-ORG": 686388,
+        "I-LOC": 207240
+      },
+      "entities_per_type": {
+        "PER": 767003,
+        "ORG": 686388,
+        "LOC": 731183
+      },
+      "rows_with_at_least_one_entity": 891437,
+      "share_rows_with_entity": 0.9043,
+      "rows_with_orphan_I_tag": 3825,
+      "orphan_I_tokens": 5513,
+      "rows_with_whitespace_inside_a_token": 0,
+      "tokens_with_whitespace_inside": 0,
+      "blank_tokens": 0,
+      "duplicate_rows_within_split": 22613,
+      "distinct_sentences": 963174,
+      "tokens_per_row": {
+        "mean": 22.35,
+        "median": 20,
+        "p95": 48,
+        "max": 100
+      }
+    },
+    "val": {
+      "rows_read": 13460,
+      "valid_rows": 13460,
+      "rejected_rows": 0,
+      "rejection_reasons": {},
+      "unknown_tags_seen": {},
+      "keys_seen": {
+        "ner,words": 13460
+      },
+      "tag_counts": {
+        "O": 249634,
+        "I-ORG": 11506,
+        "B-PER": 10549,
+        "B-LOC": 10209,
+        "I-PER": 9870,
+        "B-ORG": 9735,
+        "I-LOC": 2779
+      },
+      "entities_per_type": {
+        "PER": 10549,
+        "ORG": 9735,
+        "LOC": 10209
+      },
+      "rows_with_at_least_one_entity": 12173,
+      "share_rows_with_entity": 0.9044,
+      "rows_with_orphan_I_tag": 56,
+      "orphan_I_tokens": 74,
+      "rows_with_whitespace_inside_a_token": 0,
+      "tokens_with_whitespace_inside": 0,
+      "blank_tokens": 0,
+      "duplicate_rows_within_split": 5,
+      "distinct_sentences": 13455,
+      "tokens_per_row": {
+        "mean": 22.61,
+        "median": 20.0,
+        "p95": 48,
+        "max": 100
+      }
+    },
+    "test": {
+      "rows_read": 867,
+      "valid_rows": 864,
+      "rejected_rows": 3,
+      "rejection_reasons": {
+        "missing_or_empty_words_or_ner": 3
+      },
+      "unknown_tags_seen": {},
+      "keys_seen": {
+        "ner,words": 867
+      },
+      "tag_counts": {
+        "O": 16513,
+        "B-PER": 788,
+        "I-PER": 747,
+        "B-LOC": 613,
+        "B-ORG": 521,
+        "I-ORG": 512,
+        "I-LOC": 199
+      },
+      "entities_per_type": {
+        "PER": 788,
+        "ORG": 521,
+        "LOC": 613
+      },
+      "rows_with_at_least_one_entity": 743,
+      "share_rows_with_entity": 0.86,
+      "rows_with_orphan_I_tag": 7,
+      "orphan_I_tokens": 7,
+      "rows_with_whitespace_inside_a_token": 1,
+      "tokens_with_whitespace_inside": 2,
+      "blank_tokens": 0,
+      "duplicate_rows_within_split": 1,
+      "distinct_sentences": 863,
+      "tokens_per_row": {
+        "mean": 23.02,
+        "median": 21.0,
+        "p95": 49,
+        "max": 93
+      }
+    }
+  },
+  "overlap_exact": {
+    "train&val": 559,
+    "train&test": 16,
+    "val&test": 357
+  },
+  "top_entity_start_words": {
+    "train": {
+      "PER": [
+        "श्री",
+        "मोदी",
+        "नरेंद्र",
+        "राहुल",
+        "नरेन्द्र",
+        "अमित",
+        "प्रणब",
+        "संजय",
+        "मोहम्मद",
+        "राजनाथ",
+        "सलमान",
+        "अनिल"
+      ],
+      "ORG": [
+        "कांग्रेस",
+        "भारतीय",
+        "भाजपा",
+        "राष्ट्रीय",
+        "भारत",
+        "केंद्रीय",
+        "राज्य",
+        "बीजेपी",
+        "दिल्ली",
+        "केंद्र",
+        "सीबीआई",
+        "सुप्रीम"
+      ],
+      "LOC": [
+        "भारत",
+        "दिल्ली",
+        "पाकिस्तान",
+        "उत्तर",
+        "जम्मू",
+        "चीन",
+        "महाराष्ट्र",
+        "कश्मीर",
+        "मुंबई",
+        "अमेरिका",
+        "नई",
+        "पंजाब"
+      ]
+    },
+    "test": {
+      "PER": [
+        "राहुल",
+        "मोदी",
+        "अमित",
+        "प्रणब",
+        "अशोक",
+        "नीतीश",
+        "राकेश",
+        "अरुण",
+        "मनोज",
+        "पी",
+        "अनुराग",
+        "शाहरुख"
+      ],
+      "ORG": [
+        "भाजपा",
+        "कांग्रेस",
+        "सुप्रीम",
+        "भारतीय",
+        "बीजेपी",
+        "राष्ट्रीय",
+        "पंजाब",
+        "भारत",
+        "नेशनल",
+        "इनेलो",
+        "लोकसभा",
+        "दिल्ली"
+      ],
+      "LOC": [
+        "भारत",
+        "दिल्ली",
+        "जम्मू",
+        "पंजाब",
+        "अमेरिका",
+        "पाकिस्तान",
+        "हरियाणा",
+        "उत्तर",
+        "बिहार",
+        "गुजरात",
+        "महाराष्ट्र",
+        "कश्मीर"
+      ]
+    }
+  }
+}
