@@ -152,3 +152,33 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - After the rule: pytest 41 passed; re-run of model_candidates round-trip = 100% for all five tokenizers.
 - Model shortlist for the GPU feasibility probe: Llama-3.2-1B-Instruct, Gemma-3-1b-it, Qwen3.5-0.8B.
   Fallback Qwen2.5-1.5B-Instruct. Dropped Qwen3-1.7B (Hub count 2.032B vs card 1.7B, no tokenizer advantage).
+
+
+## Step 9: GPU feasibility probe on Colab (src/gpu_probe.py -> outputs/gpu_probe_Tesla_T4.json)
+- Environment: Colab free, Tesla T4 15.6 GB, compute capability 7.5 (no native bf16), Python 3.13,
+  torch 2.14.1+cu130, transformers 5.24.1, peft 0.22.0. Setup: fp16 autocast + GradScaler, LoRA r=16 on all
+  linear layers, batch 4, max length 384, 20 steps over 16 TRAIN sentences (the batches repeat, so the
+  falling losses are memorisation and say nothing about quality).
+- Largest fp16 activation (limit 65,504): Llama 409.5 (0.6%), Qwen3.5 74.7 (0.1%), Qwen2.5 7,476 (11.4%),
+  Gemma 61,024 (93.2%).
+- Skipped GradScaler steps: Llama 0, Qwen2.5 0, Gemma 2, Qwen3.5 7 (its first 7 losses repeat at steps 4-7
+  because no weight update happened; scale 65,536 -> 512). Non-finite losses: 0 for all four.
+- Training tokens/s: Llama 1,659.7 | Gemma 1,206.3 | Qwen2.5 1,170.8 | Qwen3.5 832.8.
+  Generation tokens/s (batch 8, un-tuned): Llama 235.0 | Gemma 109.3 | Qwen2.5 102.8 | Qwen3.5 63.1.
+  Peak training memory (GB): Llama 7.32 | Gemma 7.73 | Qwen2.5 11.16 | Qwen3.5 11.89.
+- Qwen3.5 fell back to slow reference code for the linear-attention layers (causal_conv1d and
+  flash-linear-attention not installed). Installing them is untested.
+- Estimated examples/s in training (train tokens/s divided by Step-7 tokens per example plus an assumed
+  30 prompt tokens): Llama ~12.7, Gemma ~12.8, Qwen3.5 ~7.1, Qwen2.5 ~6.4. Seconds per generated answer:
+  Llama 0.18, Gemma 0.33, Qwen2.5 0.51, Qwen3.5 0.66.
+- Un-tuned sample outputs are not baseline results: the probe prompt did not specify the output schema.
+- DECISION: base model = meta-llama/Llama-3.2-1B-Instruct, 1,235,814,400 parameters. Reasons: fp16 headroom
+  on a T4, fastest training and generation, 100% round-trip, 1.7x fewer tokens than Qwen2.5, Hindi listed
+  on the card, instruct variant allows a fair prompted baseline.
+- Rejected: Gemma-3-1b-it (93% of the fp16 limit, 2x slower generation), Qwen3.5-0.8B (slow fallback
+  kernels, 7 skipped steps, 11.9 GB), Qwen2.5-1.5B-Instruct (2.35x tokens per example, 11.2 GB),
+  Qwen3-1.7B (2.032B on the Hub, same tokenizer as Qwen2.5).
+- Licence obligations (Llama 3.2 Community License): "Built with Llama" on the README and model card; a copy
+  of the licence and a NOTICE file with the attribution sentence in the published adapter repo; the
+  published model name must begin with "Llama".
+- Estimated cost of one epoch: 10k rows ~13 min, 20k ~26 min, 40k ~52 min, 50k ~66 min (from a 20-step probe).

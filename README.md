@@ -7,6 +7,9 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 
 **Resume:** [PASTE YOUR RESUME LINK HERE](https://example.com)
 
+**Built with Llama.** This project fine-tunes `meta-llama/Llama-3.2-1B-Instruct` under the
+Llama 3.2 Community License.
+
 **Status:** work in progress
 
 ## 1. Results (keep _TBD_ for the table itself):
@@ -23,6 +26,25 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
   Zero denominators give 0.0. All 867 test rows are scored, including the 3 empty ones.
 - **Variance:** bootstrap over test rows (2,000 resamples, seed 0, percentile 95% intervals).
   Baseline vs fine-tuned uses a paired bootstrap on identical resamples.
+
+
+## Model choice
+**Base model:** `meta-llama/Llama-3.2-1B-Instruct`, 1,235,814,400 parameters counted on the loaded model(model card states: 1.23B).
+Licence: Llama 3.2 Community License (research use allowed).
+
+Candidates were compared on three things, in this order: fit with the GPU's numeric precision, Hindi
+tokenizer cost, and measured speed. All numbers are from a free Colab Tesla T4 (no bf16 support).
+
+| Model | Total params | Tokens per Hindi sentence | fp16 activation headroom used | Train tok/s | Generation tok/s |
+|---|---|---|---|---|---|
+| **Llama-3.2-1B-Instruct** | 1.236B | 57.6 | 0.6% | 1,660 | 235 |
+| Gemma-3-1b-it | 1.000B | 28.3 | 93.2% | 1,206 | 109 |
+| Qwen3.5-0.8B | 0.873B (0.752B text part) | 46.2 | 0.1% | 833 | 63 |
+| Qwen2.5-1.5B-Instruct | 1.544B | 99.6 | 11.4% | 1,171 | 103 |
+| Qwen3-1.7B | 2.032B | 99.6 | not run | not run | not run |
+
+Tokens per sentence were measured on 2,000 random TRAIN sentences (never on test). The instruct variant was chosen so that the zero-shot baseline can follow a format instruction.
+
 
 ## 2. Data decisions
 
@@ -44,7 +66,15 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 _More decisions are added as the cleaning rules are built._
 
 ## 3. What did not work
-_TBD (see EXPERIMENT_LOG.md)_
+- **Gemma-3-1b-it** has the cheapest Hindi tokens (28.3 per sentence) but used 93% of the fp16 range in a
+  single forward pass on a T4 and generated 2x slower than Llama.
+- **Qwen3.5-0.8B** fell back to slow reference kernels, needed 11.9 GB at batch 4 and skipped 7 of 20 optimiser
+  steps in fp16. Installing the optimised kernels was not tried.
+- **Qwen2.5-1.5B-Instruct** works but needs 2.35x the tokens per training example.
+- **Qwen3-1.7B** was dropped before any GPU run: 2.032B parameters on the Hub (card says 1.7B) and an
+  identical tokenizer to Qwen2.5.
+- The probe's un-tuned generations used a prompt without the output schema, so they are not baseline numbers.
+- Full details: EXPERIMENT_LOG.md.
 
 ## 4. Next steps (one more week / bigger GPU)
 _TBD_
