@@ -46,3 +46,30 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Hypothesis to quantify: the honorific "श्री" is the most frequent first word of PER entities
   in train but is not in test's top 12, so machine and human labels may differ on whether
   honorifics belong inside a name.
+
+  
+## Step 4: Audit of open questions (src/audit_open_questions.py -> outputs/data_audit.json)
+(Resolves the OPEN / TO CHECK items from Step 3.)
+- The "wide gap" in the token for जुर्माना: 8 code points, all Devanagari, no space. It was a
+  console display artifact. No fix needed.
+- Invisible characters: train 218 tokens (U+200E x234, U+200F x15, U+2061 x3, U+202A x1),
+  val 1 token (U+200E), test 0. Plan: strip exactly these four. U+200C/U+200D (ZWNJ/ZWJ) are
+  legitimate in Devanagari and none were found.
+- Test has 2 tokens with a trailing space (U+0020), both in the row at line index 224.
+  Scorer and sentence builder must strip token edges.
+- Empty test rows: line indices 156, 272, 331 (0-based). They always get {"entities": []}
+  and stay in predictions.jsonl (867 lines).
+- Repeated sentences inside a split: train 22,613, val 5, test 1. Conflicting labels among
+  them: 0 in every split. Dropping exact duplicates is safe.
+- Label agreement on shared sentences: train&val 559 shared, 559 identical (0 differ);
+  val&test 357 shared, 200 identical, 157 differ (44.0%, strict sentence-level count);
+  train&test 16 shared, 7 identical, 9 differ (too small to interpret).
+  Machine labels (val) are therefore not copies of the human test labels.
+- Honorifics in train (tag on the honorific token itself): श्री n=56,928: O 70.9%, B-PER 23.3%;
+  श्रीमती n=3,541: O 42.9%, B-PER 49.8%; डॉ n=11,435: O 95.1%, B-PER 0.7%.
+  The machine labels are inconsistent about whether an honorific is part of a name.
+  Share of PER entities that start with an honorific: train 2.0%, val 1.9%, test 0.4% (3 of 788).
+  Test has too few cases (श्री n=19) to base a rule on.
+- Principle for the report: I looked at test statistics for auditing and leak checks only.
+  Cleaning rules are justified by train/val evidence (and the annotation guidelines), never by
+  the effect on test scores.

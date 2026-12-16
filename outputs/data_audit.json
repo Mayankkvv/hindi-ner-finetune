@@ -1,0 +1,211 @@
+{
+  "q1_token": {
+    "token": "जुर्माना",
+    "length_in_characters": 8,
+    "codepoints": "U+091C U+0941 U+0930 U+094D U+092E U+093E U+0928 U+093E"
+  },
+  "splits": {
+    "train": {
+      "rows": 985787,
+      "invalid_rows": [],
+      "tokens_with_unusual_characters": 218,
+      "unusual_code_points": {
+        "U+200E": 234,
+        "U+200F": 15,
+        "U+2061": 3,
+        "U+202A": 1
+      },
+      "whitespace_token_examples": [],
+      "repeat_rows_inside_split": 22613,
+      "repeat_rows_with_conflicting_labels": 0,
+      "PER_entities": 767003,
+      "PER_entities_starting_with_honorific": 15309,
+      "share_PER_starting_with_honorific": 0.02,
+      "honorific_token_tags": {
+        "श्री": {
+          "O": 40333,
+          "B-PER": 13277,
+          "I-PER": 1517,
+          "I-ORG": 919,
+          "B-LOC": 427,
+          "B-ORG": 350,
+          "I-LOC": 105
+        },
+        "डॉ": {
+          "O": 10878,
+          "I-ORG": 231,
+          "I-PER": 123,
+          "B-PER": 82,
+          "B-LOC": 56,
+          "B-ORG": 45,
+          "I-LOC": 20
+        },
+        "श्रीमती": {
+          "B-PER": 1762,
+          "O": 1518,
+          "I-PER": 158,
+          "I-ORG": 83,
+          "B-ORG": 15,
+          "I-LOC": 3,
+          "B-LOC": 2
+        },
+        "सुश्री": {
+          "O": 1756,
+          "B-PER": 127,
+          "I-PER": 88,
+          "I-ORG": 35,
+          "B-ORG": 11,
+          "I-LOC": 4
+        },
+        "श्रीमान": {
+          "O": 139,
+          "B-PER": 35,
+          "I-PER": 14,
+          "I-ORG": 2,
+          "I-LOC": 1
+        },
+        "प्रो": {
+          "O": 973,
+          "B-PER": 26,
+          "I-ORG": 16,
+          "I-PER": 15,
+          "B-ORG": 12,
+          "B-LOC": 2,
+          "I-LOC": 1
+        }
+      }
+    },
+    "val": {
+      "rows": 13460,
+      "invalid_rows": [],
+      "tokens_with_unusual_characters": 1,
+      "unusual_code_points": {
+        "U+200E": 1
+      },
+      "whitespace_token_examples": [],
+      "repeat_rows_inside_split": 5,
+      "repeat_rows_with_conflicting_labels": 0,
+      "PER_entities": 10549,
+      "PER_entities_starting_with_honorific": 201,
+      "share_PER_starting_with_honorific": 0.0191,
+      "honorific_token_tags": {
+        "श्री": {
+          "O": 601,
+          "B-PER": 175,
+          "I-PER": 30,
+          "I-ORG": 11,
+          "B-ORG": 5,
+          "B-LOC": 5,
+          "I-LOC": 2
+        },
+        "प्रो": {
+          "O": 9,
+          "I-ORG": 1
+        },
+        "डॉ": {
+          "O": 134,
+          "I-ORG": 5,
+          "B-LOC": 3,
+          "I-PER": 3,
+          "I-LOC": 1,
+          "B-ORG": 1
+        },
+        "सुश्री": {
+          "O": 30,
+          "B-PER": 1
+        },
+        "श्रीमती": {
+          "B-PER": 25,
+          "O": 15,
+          "I-PER": 2,
+          "I-ORG": 1
+        },
+        "श्रीमान": {
+          "O": 2
+        }
+      }
+    },
+    "test": {
+      "rows": 867,
+      "invalid_rows": [
+        {
+          "line_index": 156,
+          "reason": "empty",
+          "raw_row": {
+            "words": [],
+            "ner": []
+          }
+        },
+        {
+          "line_index": 272,
+          "reason": "empty",
+          "raw_row": {
+            "words": [],
+            "ner": []
+          }
+        },
+        {
+          "line_index": 331,
+          "reason": "empty",
+          "raw_row": {
+            "words": [],
+            "ner": []
+          }
+        }
+      ],
+      "tokens_with_unusual_characters": 0,
+      "unusual_code_points": {},
+      "whitespace_token_examples": [
+        {
+          "line_index": 224,
+          "token": "मालिकों ",
+          "codepoints": "U+092E U+093E U+0932 U+093F U+0915 U+094B U+0902 U+0020"
+        },
+        {
+          "line_index": 224,
+          "token": "आरोपों ",
+          "codepoints": "U+0906 U+0930 U+094B U+092A U+094B U+0902 U+0020"
+        }
+      ],
+      "repeat_rows_inside_split": 1,
+      "repeat_rows_with_conflicting_labels": 0,
+      "PER_entities": 788,
+      "PER_entities_starting_with_honorific": 3,
+      "share_PER_starting_with_honorific": 0.0038,
+      "honorific_token_tags": {
+        "श्री": {
+          "O": 16,
+          "B-PER": 2,
+          "I-PER": 1
+        },
+        "प्रो": {
+          "I-ORG": 1
+        },
+        "डॉ": {
+          "O": 4,
+          "B-PER": 1
+        },
+        "श्रीमती": {
+          "O": 2
+        }
+      }
+    }
+  },
+  "label_agreement_on_shared_sentences": {
+    "val_vs_test": {
+      "shared_sentences": 357,
+      "identical_labels": 200,
+      "different_labels": 157
+    },
+    "train_vs_test": {
+      "shared_sentences": 16,
+      "identical_labels": 7,
+      "different_labels": 9
+    },
+    "train_vs_val": {
+      "shared_sentences": 559,
+      "identical_labels": 559,
+      "different_labels": 0
+    }
+  }
+}
