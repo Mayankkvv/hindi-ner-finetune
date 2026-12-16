@@ -1,0 +1,12 @@
+{
+  "repo_id": "ai4bharat/naamapadam",
+  "commit_sha": "9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc",
+  "zip_file": "data/hi_IndicNER_v1.0.zip",
+  "zip_sha256": "051cd8313d55204a84c2e5535147438a8314867c6a772cb45d9f64cb5768fe32",
+  "downloaded_utc": "2026-12-16T05:14:27+00:00",
+  "row_counts": {
+    "hi_test.json": 867,
+    "hi_train.json": 985787,
+    "hi_val.json": 13460
+  }
+}
