@@ -6,3 +6,4 @@ matplotlib
 huggingface_hub
 transformers
 sentencepiece
+pytest

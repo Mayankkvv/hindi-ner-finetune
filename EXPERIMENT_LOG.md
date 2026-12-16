@@ -73,3 +73,21 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Principle for the report: I looked at test statistics for auditing and leak checks only.
   Cleaning rules are justified by train/val evidence (and the annotation guidelines), never by
   the effect on test scores.
+
+
+  
+## Step 5: Shared entity rules and the cleaned gold test file
+- Wrote src/ner_utils.py (token cleaning, lenient BIO decoding, JSON target) and
+  tests/test_ner_utils.py: 13 unit tests, all passing.
+- Test file: 867 raw lines = 867 parsed rows (no blank lines, so row index = line index).
+  Empty rows 156, 272, 331 decode to {"entities": []}.
+- Rows with at least one entity: 743 (matches Step 3).
+- Decoded gold entities: PER 790, ORG 525, LOC 614 = 1,929, against 1,922 B- tags. The 7 extra
+  come from the 7 orphan I- tags (PER +2, ORG +4, LOC +1), matching the 7 orphan tokens counted
+  in Step 3.
+- Tokens dropped by cleaning in test: 0. Entities whose text is not a substring of the
+  sentence: 0.
+- 39 rows contain the same (text, type) gold entity more than once. Decision for the scorer:
+  count-aware (multiset) matching, each gold entity matched at most once.
+- The Windows console draws gaps inside some Hindi words and even inside English words
+  next to Devanagari. The substring check above proves the data itself is clean.

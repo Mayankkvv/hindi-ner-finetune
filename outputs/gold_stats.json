@@ -1,0 +1,25 @@
+{
+  "raw_lines": 867,
+  "rows": 867,
+  "empty_rows_idx": [
+    156,
+    272,
+    331
+  ],
+  "rows_with_at_least_one_entity": 743,
+  "B_tags_per_type": {
+    "PER": 788,
+    "ORG": 521,
+    "LOC": 613
+  },
+  "decoded_entities_per_type": {
+    "PER": 790,
+    "ORG": 525,
+    "LOC": 614
+  },
+  "decoded_total": 1929,
+  "extra_entities_started_by_orphan_I_tags": 7,
+  "tokens_dropped_by_cleaning": 0,
+  "entities_whose_text_is_not_a_substring_of_the_sentence": 0,
+  "rows_with_a_repeated_identical_gold_entity": 39
+}

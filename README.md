@@ -13,7 +13,21 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 _TBD_
 
 ## 2. Data decisions
-_TBD_
+
+### Entity definition (implemented in `src/ner_utils.py`, covered by `tests/test_ner_utils.py`)
+1. **Token cleaning:** remove U+200E, U+200F, U+2061, U+202A (the only invisible characters found in the
+   raw data) and strip edge whitespace. ZWNJ/ZWJ are kept (legitimate in Devanagari). Tokens that
+   become empty are dropped together with their tags. Applied identically to train, val and test.
+2. **Sentence text** = cleaned tokens joined by a single space.
+3. **Entity text** = the entity's tokens joined by a single space (always a substring of the sentence).
+4. **BIO decoding (lenient):** an `I-X` continues the current entity only if that entity has type X,
+   otherwise it starts a new entity of type X. (The raw data has broken sequences even in the
+   human-labelled test set: train 0.39% of rows, val 0.42%, test 0.81%.)
+5. **Empty rows** (3 in test: rows 156, 272, 331) keep their position and output `{"entities": []}`.
+6. **JSON format:** `json.dumps(obj, ensure_ascii=False)`, key order `text`, `type`.
+7. **Scoring duplicates:** count-aware matching (to be implemented in the scorer).
+
+_More decisions are added as the cleaning rules are built._
 
 ## 3. What did not work
 _TBD (see EXPERIMENT_LOG.md)_
