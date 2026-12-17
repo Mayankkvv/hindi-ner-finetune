@@ -229,3 +229,24 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   Not the fine-tuned model's inference time.
 - Baseline run environment: Tesla T4, torch 2.14.1+cu130, transformers 5.24.1 (full details in run_info.json).
 
+
+
+## Step 11: Label-error analysis on TRAIN (src/analyze_noise.py -> outputs/noise_analysis.json, outputs/noise_examples.md)
+- Train: 985,787 rows, 2,190,087 entities (2.2 per sentence), 441,438 distinct entity strings.
+- Rows flagged by each detector (share of rows): 1 broken BIO 3,825 (0.39%; matches Step 3) | 2 adjacent same-type
+  entities 33,544 (3.40%) | 3 entity starts with function word/punctuation 11,053 (1.12%) | 4 entity ends with one
+  23,422 (2.38%) | 5 entity without letters 743 (0.08%) | 6 entity of 6+ tokens 40,386 (4.10%) |
+  7 minority type for an entity string with >=30 train occurrences and >=90% majority 13,566 (1.38%) |
+  8 O-tagged token that is an entity >=97% of its >=100 occurrences 2,582 (0.26%) | 9 sentence with <50% Devanagari
+  tokens 9,704 (0.98%).
+- Union: 100,889 rows (10.23%) flagged by at least one detector; 884,898 rows flagged by none.
+- Honorific convention in PER entities: 41,194 PER entities have the honorific outside the entity (tagged O),
+  15,317 have it inside (72.9% vs 27.1%). Majority convention = honorific outside the name.
+- AUDIT ONLY (no rule tuned on it): on the 357 validation sentences that also occur in test, machine labels scored
+  against human labels: overall P 0.7595 / R 0.7824 / F1 0.7708; PER 0.7859, ORG 0.6967, LOC 0.8259 (F1);
+  identical entity lists in 56.3% of sentences. ORG is the noisiest type. Rough reference only: the 357 sentences
+  are not a random sample and a model can partly average out label noise.
+- Most of the noise is not detectable by rules: about 10% of train rows are flagged, but 43.7% of the audited
+  sentences differ from the human labels.
+- My reading of the examples (R = mostly real errors, M = mixed, F = mostly fine): 1:__ 2:__ 3:__ 4:__ 5:__
+  6:__ 7:__ 8:__ 9:__.  Other patterns noticed: ____ .

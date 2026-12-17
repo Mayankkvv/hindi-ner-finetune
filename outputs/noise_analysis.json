@@ -1,0 +1,104 @@
+{
+  "train_rows": 985787,
+  "train_entities": 2190087,
+  "detector_summary": {
+    "1_broken_bio": {
+      "rows": 3825,
+      "share_of_rows": 0.0039,
+      "entities_or_tokens": 5513,
+      "share_of_entities": 0.0025
+    },
+    "2_adjacent_same_type": {
+      "rows": 33544,
+      "share_of_rows": 0.034,
+      "entities_or_tokens": 41676,
+      "share_of_entities": 0.019
+    },
+    "3_boundary_start": {
+      "rows": 11053,
+      "share_of_rows": 0.0112,
+      "entities_or_tokens": 12777,
+      "share_of_entities": 0.0058
+    },
+    "4_boundary_end": {
+      "rows": 23422,
+      "share_of_rows": 0.0238,
+      "entities_or_tokens": 30801,
+      "share_of_entities": 0.0141
+    },
+    "5_no_letters": {
+      "rows": 743,
+      "share_of_rows": 0.0008,
+      "entities_or_tokens": 1043,
+      "share_of_entities": 0.0005
+    },
+    "6_very_long_entity": {
+      "rows": 40386,
+      "share_of_rows": 0.041,
+      "entities_or_tokens": 45729,
+      "share_of_entities": 0.0209
+    },
+    "7_minority_type": {
+      "rows": 13566,
+      "share_of_rows": 0.0138,
+      "entities_or_tokens": 14481,
+      "share_of_entities": 0.0066
+    },
+    "8_missed_entity": {
+      "rows": 2582,
+      "share_of_rows": 0.0026,
+      "entities_or_tokens": 2683,
+      "share_of_entities": 0.0012
+    },
+    "9_non_hindi_sentence": {
+      "rows": 9704,
+      "share_of_rows": 0.0098,
+      "entities_or_tokens": 9704,
+      "share_of_entities": 0.0044
+    }
+  },
+  "rows_flagged_by_any": 100889,
+  "honorific_convention": {
+    "PER_entity_starts_with_honorific": 15317,
+    "PER_entity_preceded_by_honorific_tagged_O": 41194
+  },
+  "thresholds": {
+    "min_entity_count": 30,
+    "majority_share": 0.9,
+    "min_token_count": 100,
+    "entity_share": 0.97,
+    "long_entity": 6
+  },
+  "part_b_audit": {
+    "validation_rows_matched_to_test": 357,
+    "rows_with_identical_entity_lists": 201,
+    "share_identical": 0.563,
+    "machine_labels_scored_against_human_labels": {
+      "PER": {
+        "precision": 0.7941,
+        "recall": 0.7778,
+        "f1": 0.7859
+      },
+      "ORG": {
+        "precision": 0.652,
+        "recall": 0.7479,
+        "f1": 0.6967
+      },
+      "LOC": {
+        "precision": 0.8364,
+        "recall": 0.8156,
+        "f1": 0.8259
+      },
+      "overall": {
+        "precision": 0.7595,
+        "recall": 0.7824,
+        "f1": 0.7708
+      },
+      "macro_avg": {
+        "precision": 0.7608,
+        "recall": 0.7804,
+        "f1": 0.7695
+      }
+    }
+  }
+}
