@@ -182,3 +182,28 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   of the licence and a NOTICE file with the attribution sentence in the published adapter repo; the
   published model name must begin with "Llama".
 - Estimated cost of one epoch: 10k rows ~13 min, 20k ~26 min, 40k ~52 min, 50k ~66 min (from a 20-step probe).
+
+
+## Step 10: Baseline, Part 1 (src/prompts.py, src/make_fewshot.py, src/baseline.py -> outputs/baseline/)
+- Protocol fixed before any run: two prompt variants with identical instructions (zero-shot; few-shot with
+  6 TRAIN examples), chosen on a 200-sentence VALIDATION dev set (validation rows that also occur in test
+  removed), rule: highest F1, then fewer invalid outputs, then few-shot. The chosen variant ran once on test.
+  Llama-3.2-1B-Instruct, chat template, greedy decoding, fp16, batch 8, max 256 new tokens, prompt v1.
+  The 3 empty test rows are not sent to the model ({"entities": []} by rule, same rule for later models).
+- Few-shot examples: chosen by rule from the seed-0 train sample (8-25 tokens, well-formed BIO, 2-4 entities
+  with two or more types, not in test, plus one example with no entities); the list is in
+  outputs/fewshot_examples.json. Hand-reviewed before use: (keep this only if you really read all six).
+- Chosen variant: few_shot (dev scores of both variants and timings are in outputs/baseline/run_info.json).
+- OFFICIAL BASELINE on all 867 test rows (strict JSON rule, NFC-normalised matching, count-aware):
+  overall P 0.5077 / R 0.4977 / F1 0.5026 [0.4739, 0.5302]; PER F1 0.6031 [0.5568, 0.6501];
+  ORG F1 0.3856 [0.3446, 0.4276]; LOC F1 0.4925 [0.4356, 0.5456]; macro F1 0.4937.
+- Invalid outputs: 48 of 867 (5.54%): 16 not JSON, 32 with an entity type outside PER/ORG/LOC. A row with
+  one bad type is invalid as a whole.
+- Lenient diagnostic (first JSON object cut out of the raw text): 1 row rewritten (whitespace only),
+  scores identical to the digit, so formatting chatter around the JSON is not the cause of the invalid rows.
+- Type-ignoring F1 0.5435 vs typed 0.5026: type confusion costs about 4 points; the rest is missed,
+  invented or differently-bounded spans. Predicted 1,891 entities (gold 1,929); 69 of them (3.6%) do not occur
+  in their sentence (the model altered the copied text).
+- Weak spot: ORG precision 0.3376; LOC recall 0.4267.
+- The CI half-width of about 2.8 F1 points reflects only 867 test sentences. The gain claim will rest on the
+  paired bootstrap of the difference.

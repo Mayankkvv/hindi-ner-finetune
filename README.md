@@ -12,7 +12,7 @@ Llama 3.2 Community License.
 
 **Status:** work in progress
 
-## 1. Results (keep _TBD_ for the table itself):
+## 1. Results:
 ### Evaluation protocol (`src/score.py`, covered by `tests/test_score.py`)
 - **Valid output:** a JSON object with exactly the key `entities`, a list of objects with exactly `text`
   (non-empty string) and `type` (PER/ORG/LOC). Text around the JSON, markdown fences or extra keys = invalid.
@@ -26,6 +26,19 @@ Llama 3.2 Community License.
   Zero denominators give 0.0. All 867 test rows are scored, including the 3 empty ones.
 - **Variance:** bootstrap over test rows (2,000 resamples, seed 0, percentile 95% intervals).
   Baseline vs fine-tuned uses a paired bootstrap on identical resamples.
+
+
+### Baseline: Llama-3.2-1B-Instruct, no fine-tuning (few-shot prompt v1, full test split, 867 rows)
+
+| Type | Precision | Recall | F1 | F1 95% CI (bootstrap, 2,000 resamples) |
+|---|---|---|---|---|
+| PER | 0.6226 | 0.5848 | 0.6031 | [0.5568, 0.6501] |
+| ORG | 0.3376 | 0.4495 | 0.3856 | [0.3446, 0.4276] |
+| LOC | 0.5822 | 0.4267 | 0.4925 | [0.4356, 0.5456] |
+| **Overall (micro)** | **0.5077** | **0.4977** | **0.5026** | **[0.4739, 0.5302]** |
+
+Invalid outputs: 48 of 867 (5.54%), counted as "no entities" for that row: 16 not JSON, 32 with a type outside
+PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test. Fine-tuned results: _TBD_
 
 
 ## Model choice

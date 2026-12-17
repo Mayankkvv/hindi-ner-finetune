@@ -1,0 +1,867 @@
+{"idx": 0, "output": "{\"entities\": [{\"text\": \"गुजरात\", \"type\": \"LOC\"}, {\"text\": \"अहमद पटेल\", \"type\": \"PER\"}, {\"text\": \"राज्यसभा चुनाव\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"विधायक"}
+{"idx": 1, "output": "{\"entities\": [{\"text\": \"शाहरुख खान\", \"type\": \"PER\"}]}"}
+{"idx": 2, "output": "{\"entities\": []}"}
+{"idx": 3, "output": "{\"entities\": [{\"text\": \"इंडियन फॉरेस्ट सर्विस\", \"type\": \"ORG\"}]}"}
+{"idx": 4, "output": "{\"entities\": []}"}
+{"idx": 5, "output": "{\"entities\": [{\"text\": \"सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 6, "output": "{\"entities\": []}"}
+{"idx": 7, "output": "{\"entities\": []}"}
+{"idx": 8, "output": "{\"entities\": [{\"text\": \"चीनी शॉर्ट - वीडियो मेकिंग ऐप टिकटॉक\", \"type\": \"ORG\"}, {\"text\": \"दो - तिहाई\", \"type\": \"PER\"}, {\"text\": \"शहरी भारतीयों\", \"type\": \"PER\"}, {\"text\": \"65 प्रतिशत\", \"type\": \"PER\"}, {\"text\": \"विकल्प\", \"type\": \"PER\"}, {\"text\": \"गैर - चीनी\", \"type\": \"PER\"}, {\"text\": \"भारतीय या गैर - चीनी\", \"type\": \"PER\"}, {\"text\": \"मूल रूप से भारतीय या गैर - चीनी\", \"type\": \"PER\"}, {\"text\": \"वीडियो ऐप\", \"type\": \"ORG\"}, {\"text\": \"टिकटॉक\", \"type\": \"ORG\"}, {\"text\": \"यूजीओवी\", \"type\": \"ORG\"}]}"}
+{"idx": 9, "output": "{\"entities\": [{\"text\": \"स्वधर्म\", \"type\": \"LOC\"}]}"}
+{"idx": 10, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय स्वच्छ विद्यालय\", \"type\": \"ORG\"}, {\"text\": \"पुड्डुचेरी\", \"type\": \"LOC\"}, {\"text\": \"तमिलनाडु\", \"type\": \"LOC\"}, {\"text\": \"गुजरात\", \"type\": \"LOC\"}, {\"text\": \"आंध्र प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"पुड्डुचेरी\", \"type\": \"LOC\"}, {\"text\": \"श्रीकाकुलम\", \"type\": \"LOC\"}, {\"text\": \"चंडीगढ़\", \"type\": \"LOC\"}, {\"text\": \"हिसार\", \"type\": \"LOC\"}, {\"text\": \"कराईकल\", \"type\": \"LOC\"}, {\"text\": \"लातूर\", \"type\": \"LOC\"}, {\"text\": \"नेल्लोर\", \"type\": \"LOC\"}, {\"text\": \"दक्षिण गोवा\", \"type\": \"LOC\"}, {\"text\": \"वड़ोदरा\", \"type\": \"LOC\"}]}"}
+{"idx": 11, "output": "{\"entities\": [{\"text\": \"वीरभद्र सिंह\", \"type\": \"PER\"}, {\"text\": \"राज्य मंत्रिमंडल\", \"type\": \"ORG\"}]}"}
+{"idx": 12, "output": "{\"entities\": [{\"text\": \"प्रणब मुखर्जी\", \"type\": \"PER\"}, {\"text\": \"मोहम्मद VI\", \"type\": \"PER\"}, {\"text\": \"मोरक्को\", \"type\": \"ORG\"}, {\"text\": \"किंग\", \"type\": \"ORG\"}, {\"text\": \"जनता\", \"type\": \"ORG\"}]}"}
+{"idx": 13, "output": "{\"entities\": [{\"text\": \"विभिन्न भाषाओं\", \"type\": \"LOC\"}, {\"text\": \"शैक्षिक सामग्रियां\", \"type\": \"ORG\"}, {\"text\": \"अलग - अलग तरीके से\", \"type\": \"LOC\"}, {\"text\": \"समर्थ शिक्षार्थियों के मांगों को भी पूरा करेगी\", \"type\": \"LOC\"}]}"}
+{"idx": 14, "output": "{\"entities\": [{\"text\": \"सुल्ताना\", \"type\": \"PER\"}, {\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"केंद्रीय पर्यावरण मंत्री\", \"type\": \"ORG\"}, {\"text\": \"वन मंत्रालय\", \"type\": \"ORG\"}]}"}
+{"idx": 15, "output": "{\"entities\": [{\"text\": \"शिकांग\", \"type\": \"LOC\"}, {\"text\": \"बोरोडिन\", \"type\": \"PER\"}, {\"text\": \"वाशिंगटन\", \"type\": \"LOC\"}]}"}
+{"idx": 16, "output": "{\"entities\": [{\"text\": \"स्मार्ट इंडिया\", \"type\": \"ORG\"}, {\"text\": \"विश्व\", \"type\": \"LOC\"}, {\"text\": \"हैकथन\", \"type\": \"ORG\"}, {\"text\": \"प्रकाश जावड़ेकर\", \"type\": \"PER\"}]}"}
+{"idx": 17, "output": "{\"entities\": [{\"text\": \"बचन सिंह\", \"type\": \"PER\"}, {\"text\": \"पंजाब राज्य\", \"type\": \"LOC\"}]}"}
+{"idx": 18, "output": "{\"entities\": [{\"text\": \"कोर्ट\", \"type\": \"ORG\"}, {\"text\": \"हाफिज सईद\", \"type\": \"PER\"}]}"}
+{"idx": 19, "output": "{\"entities\": [{\"text\": \"राज्यपाल\", \"type\": \"ORG\"}, {\"text\": \"कुमारस्वामी\", \"type\": \"PER\"}, {\"text\": \"अखिल भारतीय कांग्रेस पार्टी\", \"type\": \"ORG\"}, {\"text\": \"नेताओं\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"सरकार\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"दो निर्दलीय विधायक\", \"type\": \"ORG\"}]}"}
+{"idx": 20, "output": "{\"entities\": [{\"text\": \"एआईएफएफ\", \"type\": \"ORG\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"पश्चिम बंगाल\", \"type\": \"LOC\"}, {\"text\": \"महाराष्ट्र\", \"type\": \"LOC\"}, {\"text\": \"कर्नाटक\", \"type\": \"LOC\"}, {\"text\": \"असम\", \"type\": \"LOC\"}, {\"text\": \"गोवा\", \"type\": \"LOC\"}, {\"text\": \"केरल\", \"type\": \"LOC\"}]}"}
+{"idx": 21, "output": "{\"entities\": []}"}
+{"idx": 22, "output": "{\"entities\": [{\"text\": \"एफसीआईएल\", \"type\": \"ORG\"}, {\"text\": \"पीएसयू\", \"type\": \"ORG\"}, {\"text\": \"सिंदरी\", \"type\": \"PER\"}, {\"text\": \"तलचर\", \"type\": \"PER\"}, {\"text\": \"रामागुण्दम\", \"type\": \"PER\"}]}"}
+{"idx": 23, "output": "{\"entities\": [{\"text\": \"सिवानी\", \"type\": \"LOC\"}, {\"text\": \"हरियाणा राज्य\", \"type\": \"ORG\"}, {\"text\": \"भिवानी ज़िला\", \"type\": \"LOC\"}]}"}
+{"idx": 24, "output": "{\"entities\": []}"}
+{"idx": 25, "output": "{\"entities\": [{\"text\": \"ओवीएल\", \"type\": \"ORG\"}]}"}
+{"idx": 26, "output": "{\"entities\": [{\"text\": \"ग्राम सभा\", \"type\": \"ORG\"}]}"}
+{"idx": 27, "output": "{\"entities\": [{\"text\": \"केरल\", \"type\": \"LOC\"}]}"}
+{"idx": 28, "output": "{\"entities\": []}"}
+{"idx": 29, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय ब्रॉडबैंड मिशन\", \"type\": \"ORG\"}]}"}
+{"idx": 30, "output": "{\"entities\": [{\"text\": \"किम\", \"type\": \"PER\"}]}"}
+{"idx": 31, "output": "{\"entities\": [{\"text\": \"कोलकाता\", \"type\": \"LOC\"}, {\"text\": \"सुभाषबाबू\", \"type\": \"PER\"}]}"}
+{"idx": 32, "output": "{\"entities\": []}"}
+{"idx": 33, "output": "{\"entities\": [{\"text\": \"यूएससी\", \"type\": \"ORG\"}, {\"text\": \"सीएसएल\", \"type\": \"ORG\"}]}"}
+{"idx": 34, "output": "{\"entities\": [{\"text\": \"अनु मलिक\", \"type\": \"PER\"}, {\"text\": \"संयोग\", \"type\": \"ORG\"}, {\"text\": \"बॉलीवुड\", \"type\": \"ORG\"}, {\"text\": \"फिल्म\", \"type\": \"ORG\"}, {\"text\": \"शीर्षक ट्रैक\", \"type\": \"ORG\"}]}"}
+{"idx": 35, "output": "{\"entities\": [{\"text\": \"हैदराबाद\", \"type\": \"LOC\"}, {\"text\": \"नशे में धुत\", \"type\": \"PER\"}, {\"text\": \"दो व्यक्तियों\", \"type\": \"PER\"}, {\"text\": \"वीडियो\", \"type\": \"ORG\"}, {\"text\": \"वायरल हुआ है\", \"type\": \"ORG\"}]}"}
+{"idx": 36, "output": "{\"entities\": []}"}
+{"idx": 37, "output": "{\"entities\": []}"}
+{"idx": 38, "output": "{\"entities\": []}"}
+{"idx": 39, "output": "{\"entities\": [{\"text\": \"नए हथियार\", \"type\": \"ORG\"}, {\"text\": \"उच्च तकनीकी उपकरण\", \"type\": \"ORG\"}, {\"text\": \"भारतीय सेना\", \"type\": \"ORG\"}, {\"text\": \"गुजरते दिन\", \"type\": \"LOC\"}]}"}
+{"idx": 40, "output": "{\"entities\": []}"}
+{"idx": 41, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"भारतीय रक्षा कंपनियाँ\", \"type\": \"ORG\"}]}"}
+{"idx": 42, "output": "{\"entities\": []}"}
+{"idx": 43, "output": "{\"entities\": []}"}
+{"idx": 44, "output": "{\"entities\": [{\"text\": \"एम . वेंकैया नायडू\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}]}"}
+{"idx": 45, "output": "{\"entities\": []}"}
+{"idx": 46, "output": "{\"entities\": [{\"text\": \"धारावाहिक\", \"type\": \"ORG\"}, {\"text\": \"करण पटेल\", \"type\": \"PER\"}, {\"text\": \"दिव्यंका त्रिपाठी\", \"type\": \"PER\"}]}"}
+{"idx": 47, "output": "{\"entities\": [{\"text\": \"मोदी\", \"type\": \"PER\"}, {\"text\": \"जम्मू\", \"type\": \"LOC\"}, {\"text\": \"एमएस\", \"type\": \"ORG\"}, {\"text\": \"आईआईएम\", \"type\": \"ORG\"}, {\"text\": \"आईआईटी\", \"type\": \"ORG\"}, {\"text\": \"आईआईएमसी\", \"type\": \"ORG\"}, {\"text\": \"सुंदरबनी कॉलेज\", \"type\": \"ORG\"}, {\"text\": \"शाहपुरकंडी रोड\", \"type\": \"LOC\"}]}"}
+{"idx": 48, "output": "{\"entities\": [{\"text\": \"मालगो\", \"type\": \"ORG\"}, {\"text\": \"सुगी देवी\", \"type\": \"PER\"}, {\"text\": \"सोनी कुमारी\", \"type\": \"PER\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}]}"}
+{"idx": 49, "output": "{\"entities\": [{\"text\": \"थर्ड अंपायर\", \"type\": \"ORG\"}, {\"text\": \"कुमार धर्मसेना\", \"type\": \"PER\"}]}"}
+{"idx": 50, "output": "{\"entities\": [{\"text\": \"ब्रह्मा\", \"type\": \"PER\"}, {\"text\": \"कुरुक्षेत्र\", \"type\": \"LOC\"}]}"}
+{"idx": 51, "output": "{\"entities\": []}"}
+{"idx": 52, "output": "{\"entities\": [{\"text\": \"क्षेत्रीय शांति एवं प्रगति\", \"type\": \"LOC\"}]}"}
+{"idx": 53, "output": "{\"entities\": [{\"text\": \"गांधी\", \"type\": \"PER\"}, {\"text\": \"प्रियंका वाड्रा\", \"type\": \"PER\"}]}"}
+{"idx": 54, "output": "{\"entities\": []}"}
+{"idx": 55, "output": "{\"entities\": []}"}
+{"idx": 56, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"ORG\"}, {\"text\": \"डब्ल्यूटीओ\", \"type\": \"ORG\"}]}"}
+{"idx": 57, "output": "{\"entities\": [{\"text\": \"अयान मुखर्जी\", \"type\": \"PER\"}]}"}
+{"idx": 58, "output": "{\"entities\": []}"}
+{"idx": 59, "output": "{\"entities\": [{\"text\": \"बीएसपी\", \"type\": \"ORG\"}]}"}
+{"idx": 60, "output": "{\"entities\": []}"}
+{"idx": 61, "output": "{\"entities\": [{\"text\": \"मिण्टडू\", \"type\": \"LOC\"}]}"}
+{"idx": 62, "output": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}]}"}
+{"idx": 63, "output": "{\"entities\": []}"}
+{"idx": 64, "output": "{\"entities\": [{\"text\": \"रजनीकांत मिश्रा\", \"type\": \"PER\"}, {\"text\": \"डोकलाम विवाद\", \"type\": \"ORG\"}, {\"text\": \"एसएसबी\", \"type\": \"ORG\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"भूटान\", \"type\": \"LOC\"}, {\"text\": \"सिक्कम\", \"type\": \"LOC\"}, {\"text\": \"डोकलाम विवाद\", \"type\": \"ORG\"}, {\"text\": \"जवान\", \"type\": \"PER\"}, {\"text\": \"पूर्वी हिस्से\", \"type\": \"LOC\"}, {\"text\": \"भारत - भूटान सीमा\", \"type\": \"LOC\"}]}"}
+{"idx": 65, "output": "{\"entities\": [{\"text\": \"नीतीश\", \"type\": \"PER\"}]}"}
+{"idx": 66, "output": "{\"entities\": [{\"text\": \"नेत्नयाहू\", \"type\": \"PER\"}]}"}
+{"idx": 67, "output": "{\"entities\": [{\"text\": \"प्रणब मुखर्जी\", \"type\": \"PER\"}, {\"text\": \"चंडीगढ\", \"type\": \"LOC\"}, {\"text\": \"उत्तर क्षेत्र\", \"type\": \"LOC\"}, {\"text\": \"राज्यों\", \"type\": \"LOC\"}, {\"text\": \"केन्द्र शासित प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"बैंकों\", \"type\": \"ORG\"}, {\"text\": \"वित्तीय संस्थान\", \"type\": \"ORG\"}]}"}
+{"idx": 68, "output": "{\"entities\": [{\"text\": \"लोहा\", \"type\": \"LOC\"}, {\"text\": \"आर्सेनिक\", \"type\": \"LOC\"}, {\"text\": \"फ्लोराइड\", \"type\": \"LOC\"}]}"}
+{"idx": 69, "output": "{\"entities\": [{\"text\": \"केंद्र सरकार\", \"type\": \"ORG\"}, {\"text\": \"केरल\", \"type\": \"LOC\"}, {\"text\": \"अंडमान द्वीपसमूह\", \"type\": \"LOC\"}, {\"text\": \"डोर्नियर सर्विलांस स्क्वाड्रन\", \"type\": \"ORG\"}, {\"text\": \"श्रमबल\", \"type\": \"ORG\"}]}"}
+{"idx": 70, "output": "{\"entities\": [{\"text\": \"विजय सिंह\", \"type\": \"PER\"}, {\"text\": \"सतवन्त कौर\", \"type\": \"PER\"}]}"}
+{"idx": 71, "output": "{\"entities\": [{\"text\": \"पूर्वी गोदावरी\", \"type\": \"LOC\"}, {\"text\": \"अदनान अस्मी\", \"type\": \"PER\"}]}"}
+{"idx": 72, "output": "{\"entities\": []}"}
+{"idx": 73, "output": "{\"entities\": []}"}
+{"idx": 74, "output": "{\"entities\": [{\"text\": \"नीलेश मनियार\", \"type\": \"PER\"}, {\"text\": \"शोनाली बोस\", \"type\": \"PER\"}]}"}
+{"idx": 75, "output": "{\"entities\": []}"}
+{"idx": 76, "output": "{\"entities\": [{\"text\": \"डोनल्ड ट्रंप\", \"type\": \"PER\"}, {\"text\": \"जस्टिन ट्रूडो\", \"type\": \"PER\"}]}"}
+{"idx": 77, "output": "{\"entities\": [{\"text\": \"प्रियंका गांधी\", \"type\": \"PER\"}, {\"text\": \"वरुण गांधी\", \"type\": \"PER\"}]}"}
+{"idx": 78, "output": "{\"entities\": []}"}
+{"idx": 79, "output": "{\"entities\": []}"}
+{"idx": 80, "output": "{\"entities\": [{\"text\": \"सुरक्षा\", \"type\": \"ORG\"}, {\"text\": \"गृह ( पुलिस ) विभाग\", \"type\": \"ORG\"}, {\"text\": \"सुनील कुमार\", \"type\": \"PER\"}]}"}
+{"idx": 81, "output": "{\"entities\": [{\"text\": \"एटीएस\", \"type\": \"ORG\"}, {\"text\": \"ISIS\", \"type\": \"ORG\"}]}"}
+{"idx": 82, "output": "{\"entities\": []}"}
+{"idx": 83, "output": "{\"entities\": [{\"text\": \"जनवरी\", \"type\": \"PER\"}, {\"text\": \"राष्ट्रीय पोषण मिशन\", \"type\": \"ORG\"}]}"}
+{"idx": 84, "output": "{\"entities\": []}"}
+{"idx": 85, "output": "{\"entities\": [{\"text\": \"उपराष्ट्रपति एम वेंकैया नायडू\", \"type\": \"PER\"}, {\"text\": \"अमरिंदर सिंह\", \"type\": \"PER\"}, {\"text\": \"गुरदासपुर\", \"type\": \"LOC\"}, {\"text\": \"करतारपुर गलियारे\", \"type\": \"LOC\"}]}"}
+{"idx": 86, "output": "{\"entities\": [{\"text\": \"कल्कीपीठ\", \"type\": \"LOC\"}, {\"text\": \"प्रमोद कृष्णम\", \"type\": \"PER\"}]}"}
+{"idx": 87, "output": "{\"entities\": []}"}
+{"idx": 88, "output": "{\"entities\": [{\"text\": \"टॉलेमी\", \"type\": \"PER\"}, {\"text\": \"ग्रहों की गति\", \"type\": \"LOC\"}, {\"text\": \"गणितीय सिद्धांत\", \"type\": \"ORG\"}, {\"text\": \"परिकल्पनाएं\", \"type\": \"ORG\"}]}"}
+{"idx": 89, "output": "{\"entities\": [{\"text\": \"रेल मंत्रालय\", \"type\": \"ORG\"}, {\"text\": \"रेलटेल\", \"type\": \"ORG\"}, {\"text\": \"कॉरपोरेशन ऑफ इंडिया लिमिटेड\", \"type\": \"ORG\"}]}"}
+{"idx": 90, "output": "{\"entities\": [{\"text\": \"कंपनी\", \"type\": \"ORG\"}]}"}
+{"idx": 91, "output": "{\"entities\": [{\"text\": \"बाल\", \"type\": \"LOC\"}, {\"text\": \"फ्रेडरिक वूड जोन्स\", \"type\": \"PER\"}]}"}
+{"idx": 92, "output": "{\"entities\": [{\"text\": \"लंदन\", \"type\": \"LOC\"}, {\"text\": \"पश्चिमी चित्र\", \"type\": \"LOC\"}, {\"text\": \"जॉनसन\", \"type\": \"PER\"}, {\"text\": \"एल्बम\", \"type\": \"LOC\"}, {\"text\": \"प्राकृत\", \"type\": \"LOC\"}, {\"text\": \"भारतीय लघु चित्रकला\", \"type\": \"LOC\"}, {\"text\": \"ओरिएंटल संग्रह\", \"type\": \"LOC\"}, {\"text\": \"सचित्र पांडुलिपियां\", \"type\": \"LOC\"}]}"}
+{"idx": 93, "output": "{\"entities\": []}"}
+{"idx": 94, "output": "{\"entities\": [{\"text\": \"मीडियाटेक\", \"type\": \"ORG\"}, {\"text\": \"एमटी6739\", \"type\": \"PER\"}, {\"text\": \"क्वैड\", \"type\": \"LOC\"}, {\"text\": \"प्रोसेसर\", \"type\": \"LOC\"}, {\"text\": \"3 जीबी रैम\", \"type\": \"NUM\"}, {\"text\": \"32 जीबी इंटरनल स्टोरेज\", \"type\": \"NUM\"}]}"}
+{"idx": 95, "output": "{\"entities\": []}"}
+{"idx": 96, "output": "{\"entities\": [{\"text\": \"भगवान शिव\", \"type\": \"LOC\"}]}"}
+{"idx": 97, "output": "{\"entities\": []}"}
+{"idx": 98, "output": "{\"entities\": [{\"text\": \"इन तीनों परियोजनाओं\", \"type\": \"ORG\"}, {\"text\": \"परियोजनाओं\", \"type\": \"ORG\"}, {\"text\": \"राष्ट्रीय परियोजनाओं\", \"type\": \"ORG\"}, {\"text\": \"सिंचाई\", \"type\": \"LOC\"}, {\"text\": \"पेयजल\", \"type\": \"LOC\"}, {\"text\": \"भारत सरकार\", \"type\": \"ORG\"}, {\"text\": \"केंद्रीय सहायता\", \"type\": \"ORG\"}, {\"text\": \"राज्य\", \"type\": \"ORG\"}, {\"text\": \"लाभार्थी राज्य\", \"type\": \"ORG\"}, {\"text\": \"लागत\", \"type\": \"LOC\"}, {\"text\": \"लाभ\", \"type\": \"LOC\"}, {\"text\": \"वहन\", \"type\": \"LOC\"}]}"}
+{"idx": 99, "output": "{\"entities\": [{\"text\": \"एमएसपी\", \"type\": \"ORG\"}, {\"text\": \"एमएफपी\", \"type\": \"ORG\"}, {\"text\": \"जनजातीय अर्थव्यवस्था\", \"type\": \"LOC\"}, {\"text\": \"सिर्फ\", \"type\": \"PRP\"}, {\"text\": \"2 महीने\", \"type\": \"PRP\"}, {\"text\": \"2,000 करोड़ रुपए\", \"type\": \"PRP\"}]}"}
+{"idx": 100, "output": "{\"entities\": [{\"text\": \"अमित शाह\", \"type\": \"PER\"}]}"}
+{"idx": 101, "output": "{\"entities\": []}"}
+{"idx": 102, "output": "{\"entities\": [{\"text\": \"केएसके\", \"type\": \"ORG\"}, {\"text\": \"महानदी पावर\", \"type\": \"ORG\"}, {\"text\": \"मोजर बीयर\", \"type\": \"ORG\"}, {\"text\": \"पावर से\", \"type\": \"ORG\"}, {\"text\": \"कृष्णापत्तनम पावर\", \"type\": \"ORG\"}]}"}
+{"idx": 103, "output": "{\"entities\": []}"}
+{"idx": 104, "output": "{\"entities\": [{\"text\": \"फेडरेशन\", \"type\": \"ORG\"}, {\"text\": \"इंडिगो\", \"type\": \"ORG\"}, {\"text\": \"जेट एयरवेज़\", \"type\": \"ORG\"}, {\"text\": \"स्पाइसजेट\", \"type\": \"ORG\"}, {\"text\": \"गो एयर\", \"type\": \"ORG\"}]}"}
+{"idx": 105, "output": "{\"entities\": [{\"text\": \"टीएमसी\", \"type\": \"ORG\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 106, "output": "{\"entities\": [{\"text\": \"हार्दिक पांड्या\", \"type\": \"PER\"}, {\"text\": \"शार्दुल ठाकुर\", \"type\": \"PER\"}, {\"text\": \"अक्षर पटेल\", \"type\": \"PER\"}]}"}
+{"idx": 107, "output": "{\"entities\": [{\"text\": \"प्रथम अखिल भारतीय शान्ति सम्मेलन\", \"type\": \"ORG\"}, {\"text\": \"अमृतसर\", \"type\": \"LOC\"}, {\"text\": \"मोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 108, "output": "{\"entities\": [{\"text\": \"मुम्बई\", \"type\": \"LOC\"}, {\"text\": \"निधन\", \"type\": \"PER\"}, {\"text\": \"7 मार्च\", \"type\": \"DATE\"}]}"}
+{"idx": 109, "output": "{\"entities\": [{\"text\": \"डॉक्टर स्टीफन विन्सेंट स्ट्रेंज\", \"type\": \"PER\"}, {\"text\": \"मार्वल कॉमिक्स\", \"type\": \"ORG\"}]}"}
+{"idx": 110, "output": "{\"entities\": [{\"text\": \"मनमोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 111, "output": "{\"entities\": [{\"text\": \"मनो - सामाजिक सहायता पोर्टल\", \"type\": \"ORG\"}, {\"text\": \"हेल्पलाइन\", \"type\": \"ORG\"}, {\"text\": \"8448440632\", \"type\": \"PER\"}]}"}
+{"idx": 112, "output": "{\"entities\": [{\"text\": \"जम्मू\", \"type\": \"LOC\"}, {\"text\": \"कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"लद्दाख\", \"type\": \"LOC\"}]}"}
+{"idx": 113, "output": "{\"entities\": [{\"text\": \"शॉटवेल\", \"type\": \"ORG\"}]}"}
+{"idx": 114, "output": "{\"entities\": [{\"text\": \"परिषद\", \"type\": \"ORG\"}]}"}
+{"idx": 115, "output": "{\"entities\": [{\"text\": \"राजा मोनिवॉन्ग\", \"type\": \"PER\"}, {\"text\": \"1930 के दशक\", \"type\": \"LOC\"}]}"}
+{"idx": 116, "output": "{\"entities\": [{\"text\": \"मथुरा\", \"type\": \"LOC\"}, {\"text\": \"सेवायन ट्रस्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 117, "output": "{\"entities\": [{\"text\": \"डॉ\", \"type\": \"PER\"}, {\"text\": \"कलाम\", \"type\": \"PER\"}, {\"text\": \"48 विश्वविद्यालय\", \"type\": \"ORG\"}]}"}
+{"idx": 118, "output": "{\"entities\": [{\"text\": \"संविधान पीठ\", \"type\": \"ORG\"}, {\"text\": \"न्यायमूर्ति\", \"type\": \"PER\"}, {\"text\": \"एस.ए. बोबडे\", \"type\": \"PER\"}, {\"text\": \"न्यायमूर्ति धनन्जय वाई चन्द्रचूड\", \"type\": \"PER\"}, {\"text\": \"न्यायमूर्ति अशोक भूषण\", \"type\": \"PER\"}, {\"text\": \"न्यायमूर्ति एस.अब्दुल नजीर\", \"type\": \"PER\"}]}"}
+{"idx": 119, "output": "{\"entities\": []}"}
+{"idx": 120, "output": "{\"entities\": [{\"text\": \"आत्म - निर्भर भारत\", \"type\": \"ORG\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"एप\", \"type\": \"ORG\"}]}"}
+{"idx": 121, "output": "{\"entities\": [{\"text\": \"जलाल उद्दीन मोहम्मद अकबर\", \"type\": \"PER\"}, {\"text\": \"तैमूरी वंशावली\", \"type\": \"ORG\"}]}"}
+{"idx": 122, "output": "{\"entities\": []}"}
+{"idx": 123, "output": "{\"entities\": []}"}
+{"idx": 124, "output": "{\"entities\": []}"}
+{"idx": 125, "output": "{\"entities\": []}"}
+{"idx": 126, "output": "{\"entities\": [{\"text\": \"मोदी सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 127, "output": "{\"entities\": [{\"text\": \"प्रणब मुखर्जी\", \"type\": \"PER\"}, {\"text\": \"हिमाचल प्रदेश\", \"type\": \"LOC\"}]}"}
+{"idx": 128, "output": "{\"entities\": [{\"text\": \"एमओयू\", \"type\": \"ORG\"}, {\"text\": \"एमओसी\", \"type\": \"ORG\"}]}"}
+{"idx": 129, "output": "{\"entities\": [{\"text\": \"आर बाल्की\", \"type\": \"PER\"}, {\"text\": \"अरुणाचलम मुरुगनाथम\", \"type\": \"PER\"}, {\"text\": \"महिलाओं के लिए कम कीमत वाले सेनेटरी पैड्स\", \"type\": \"LOC\"}]}"}
+{"idx": 130, "output": "{\"entities\": [{\"text\": \"मंत्री स्तरीय बैठक\", \"type\": \"ORG\"}]}"}
+{"idx": 131, "output": "{\"entities\": [{\"text\": \"रोनाल कैल डे - लुईस\", \"type\": \"PER\"}, {\"text\": \"कैशेल ब्लेक डे - लुईस\", \"type\": \"PER\"}]}"}
+{"idx": 132, "output": "{\"entities\": [{\"text\": \"समाज\", \"type\": \"LOC\"}]}"}
+{"idx": 133, "output": "{\"entities\": [{\"text\": \"डिंका\", \"type\": \"LOC\"}]}"}
+{"idx": 134, "output": "{\"entities\": []}"}
+{"idx": 135, "output": "{\"entities\": [{\"text\": \"धीरूभाई अंबानी इंटरनेशनल स्कूल\", \"type\": \"LOC\"}]}"}
+{"idx": 136, "output": "{\"entities\": []}"}
+{"idx": 137, "output": "{\"entities\": [{\"text\": \"मिश्रित अर्थव्यवस्था\", \"type\": \"ORG\"}]}"}
+{"idx": 138, "output": "{\"entities\": []}"}
+{"idx": 139, "output": "{\"entities\": [{\"text\": \"अलीगढ़ मुस्लिम यूनिवर्सिटी\", \"type\": \"ORG\"}]}"}
+{"idx": 140, "output": "{\"entities\": [{\"text\": \"ओंटारियो\", \"type\": \"LOC\"}, {\"text\": \"कनाडा\", \"type\": \"LOC\"}, {\"text\": \"मेपल लीफ\", \"type\": \"ORG\"}, {\"text\": \"क्रिकेट क्लब\", \"type\": \"ORG\"}, {\"text\": \"जी रॉस\", \"type\": \"ORG\"}, {\"text\": \"भगवान पार्क\", \"type\": \"ORG\"}]}"}
+{"idx": 141, "output": "{\"entities\": [{\"text\": \"निजी क्षेत्र\", \"type\": \"ORG\"}, {\"text\": \"एएपीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 142, "output": "{\"entities\": []}"}
+{"idx": 143, "output": "{\"entities\": []}"}
+{"idx": 144, "output": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}]}"}
+{"idx": 145, "output": "{\"entities\": [{\"text\": \"कामराज - काली मंदिर\", \"type\": \"ORG\"}]}"}
+{"idx": 146, "output": "{\"entities\": [{\"text\": \"कोहली\", \"type\": \"PER\"}, {\"text\": \"पोंटिग\", \"type\": \"PER\"}]}"}
+{"idx": 147, "output": "{\"entities\": [{\"text\": \"पूर्वी मध्य प्रदेश\", \"type\": \"LOC\"}]}"}
+{"idx": 148, "output": "{\"entities\": [{\"text\": \"एनएफडीसी\", \"type\": \"ORG\"}, {\"text\": \"फिल्म वित्त निगम\", \"type\": \"ORG\"}]}"}
+{"idx": 149, "output": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस विधान परिषद\", \"type\": \"ORG\"}, {\"text\": \"जेडीएस\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"विधान परिषद\", \"type\": \"ORG\"}]}"}
+{"idx": 150, "output": "{\"entities\": [{\"text\": \"अमरीका राष्ट्रीय सुरक्षा परिषद\", \"type\": \"ORG\"}, {\"text\": \"लिजा कर्टिस\", \"type\": \"PER\"}, {\"text\": \"केन जस्टर\", \"type\": \"PER\"}]}"}
+{"idx": 151, "output": "{\"entities\": [{\"text\": \"झामुमो\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}]}"}
+{"idx": 152, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय खेल विश्वविद्यालय\", \"type\": \"ORG\"}, {\"text\": \"आठवें स्थान\", \"type\": \"LOC\"}, {\"text\": \"हजार आंगनवाड़ी केंद्र\", \"type\": \"LOC\"}, {\"text\": \"शिक्षक\", \"type\": \"PER\"}, {\"text\": \"डॉक्टर\", \"type\": \"PER\"}, {\"text\": \"नर्स\", \"type\": \"PER\"}, {\"text\": \"आवासीय परिसर\", \"type\": \"LOC\"}, {\"text\": \"कार्यक्रम\", \"type\": \"ORG\"}, {\"text\": \"राष्ट्र\", \"type\": \"LOC\"}]}"}
+{"idx": 153, "output": "{\"entities\": [{\"text\": \"रवजोत सिंह होशियारपुर\", \"type\": \"PER\"}, {\"text\": \"शाम चौरासी\", \"type\": \"LOC\"}]}"}
+{"idx": 154, "output": "{\"entities\": [{\"text\": \"एसपी देवरिया श्रीपति मिश्रा\", \"type\": \"PER\"}]}"}
+{"idx": 155, "output": "{\"entities\": [{\"text\": \"दक्षिणी क्षेत्र\", \"type\": \"LOC\"}, {\"text\": \"कर्नाटक\", \"type\": \"LOC\"}, {\"text\": \"केरल\", \"type\": \"LOC\"}, {\"text\": \"तमिलनाडु\", \"type\": \"LOC\"}, {\"text\": \"आंध्र प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"तेलंगाना\", \"type\": \"LOC\"}, {\"text\": \"दो संयुक्त परियोजनाएं\", \"type\": \"ORG\"}]}"}
+{"idx": 156, "output": "{\"entities\": []}"}
+{"idx": 157, "output": "{\"entities\": []}"}
+{"idx": 158, "output": "{\"entities\": [{\"text\": \"अहमद पटेल\", \"type\": \"PER\"}, {\"text\": \"ठाकोर\", \"type\": \"ORG\"}]}"}
+{"idx": 159, "output": "{\"entities\": [{\"text\": \"देश\", \"type\": \"LOC\"}, {\"text\": \"पुलिस संचार व्यवस्था\", \"type\": \"ORG\"}, {\"text\": \"गृह मंत्रालय\", \"type\": \"ORG\"}, {\"text\": \"नोडल सलाहकार\", \"type\": \"ORG\"}, {\"text\": \"समन्वय पुलिस वायरलेस (डीसीपीडब्ल्यू)\", \"type\": \"ORG\"}, {\"text\": \"निदेशालय\", \"type\": \"ORG\"}, {\"text\": \"सम्मेलन\", \"type\": \"ORG\"}]}"}
+{"idx": 160, "output": "{\"entities\": []}"}
+{"idx": 161, "output": "{\"entities\": [{\"text\": \"विधि आयोग\", \"type\": \"ORG\"}]}"}
+{"idx": 162, "output": "{\"entities\": [{\"text\": \"आसियान\", \"type\": \"ORG\"}]}"}
+{"idx": 163, "output": "{\"entities\": [{\"text\": \"राजग\", \"type\": \"ORG\"}, {\"text\": \"शर्मा\", \"type\": \"PER\"}, {\"text\": \"यादव\", \"type\": \"PER\"}, {\"text\": \"जूनियर\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"जनता दल - यूनाइटेड\", \"type\": \"ORG\"}, {\"text\": \"जहानाबाद\", \"type\": \"LOC\"}, {\"text\": \"विधानसभा सीट\", \"type\": \"LOC\"}]}"}
+{"idx": 164, "output": "{\"entities\": [{\"text\": \"मास\", \"type\": \"PER\"}, {\"text\": \"अमेरिका\", \"type\": \"ORG\"}, {\"text\": \"यूरोप\", \"type\": \"LOC\"}, {\"text\": \"स्विफ्ट सिस्टम\", \"type\": \"ORG\"}]}"}
+{"idx": 165, "output": "{\"entities\": [{\"text\": \"नोरेथिंड्रोन\", \"type\": \"ORG\"}, {\"text\": \"एसीटेट\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट्राइड\", \"type\": \"ORG\"}, {\"text\": \"एथिनिल एस्ट"}
+{"idx": 166, "output": "{\"entities\": [{\"text\": \"एसकेएम\", \"type\": \"ORG\"}, {\"text\": \"पवन कुमार चामलिंग\", \"type\": \"PER\"}, {\"text\": \"सिक्किम डेमोक्रेटिक फ्रंट (एसडीएफ)\", \"type\": \"ORG\"}]}"}
+{"idx": 167, "output": "{\"entities\": []}"}
+{"idx": 168, "output": "{\"entities\": [{\"text\": \"सीआईआई\", \"type\": \"ORG\"}, {\"text\": \"फिक्की\", \"type\": \"ORG\"}, {\"text\": \"एसोचैम\", \"type\": \"ORG\"}, {\"text\": \"पीएचडीसीसीआई\", \"type\": \"ORG\"}, {\"text\": \"एआईएफपीए\", \"type\": \"ORG\"}, {\"text\": \"आईसीसी\", \"type\": \"ORG\"}, {\"text\": \"एफआईएनईआर\", \"type\": \"ORG\"}, {\"text\": \"डीआईसीसीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 169, "output": "{\"entities\": []}"}
+{"idx": 170, "output": "{\"entities\": [{\"text\": \"माघ वंश\", \"type\": \"ORG\"}, {\"text\": \"बांधवगढ़\", \"type\": \"LOC\"}, {\"text\": \"साम्राज्य\", \"type\": \"ORG\"}, {\"text\": \"तहसील\", \"type\": \"ORG\"}]}"}
+{"idx": 171, "output": "{\"entities\": []}"}
+{"idx": 172, "output": "{\"entities\": [{\"text\": \"पौलुस\", \"type\": \"PER\"}, {\"text\": \"मसीह\", \"type\": \"ORG\"}, {\"text\": \"यीशु\", \"type\": \"PER\"}, {\"text\": \"दुनिया\", \"type\": \"LOC\"}, {\"text\": \"40:8\", \"type\": \"PER\"}]}"}
+{"idx": 173, "output": "{\"entities\": []}"}
+{"idx": 174, "output": "{\"entities\": [{\"text\": \"दीपक गुप्ता\", \"type\": \"PER\"}, {\"text\": \"संजीव खन्ना\", \"type\": \"PER\"}]}"}
+{"idx": 175, "output": "{\"entities\": [{\"text\": \"देश\", \"type\": \"LOC\"}, {\"text\": \"मुंबई\", \"type\": \"LOC\"}]}"}
+{"idx": 176, "output": "{\"entities\": []}"}
+{"idx": 177, "output": "{\"entities\": [{\"text\": \"श्रीदेवी\", \"type\": \"PER\"}, {\"text\": \"जाह्नवी कपूर\", \"type\": \"PER\"}]}"}
+{"idx": 178, "output": "{\"entities\": []}"}
+{"idx": 179, "output": "{\"entities\": []}"}
+{"idx": 180, "output": "{\"entities\": [{\"text\": \"न्यूयॉर्क टाइम्स\", \"type\": \"ORG\"}, {\"text\": \"ए . ओ. स्कॉट\", \"type\": \"PER\"}, {\"text\": \"वूल्वरिन\", \"type\": \"ORG\"}]}"}
+{"idx": 181, "output": "{\"entities\": [{\"text\": \"मेरोनपान\", \"type\": \"LOC\"}]}"}
+{"idx": 182, "output": "{\"entities\": []}"}
+{"idx": 183, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"महिला\", \"type\": \"PER\"}, {\"text\": \"मुस्लिम\", \"type\": \"PER\"}]}"}
+{"idx": 184, "output": "{\"entities\": [{\"text\": \"एनडीआरएफ\", \"type\": \"ORG\"}, {\"text\": \"एसडीआरएफ\", \"type\": \"ORG\"}, {\"text\": \"श्रीकाकुलम\", \"type\": \"LOC\"}, {\"text\": \"पड़ोसी विजयनगरम\", \"type\": \"LOC\"}]}"}
+{"idx": 185, "output": "{\"entities\": []}"}
+{"idx": 186, "output": "{\"entities\": [{\"text\": \"ब्रिटिश गयाना\", \"type\": \"ORG\"}]}"}
+{"idx": 187, "output": "{\"entities\": [{\"text\": \"उनके साथ\", \"type\": \"ORG\"}, {\"text\": \"16\", \"type\": \"PER\"}, {\"text\": \"छात्र\", \"type\": \"PER\"}, {\"text\": \"छह\", \"type\": \"PER\"}, {\"text\": \"उनके साथ\", \"type\": \"ORG\"}, {\"text\": \"निगरानी में रखा गया है\", \"type\": \"PER\"}]}"}
+{"idx": 188, "output": "{\"entities\": [{\"text\": \"किरेन रिजिजू\", \"type\": \"PER\"}, {\"text\": \"अल्पसंख्यक\", \"type\": \"ORG\"}]}"}
+{"idx": 189, "output": "{\"entities\": [{\"text\": \"नाबम रबिया एंड बामग फेलिक्स बी।\", \"type\": \"ORG\"}, {\"text\": \"अरुणाचल प्रदेश\", \"type\": \"LOC\"}]}"}
+{"idx": 190, "output": "{\"entities\": [{\"text\": \"सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 191, "output": "{\"entities\": [{\"text\": \"चने की दाल\", \"type\": \"LOC\"}, {\"text\": \"कमी\", \"type\": \"LOC\"}, {\"text\": \"जम्मू\", \"type\": \"LOC\"}, {\"text\": \"अहमदाबाद\", \"type\": \"LOC\"}, {\"text\": \"भुवनेश्वर\", \"type\": \"LOC\"}, {\"text\": \"कोलकाता\", \"type\": \"LOC\"}, {\"text\": \"डिंडीगुल\", \"type\": \"LOC\"}]}"}
+{"idx": 192, "output": "{\"entities\": []}"}
+{"idx": 193, "output": "{\"entities\": [{\"text\": \"विश्व तीरंदाजी\", \"type\": \"ORG\"}, {\"text\": \"फैसला\", \"type\": \"PER\"}, {\"text\": \"इनडोर तीरंदाजी\", \"type\": \"ORG\"}, {\"text\": \"विश्व सीरीज\", \"type\": \"ORG\"}]}"}
+{"idx": 194, "output": "{\"entities\": [{\"text\": \"येचुरी\", \"type\": \"ORG\"}]}"}
+{"idx": 195, "output": "{\"entities\": [{\"text\": \"सुजाता फिल्म\", \"type\": \"ORG\"}]}"}
+{"idx": 196, "output": "{\"entities\": []}"}
+{"idx": 197, "output": "{\"entities\": []}"}
+{"idx": 198, "output": "{\"entities\": []}"}
+{"idx": 199, "output": "{\"entities\": []}"}
+{"idx": 200, "output": "{\"entities\": []}"}
+{"idx": 201, "output": "{\"entities\": []}"}
+{"idx": 202, "output": "{\"entities\": []}"}
+{"idx": 203, "output": "{\"entities\": []}"}
+{"idx": 204, "output": "{\"entities\": [{\"text\": \"कर्नाटक\", \"type\": \"LOC\"}]}"}
+{"idx": 205, "output": "{\"entities\": [{\"text\": \"कर्नाटक\", \"type\": \"LOC\"}]}"}
+{"idx": 206, "output": "{\"entities\": [{\"text\": \"केआईटीएस\", \"type\": \"ORG\"}, {\"text\": \"कर्नाटक सरकार\", \"type\": \"ORG\"}, {\"text\": \"इन्फॉर्मेशन टेक्नोलॉजी संबंधी विजन ग्रुप\", \"type\": \"ORG\"}, {\"text\": \"बायोटेक्नोलॉजी एंड स्टार्टअप\", \"type\": \"ORG\"}, {\"text\": \"सॉफ्टवेयर टेक्नोलॉजी पार्क ऑफ इंडिया (एसटीपीआई)\", \"type\": \"ORG\"}, {\"text\": \"एम एम एक्टिव साइंस टेक कम्युनिकेशन्स\", \"type\": \"ORG\"}]}"}
+{"idx": 207, "output": "{\"entities\": [{\"text\": \"पूर्व प्रधानमंत्री\", \"type\": \"PER\"}, {\"text\": \"मनमोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 208, "output": "{\"entities\": [{\"text\": \"शिल्पा शेट्टी\", \"type\": \"PER\"}]}"}
+{"idx": 209, "output": "{\"entities\": []}"}
+{"idx": 210, "output": "{\"entities\": [{\"text\": \"रोहित शेट्टी\", \"type\": \"PER\"}, {\"text\": \"शाहरुख खान\", \"type\": \"PER\"}, {\"text\": \"काजोल\", \"type\": \"PER\"}, {\"text\": \"वरुण धवन\", \"type\": \"PER\"}, {\"text\": \"कृति सेनन\", \"type\": \"PER\"}]}"}
+{"idx": 211, "output": "{\"entities\": [{\"text\": \"दिल्ली विधानसभा\", \"type\": \"ORG\"}, {\"text\": \"करोड़पति\", \"type\": \"PER\"}]}"}
+{"idx": 212, "output": "{\"entities\": [{\"text\": \"आंध्र कांग्रेस सेवादल\", \"type\": \"ORG\"}, {\"text\": \"पलासा\", \"type\": \"LOC\"}, {\"text\": \"पुरुषों और महिलाओं दोनों के लिए\", \"type\": \"LOC\"}, {\"text\": \"कांग्रेस सेवादल अधिकारी प्रशिक्षण प्रशिक्षण शिविर\", \"type\": \"ORG\"}]}"}
+{"idx": 213, "output": "{\"entities\": [{\"text\": \"एनआईएमएच\", \"type\": \"ORG\"}]}"}
+{"idx": 214, "output": "{\"entities\": [{\"text\": \"दिमनी\", \"type\": \"LOC\"}, {\"text\": \"गिर्राज दंडोतिया\", \"type\": \"PER\"}, {\"text\": \"ओपीएस भदौरिया\", \"type\": \"PER\"}, {\"text\": \"मेहगांव\", \"type\": \"LOC\"}, {\"text\": \"एदल सिंह कंषाना\", \"type\": \"PER\"}]}"}
+{"idx": 215, "output": "{\"entities\": [{\"text\": \"उद्योग एसोसिएशन\", \"type\": \"ORG\"}]}"}
+{"idx": 216, "output": "{\"entities\": [{\"text\": \"संयुक्त राज्य अमेरिका\", \"type\": \"ORG\"}, {\"text\": \"जापान\", \"type\": \"ORG\"}, {\"text\": \"दिल की बीमारी\", \"type\": \"LOC\"}]}"}
+{"idx": 217, "output": "{\"entities\": []}"}
+{"idx": 218, "output": "{\"entities\": [{\"text\": \"सुषमा स्वराज\", \"type\": \"PER\"}]}"}
+{"idx": 219, "output": "{\"entities\": [{\"text\": \"कर्नाटक\", \"type\": \"LOC\"}]}"}
+{"idx": 220, "output": "{\"entities\": [{\"text\": \"नागरिक उड्डयन\", \"type\": \"ORG\"}, {\"text\": \"एयर इंडिया\", \"type\": \"ORG\"}, {\"text\": \"एयरलाइन\", \"type\": \"ORG\"}, {\"text\": \"नागरिक उड्डयन मंत्री\", \"type\": \"PER\"}]}"}
+{"idx": 221, "output": "{\"entities\": [{\"text\": \"सहकारी अपील न्यायालय\", \"type\": \"ORG\"}, {\"text\": \"अदालत\", \"type\": \"ORG\"}, {\"text\": \"पुनरीक्षण\", \"type\": \"ORG\"}, {\"text\": \"न्यायालय\", \"type\": \"ORG\"}, {\"text\": \"किसी सिविल राजस्व न्यायालय\", \"type\": \"ORG\"}, {\"text\": \"अपील\", \"type\": \"ORG\"}, {\"text\": \"पुनरीक्षण\", \"type\": \"ORG\"}, {\"text\": \"अदालत\", \"type\": \"ORG\"}, {\"text\": \"पारित\", \"type\": \"VERB\"}]}"}
+{"idx": 222, "output": "{\"entities\": [{\"text\": \"राज्य सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 223, "output": "{\"entities\": [{\"text\": \"एलआईसी\", \"type\": \"ORG\"}]}"}
+{"idx": 224, "output": "{\"entities\": [{\"text\": \"पंजाब नेशनल बैंक\", \"type\": \"ORG\"}]}"}
+{"idx": 225, "output": "{\"entities\": [{\"text\": \"दूसरी ओर\", \"type\": \"LOC\"}, {\"text\": \"डेरेक ओ ब्रायन\", \"type\": \"PER\"}, {\"text\": \"महिला आरक्षण विधेयक\", \"type\": \"ORG\"}]}"}
+{"idx": 226, "output": "{\"entities\": [{\"text\": \"पर्थ स्कॉर्चर्स\", \"type\": \"ORG\"}, {\"text\": \"मिचेल मार्श\", \"type\": \"PER\"}, {\"text\": \"जेसन रॉय\", \"type\": \"PER\"}, {\"text\": \"कैमरून बैनक्रॉफ्ट\", \"type\": \"PER\"}, {\"text\": \"एश्टन एगर\", \"type\": \"PER\"}, {\"text\": \"लियाम लिविंगस्टोन\", \"type\": \"PER\"}, {\"text\": \"कैमरून ग्रीन\", \"type\": \"PER\"}, {\"text\": \"आरोन हार्डी\", \"type\": \"PER\"}, {\"text\": \"जोश इंग्लिस\", \"type\": \"PER\"}, {\"text\": \"फवाद अहमद\", \"type\": \"PER\"}, {\"text\": \"कैमरन गैनन\", \"type\": \"PER\"}, {\"text\": \"जेसन बेहरेनडोर्फ\", \"type\": \"PER\"}, {\"text\": \"मैट केली\", \"type\": \"PER\"}, {\"text\": \"जोएल पेरिस\", \"type\": \"PER\"}, {\""}
+{"idx": 227, "output": "{\"entities\": [{\"text\": \"राहुल गांधी\", \"type\": \"PER\"}]}"}
+{"idx": 228, "output": "{\"entities\": [{\"text\": \"नरेंद्र मोदी\", \"type\": \"PER\"}]}"}
+{"idx": 229, "output": "{\"entities\": [{\"text\": \"श्रीकांत दातार\", \"type\": \"PER\"}, {\"text\": \"हार्वर्ड बिजनेस स्कूल\", \"type\": \"ORG\"}]}"}
+{"idx": 230, "output": "{\"entities\": [{\"text\": \"बांग्लादेश\", \"type\": \"LOC\"}]}"}
+{"idx": 231, "output": "{\"entities\": []}"}
+{"idx": 232, "output": "{\"entities\": []}"}
+{"idx": 233, "output": "{\"entities\": [{\"text\": \"डीआरडीओ अर्जुन आर्मर्ड रिकवरी एंड रिपेयर व्हीकल ( अर्जुन एआरआरवी )\", \"type\": \"ORG\"}]}"}
+{"idx": 234, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"ORG\"}, {\"text\": \"ऑस्ट्रेलिया\", \"type\": \"ORG\"}, {\"text\": \"हरमनप्रीत\", \"type\": \"PER\"}, {\"text\": \"जॉन डुरस्ट\", \"type\": \"PER\"}]}"}
+{"idx": 235, "output": "{\"entities\": [{\"text\": \"पश्चिम मोसुल\", \"type\": \"LOC\"}, {\"text\": \"बादुश जेल\", \"type\": \"LOC\"}, {\"text\": \"आईएसआईएस\", \"type\": \"ORG\"}, {\"text\": \"इराकी बल\", \"type\": \"ORG\"}]}"}
+{"idx": 236, "output": "{\"entities\": [{\"text\": \"केन्द्र सरकार\", \"type\": \"ORG\"}, {\"text\": \"गूगल\", \"type\": \"ORG\"}, {\"text\": \"ट्वीटर\", \"type\": \"ORG\"}, {\"text\": \"यू - ट्यूब\", \"type\": \"ORG\"}]}"}
+{"idx": 237, "output": "{\"entities\": [{\"text\": \"तत्कालीन सूचना आयुक्त\", \"type\": \"ORG\"}, {\"text\": \"शैलेश गांधी\", \"type\": \"PER\"}]}"}
+{"idx": 238, "output": "{\"entities\": []}"}
+{"idx": 239, "output": "{\"entities\": []}"}
+{"idx": 240, "output": "{\"entities\": [{\"text\": \"रिलायंस इंडस्ट्रीज\", \"type\": \"ORG\"}]}"}
+{"idx": 241, "output": "{\"entities\": [{\"text\": \"राज्यपाल\", \"type\": \"PER\"}, {\"text\": \"कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"मंडलायुक्त\", \"type\": \"ORG\"}, {\"text\": \"आईजीपी\", \"type\": \"ORG\"}]}"}
+{"idx": 242, "output": "{\"entities\": [{\"text\": \"मेक इन इंडिया\", \"type\": \"ORG\"}, {\"text\": \"वर्तमान वित्तीय वर्ष\", \"type\": \"PER\"}, {\"text\": \"दोगुनी\", \"type\": \"NUM\"}]}"}
+{"idx": 243, "output": "{\"entities\": []}"}
+{"idx": 244, "output": "{\"entities\": []}"}
+{"idx": 245, "output": "{\"entities\": []}"}
+{"idx": 246, "output": "{\"entities\": [{\"text\": \"नरेन्द्र मोदी\", \"type\": \"PER\"}]}"}
+{"idx": 247, "output": "{\"entities\": []}"}
+{"idx": 248, "output": "{\"entities\": [{\"text\": \"सिक्स सिग्मा\", \"type\": \"ORG\"}]}"}
+{"idx": 249, "output": "{\"entities\": [{\"text\": \"राष्ट्रपति प्रणब मुखर्जी\", \"type\": \"PER\"}, {\"text\": \"रक्षा अलंकरण समारोह\", \"type\": \"ORG\"}, {\"text\": \"शौर्य पुरस्कार\", \"type\": \"ORG\"}, {\"text\": \"विशिष्ट सेवा अलंकरण\", \"type\": \"ORG\"}]}"}
+{"idx": 250, "output": "{\"entities\": [{\"text\": \"स्थानीय पुलिस\", \"type\": \"ORG\"}, {\"text\": \"जिला प्रशासन\", \"type\": \"ORG\"}]}"}
+{"idx": 251, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय लोक अदालतें\", \"type\": \"ORG\"}]}"}
+{"idx": 252, "output": "{\"entities\": [{\"text\": \"पेकनबरू\", \"type\": \"LOC\"}, {\"text\": \"मारहम पेकन\", \"type\": \"ORG\"}]}"}
+{"idx": 253, "output": "{\"entities\": []}"}
+{"idx": 254, "output": "{\"entities\": [{\"text\": \"कोंगारी राष्ट्रीय उद्यान\", \"type\": \"ORG\"}]}"}
+{"idx": 255, "output": "{\"entities\": [{\"text\": \"गृह मंत्री\", \"type\": \"PER\"}, {\"text\": \"अमित शाह\", \"type\": \"PER\"}, {\"text\": \"पश्चिम बंगाल\", \"type\": \"LOC\"}]}"}
+{"idx": 256, "output": "{\"entities\": [{\"text\": \"अरिस\", \"type\": \"ORG\"}]}"}
+{"idx": 257, "output": "{\"entities\": [{\"text\": \"कुमार रामजली\", \"type\": \"PER\"}]}"}
+{"idx": 258, "output": "{\"entities\": [{\"text\": \"नरेन्द्र मोदी\", \"type\": \"PER\"}, {\"text\": \"साइबर सुरक्षा प्रणाली\", \"type\": \"ORG\"}]}"}
+{"idx": 259, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}]}"}
+{"idx": 260, "output": "{\"entities\": [{\"text\": \"महाराष्ट्र\", \"type\": \"LOC\"}, {\"text\": \"उद्धव ठाकरे\", \"type\": \"PER\"}, {\"text\": \"शिवसेना\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"नेशनलिस्ट कांग्रेस पार्टी\", \"type\": \"ORG\"}]}"}
+{"idx": 261, "output": "{\"entities\": [{\"text\": \"रामफौसा\", \"type\": \"PER\"}, {\"text\": \"नेशनल यूनियन ऑफ मिनवर्कर्स (NUM)\", \"type\": \"ORG\"}]}"}
+{"idx": 262, "output": "{\"entities\": [{\"text\": \"डर\", \"type\": \"PER\"}, {\"text\": \"संघ\", \"type\": \"ORG\"}, {\"text\": \"130 करोड़ लोग\", \"type\": \"NUM\"}, {\"text\": \"सत्ता की कमान\", \"type\": \"ORG\"}]}"}
+{"idx": 263, "output": "{\"entities\": [{\"text\": \"मोबाइल एप\", \"type\": \"ORG\"}, {\"text\": \"पर्यटन मंत्रालय\", \"type\": \"ORG\"}, {\"text\": \"स्वच्छ भारत मिशन\", \"type\": \"ORG\"}, {\"text\": \"मॉनिटरिंग यूनिट\", \"type\": \"ORG\"}]}"}
+{"idx": 264, "output": "{\"entities\": [{\"text\": \"पार्टी मुख्यालय\", \"type\": \"LOC\"}, {\"text\": \"राष्ट्रीय संयोजक\", \"type\": \"PER\"}, {\"text\": \"अरविंद केजरीवाल\", \"type\": \"PER\"}]}"}
+{"idx": 265, "output": "{\"entities\": []}"}
+{"idx": 266, "output": "{\"entities\": [{\"text\": \"अनुपम खेर\", \"type\": \"PER\"}, {\"text\": \"पूर्व प्रधानमंत्री मनमोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 267, "output": "{\"entities\": [{\"text\": \"श्री सुरजीत भुजबल\", \"type\": \"PER\"}]}"}
+{"idx": 268, "output": "{\"entities\": []}"}
+{"idx": 269, "output": "{\"entities\": [{\"text\": \"सिंह\", \"type\": \"PER\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"सज्जाद लोन\", \"type\": \"PER\"}]}"}
+{"idx": 270, "output": "{\"entities\": [{\"text\": \"सुशील\", \"type\": \"PER\"}, {\"text\": \"ओलिंपिक\", \"type\": \"ORG\"}]}"}
+{"idx": 271, "output": "{\"entities\": [{\"text\": \"दिग्विजय त्रिवेदी\", \"type\": \"PER\"}, {\"text\": \"पालघर\", \"type\": \"LOC\"}, {\"text\": \"दहानू\", \"type\": \"PER\"}, {\"text\": \"पीड़ित हिंदू संतों\", \"type\": \"ORG\"}]}"}
+{"idx": 272, "output": "{\"entities\": []}"}
+{"idx": 273, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}]}"}
+{"idx": 274, "output": "{\"entities\": []}"}
+{"idx": 275, "output": "{\"entities\": []}"}
+{"idx": 276, "output": "{\"entities\": []}"}
+{"idx": 277, "output": "{\"entities\": [{\"text\": \"डुप्री\", \"type\": \"LOC\"}, {\"text\": \"ज़ीबैक\", \"type\": \"LOC\"}, {\"text\": \"डकोटा\", \"type\": \"LOC\"}, {\"text\": \"सीट\", \"type\": \"LOC\"}]}"}
+{"idx": 278, "output": "{\"entities\": []}"}
+{"idx": 279, "output": "{\"entities\": []}"}
+{"idx": 280, "output": "{\"entities\": [{\"text\": \"प्रतिष्ठान पठानकोट\", \"type\": \"ORG\"}]}"}
+{"idx": 281, "output": "{\"entities\": [{\"text\": \"सीबीआई\", \"type\": \"ORG\"}, {\"text\": \"राकेश अस्थाना\", \"type\": \"PER\"}]}"}
+{"idx": 282, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}]}"}
+{"idx": 283, "output": "{\"entities\": [{\"text\": \"उग्रवादियों\", \"type\": \"ORG\"}, {\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}, {\"text\": \"आईईड\", \"type\": \"ORG\"}]}"}
+{"idx": 284, "output": "{\"entities\": []}"}
+{"idx": 285, "output": "{\"entities\": [{\"text\": \"नित्यानंद राय\", \"type\": \"PER\"}, {\"text\": \"भारतीय भूमि पत्तन प्राधिकरण ( एलपीएआई )\", \"type\": \"ORG\"}]}"}
+{"idx": 286, "output": "{\"entities\": []}"}
+{"idx": 287, "output": "{\"entities\": [{\"text\": \"राष्ट्रपति भवन\", \"type\": \"LOC\"}]}"}
+{"idx": 288, "output": "{\"entities\": [{\"text\": \"ईएफसी\", \"type\": \"ORG\"}]}"}
+{"idx": 289, "output": "{\"entities\": []}"}
+{"idx": 290, "output": "{\"entities\": [{\"text\": \"क्रोएशिया\", \"type\": \"LOC\"}]}"}
+{"idx": 291, "output": "{\"entities\": []}"}
+{"idx": 292, "output": "{\"entities\": []}"}
+{"idx": 293, "output": "{\"entities\": [{\"text\": \"प्रतिस्पर्धी कारोबारी माहौल\", \"type\": \"LOC\"}, {\"text\": \"ग्राहकों की आवश्यकताओं\", \"type\": \"LOC\"}, {\"text\": \"उत्पाद\", \"type\": \"ORG\"}, {\"text\": \"कार्यक्षमता\", \"type\": \"LOC\"}, {\"text\": \"कार्यक्षमता की गुणवत्ता\", \"type\": \"LOC\"}, {\"text\": \"उत्पाद की गुणवत्ता\", \"type\": \"LOC\"}]}"}
+{"idx": 294, "output": "{\"entities\": [{\"text\": \"दुर्गम पर्वतीय पास\", \"type\": \"LOC\"}, {\"text\": \"कुंजुम ला\", \"type\": \"LOC\"}, {\"text\": \"रोहतांग ला\", \"type\": \"LOC\"}, {\"text\": \"चंद्र ताल झील\", \"type\": \"LOC\"}]}"}
+{"idx": 295, "output": "{\"entities\": [{\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 296, "output": "{\"entities\": [{\"text\": \"जम्मू - कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"पीयूष गोयल\", \"type\": \"PER\"}, {\"text\": \"अखनूर\", \"type\": \"ORG\"}]}"}
+{"idx": 297, "output": "{\"entities\": [{\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"हरियाणा\", \"type\": \"LOC\"}, {\"text\": \"उत्तर प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"तमिलनाडु\", \"type\": \"LOC\"}, {\"text\": \"उत्तराखंड\", \"type\": \"LOC\"}, {\"text\": \"चंडीगढ़\", \"type\": \"LOC\"}, {\"text\": \"जम्मू - कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"केरल\", \"type\": \"LOC\"}]}"}
+{"idx": 298, "output": "{\"entities\": []}"}
+{"idx": 299, "output": "{\"entities\": [{\"text\": \"एश्टन\", \"type\": \"PER\"}, {\"text\": \"रसेल\", \"type\": \"ORG\"}, {\"text\": \"स्वांस्टन स्ट्रीट\", \"type\": \"LOC\"}, {\"text\": \"बुर्के स्ट्रीट\", \"type\": \"LOC\"}]}"}
+{"idx": 300, "output": "{\"entities\": [{\"text\": \"मण्डी\", \"type\": \"LOC\"}, {\"text\": \"गांव खयूरी ( बागी )\", \"type\": \"LOC\"}, {\"text\": \"हिमाचल प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"राज्य की नदियों से पीने\", \"type\": \"LOC\"}, {\"text\": \"सिंचाई के लिए जल का उपयोग करने\", \"type\": \"LOC\"}, {\"text\": \"अनापत्ति प्रमाण पत्र\", \"type\": \"ORG\"}, {\"text\": \"प्राप्त करने\", \"type\": \"ORG\"}]}"}
+{"idx": 301, "output": "{\"entities\": [{\"text\": \"फिल्म\", \"type\": \"ORG\"}]}"}
+{"idx": 302, "output": "{\"entities\": [{\"text\": \"केआरएसपीएल\", \"type\": \"ORG\"}, {\"text\": \"गौरी खान\", \"type\": \"PER\"}, {\"text\": \"शाहरुख खान\", \"type\": \"PER\"}, {\"text\": \"जूही चावला\", \"type\": \"PER\"}]}"}
+{"idx": 303, "output": "{\"entities\": [{\"text\": \"लेह\", \"type\": \"LOC\"}, {\"text\": \"लद्दाख\", \"type\": \"LOC\"}, {\"text\": \"करगिल\", \"type\": \"LOC\"}, {\"text\": \"सियाचिन\", \"type\": \"LOC\"}, {\"text\": \"गलवान घाटी\", \"type\": \"LOC\"}, {\"text\": \"हर चोटी\", \"type\": \"LOC\"}, {\"text\": \"हर पहाड़\", \"type\": \"LOC\"}, {\"text\": \"हर जर्रा - जर्रा\", \"type\": \"LOC\"}, {\"text\": \"हर कंकड़ - पत्थर\", \"type\": \"LOC\"}, {\"text\": \"भारतीय सैनिकों के पराक्रम\", \"type\": \"ORG\"}]}"}
+{"idx": 304, "output": "{\"entities\": [{\"text\": \"भारत एवं भूटान\", \"type\": \"ORG\"}]}"}
+{"idx": 305, "output": "{\"entities\": []}"}
+{"idx": 306, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"तरकश\", \"type\": \"LOC\"}, {\"text\": \"दीपक फ्लैग ऑफिसर\", \"type\": \"PER\"}, {\"text\": \"कुवैत\", \"type\": \"LOC\"}, {\"text\": \"रवनीत सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 307, "output": "{\"entities\": [{\"text\": \"आइपीएल\", \"type\": \"ORG\"}, {\"text\": \"जनरल बॉडी\", \"type\": \"ORG\"}]}"}
+{"idx": 308, "output": "{\"entities\": [{\"text\": \"क्यूबा\", \"type\": \"LOC\"}, {\"text\": \"प्रथम उपराष्ट्रपति\", \"type\": \"PER\"}, {\"text\": \"प्रधानमंत्री\", \"type\": \"ORG\"}]}"}
+{"idx": 309, "output": "{\"entities\": [{\"text\": \"लोकेश\", \"type\": \"PER\"}, {\"text\": \"मंगलागिरी\", \"type\": \"LOC\"}, {\"text\": \"श्रीभारत\", \"type\": \"ORG\"}, {\"text\": \"विशाखापत्तनम\", \"type\": \"LOC\"}]}"}
+{"idx": 310, "output": "{\"entities\": [{\"text\": \"बालटाल\", \"type\": \"LOC\"}, {\"text\": \"पुलिस\", \"type\": \"ORG\"}, {\"text\": \"आधार शिविर\", \"type\": \"LOC\"}, {\"text\": \"पहलगाम\", \"type\": \"LOC\"}]}"}
+{"idx": 311, "output": "{\"entities\": [{\"text\": \"विधि आयोग\", \"type\": \"ORG\"}, {\"text\": \"विवाह और विवाह विच्छेद रजिस्ट्रीकरण अधिनियम\", \"type\": \"ORG\"}]}"}
+{"idx": 312, "output": "{\"entities\": [{\"text\": \"सलमान खान\", \"type\": \"PER\"}, {\"text\": \"कटरीना कैफ\", \"type\": \"PER\"}]}"}
+{"idx": 313, "output": "{\"entities\": [{\"text\": \"राजग\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"जद ( यू )\", \"type\": \"ORG\"}, {\"text\": \"लोजपा\", \"type\": \"ORG\"}]}"}
+{"idx": 314, "output": "{\"entities\": []}"}
+{"idx": 315, "output": "{\"entities\": []}"}
+{"idx": 316, "output": "{\"entities\": [{\"text\": \"अजित पवार\", \"type\": \"PER\"}]}"}
+{"idx": 317, "output": "{\"entities\": [{\"text\": \"शम्सुल इस्लाम\", \"type\": \"PER\"}, {\"text\": \"टीएम कृष्णा\", \"type\": \"PER\"}, {\"text\": \"सबा दीवान\", \"type\": \"PER\"}, {\"text\": \"जेरी पिंटो\", \"type\": \"PER\"}, {\"text\": \"इसा भास्कर\", \"type\": \"PER\"}, {\"text\": \"जीत थायिल\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\": \"PER\"}, {\"text\": \"शाकी\", \"type\":"}
+{"idx": 318, "output": "{\"entities\": [{\"text\": \"नायडू\", \"type\": \"PER\"}, {\"text\": \"स्वामी विवेकानंद\", \"type\": \"PER\"}]}"}
+{"idx": 319, "output": "{\"entities\": []}"}
+{"idx": 320, "output": "{\"entities\": []}"}
+{"idx": 321, "output": "{\"entities\": [{\"text\": \"तेलंगाना\", \"type\": \"LOC\"}, {\"text\": \"असदुद्दीन ओवैसी\", \"type\": \"PER\"}, {\"text\": \"चार\", \"type\": \"PER\"}, {\"text\": \"कोर्ट\", \"type\": \"ORG\"}, {\"text\": \"मुतंगी मस्जिद\", \"type\": \"ORG\"}]}"}
+{"idx": 322, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}]}"}
+{"idx": 323, "output": "{\"entities\": [{\"text\": \"भारत सरकार\", \"type\": \"ORG\"}, {\"text\": \"अब्दुल्ला\", \"type\": \"PER\"}]}"}
+{"idx": 324, "output": "{\"entities\": [{\"text\": \"भारत सरकार\", \"type\": \"ORG\"}, {\"text\": \"सार्वजनिक उपक्रम विभाग\", \"type\": \"ORG\"}, {\"text\": \"केंद्रीय सार्वजनिक उपक्रम\", \"type\": \"ORG\"}, {\"text\": \"सर्वेक्षण ( 2008 - 9 )\", \"type\": \"ORG\"}, {\"text\": \"संसद\", \"type\": \"ORG\"}]}"}
+{"idx": 325, "output": "{\"entities\": []}"}
+{"idx": 326, "output": "{\"entities\": [{\"text\": \"मार्क ज़ोर\", \"type\": \"ORG\"}]}"}
+{"idx": 327, "output": "{\"entities\": [{\"text\": \"फाफ डु प्लेसिस\", \"type\": \"PER\"}, {\"text\": \"डील एगर\", \"type\": \"PER\"}, {\"text\": \"एडेन मार्कराम\", \"type\": \"PER\"}, {\"text\": \"हाशिम अमला\", \"type\": \"PER\"}, {\"text\": \"थेनिस दे ब्रूने\", \"type\": \"PER\"}, {\"text\": \"किंटोन डिकाक\", \"type\": \"PER\"}, {\"text\": \"केशव महाराज\", \"type\": \"PER\"}, {\"text\": \"मोर्नी मोर्कल\", \"type\": \"PER\"}, {\"text\": \"क्रिस मौरिस\", \"type\": \"PER\"}, {\"text\": \"वेर्नोन फिलैंडर\", \"type\": \"PER\"}, {\"text\": \"कागिसो रबाडा\", \"type\": \"PER\"}, {\"text\": \"एंडिले फेलुकवायो\", \"type\": \"PER\"}, {\"text\": \"लुंगी एंगिडि\", \"type\": \"PER\"}, {\"text\": \"डुआने ओलिवियर\", \"type"}
+{"idx": 328, "output": "{\"entities\": []}"}
+{"idx": 329, "output": "{\"entities\": [{\"text\": \"यूनिक आइडेंटिफिकेशन अथॉरिटी ऑफ इंडिया ( यूआईडीएआई )\", \"type\": \"ORG\"}]}"}
+{"idx": 330, "output": "{\"entities\": [{\"text\": \"होली एंजेल्स\", \"type\": \"ORG\"}, {\"text\": \"आरसी चर्च\", \"type\": \"ORG\"}, {\"text\": \"डेनिएला लॉयड\", \"type\": \"PER\"}, {\"text\": \"लंदन\", \"type\": \"LOC\"}, {\"text\": \"इंग्लैंड\", \"type\": \"LOC\"}, {\"text\": \"मुलाकात\", \"type\": \"PER\"}, {\"text\": \"शादी\", \"type\": \"PER\"}, {\"text\": \"होली एंजेल्स\", \"type\": \"ORG\"}, {\"text\": \"आरसी चर्च\", \"type\": \"ORG\"}, {\"text\": \"डेनिएला लॉयड\", \"type\": \"PER\"}, {\"text\": \"लंदन\", \"type\": \"LOC\"}, {\"text\": \"इंग्लैंड\", \"type\": \"LOC\"}, {\"text\": \"मुलाकात\", \"type\": \"PER\"}, {\"text\": \"शादी\", \"type\": \"PER\"}, {\"text\": \"होली एंजेल्स\", \"type\": \"ORG\"}, {\"text\": \"आरसी चर्च\", \""}
+{"idx": 331, "output": "{\"entities\": []}"}
+{"idx": 332, "output": "{\"entities\": [{\"text\": \"गाडगिल\", \"type\": \"PER\"}]}"}
+{"idx": 333, "output": "{\"entities\": []}"}
+{"idx": 334, "output": "{\"entities\": [{\"text\": \"बैंक\", \"type\": \"ORG\"}]}"}
+{"idx": 335, "output": "{\"entities\": [{\"text\": \"मूसा\", \"type\": \"PER\"}]}"}
+{"idx": 336, "output": "{\"entities\": [{\"text\": \"वाजपेयी\", \"type\": \"PER\"}]}"}
+{"idx": 337, "output": "{\"entities\": [{\"text\": \"जिंदल स्टेनलेस हिसार लिमिटेड\", \"type\": \"ORG\"}, {\"text\": \"अभिमन्यु जिंदल\", \"type\": \"PER\"}]}"}
+{"idx": 338, "output": "{\"entities\": [{\"text\": \"वन एवं जलवायु परिवर्तन\", \"type\": \"ORG\"}, {\"text\": \"डीजल\", \"type\": \"LOC\"}]}"}
+{"idx": 339, "output": "{\"entities\": [{\"text\": \"दिव्येंदु शर्मा\", \"type\": \"PER\"}]}"}
+{"idx": 340, "output": "{\"entities\": []}"}
+{"idx": 341, "output": "{\"entities\": [{\"text\": \"तिवारी\", \"type\": \"PER\"}, {\"text\": \"जॉयदीप मुखर्जी\", \"type\": \"PER\"}]}"}
+{"idx": 342, "output": "{\"entities\": [{\"text\": \"80500\", \"type\": \"PER\"}]}"}
+{"idx": 343, "output": "{\"entities\": []}"}
+{"idx": 344, "output": "{\"entities\": [{\"text\": \"अलेप्पो\", \"type\": \"LOC\"}, {\"text\": \"बीओडी अमोनिया\", \"type\": \"ORG\"}, {\"text\": \"निलंबित\", \"type\": \"ORG\"}, {\"text\": \"ठोस\", \"type\": \"ORG\"}, {\"text\": \"निचले हिस्से\", \"type\": \"LOC\"}, {\"text\": \"साफ पानी\", \"type\": \"ORG\"}, {\"text\": \"स्वच्छता\", \"type\": \"ORG\"}, {\"text\": \"के निचले हिस्से\", \"type\": \"LOC\"}, {\"text\": \"बन गया है\", \"type\": \"ORG\"}]}"}
+{"idx": 345, "output": "{\"entities\": [{\"text\": \"शाहिद कपूर\", \"type\": \"PER\"}, {\"text\": \"महारावल रतन सिंह\", \"type\": \"PER\"}, {\"text\": \"रणवीर सिंह अलाउद्दीन खिलजी\", \"type\": \"PER\"}]}"}
+{"idx": 346, "output": "{\"entities\": [{\"text\": \"पुलिस महानिरीक्षक\", \"type\": \"PER\"}, {\"text\": \"एस पी पाणि\", \"type\": \"PER\"}]}"}
+{"idx": 347, "output": "{\"entities\": []}"}
+{"idx": 348, "output": "{\"entities\": []}"}
+{"idx": 349, "output": "{\"entities\": [{\"text\": \"नेहरू विज्ञान केंद्र\", \"type\": \"ORG\"}, {\"text\": \"मुंबई\", \"type\": \"LOC\"}, {\"text\": \"परमाणु परीक्षण\", \"type\": \"ORG\"}, {\"text\": \"राष्ट्रीय प्रौद्योगिकी दिवस\", \"type\": \"ORG\"}, {\"text\": \"राष्ट्र\", \"type\": \"ORG\"}, {\"text\": \"सुरक्षा\", \"type\": \"ORG\"}, {\"text\": \"22 साल पहले\", \"type\": \"PER\"}, {\"text\": \"हुए\", \"type\": \"PER\"}, {\"text\": \"परमाणु परीक्षण\", \"type\": \"ORG\"}, {\"text\": \"नहीं\", \"type\": \"PER\"}]}"}
+{"idx": 350, "output": "{\"entities\": []}"}
+{"idx": 351, "output": "{\"entities\": [{\"text\": \"संजय दत्त\", \"type\": \"PER\"}]}"}
+{"idx": 352, "output": "{\"entities\": [{\"text\": \"काजुओ इशिगुरो\", \"type\": \"PER\"}, {\"text\": \"नोबेल पुरस्कार\", \"type\": \"ORG\"}]}"}
+{"idx": 353, "output": "{\"entities\": [{\"text\": \"कार्यक्रम\", \"type\": \"ORG\"}, {\"text\": \"2022\", \"type\": \"NUM\"}, {\"text\": \"पूरा होने की\", \"type\": \"LOC\"}]}"}
+{"idx": 354, "output": "{\"entities\": [{\"text\": \"इसरो\", \"type\": \"ORG\"}, {\"text\": \"तिरुवनंतपुरम\", \"type\": \"LOC\"}]}"}
+{"idx": 355, "output": "{\"entities\": [{\"text\": \"विक्रम साराभाई अंतरिक्ष केंद्र\", \"type\": \"ORG\"}]}"}
+{"idx": 356, "output": "{\"entities\": [{\"text\": \"एस सोमनाथ\", \"type\": \"PER\"}]}"}
+{"idx": 357, "output": "{\"entities\": [{\"text\": \"चंद्रयान - 3\", \"type\": \"ORG\"}]}"}
+{"idx": 358, "output": "{\"entities\": [{\"text\": \"समिति\", \"type\": \"ORG\"}]}"}
+{"idx": 359, "output": "{\"entities\": []}"}
+{"idx": 360, "output": "{\"entities\": []}"}
+{"idx": 361, "output": "{\"entities\": [{\"text\": \"अक्ताश\", \"type\": \"PER\"}, {\"text\": \"बादख्शान\", \"type\": \"LOC\"}, {\"text\": \"ताकहर प्रांत\", \"type\": \"LOC\"}, {\"text\": \"काबुल\", \"type\": \"LOC\"}]}"}
+{"idx": 362, "output": "{\"entities\": [{\"text\": \"वरुण धवन\", \"type\": \"PER\"}, {\"text\": \"श्रद्धा कपूर\", \"type\": \"PER\"}, {\"text\": \"स्टारर फिल्म स्ट्रीट डांसर 3डी\", \"type\": \"ORG\"}]}"}
+{"idx": 363, "output": "{\"entities\": [{\"text\": \"इस्लामाबाद\", \"type\": \"LOC\"}]}"}
+{"idx": 364, "output": "{\"entities\": []}"}
+{"idx": 365, "output": "{\"entities\": []}"}
+{"idx": 366, "output": "{\"entities\": [{\"text\": \"एपी\", \"type\": \"ORG\"}]}"}
+{"idx": 367, "output": "{\"entities\": []}"}
+{"idx": 368, "output": "{\"entities\": [{\"text\": \"जम्मू - कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"कृपया\", \"type\": \"ORG\"}, {\"text\": \"राष्ट्रीय झंडा\", \"type\": \"ORG\"}]}"}
+{"idx": 369, "output": "{\"entities\": [{\"text\": \"प्रधानमंत्री\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"ORG\"}, {\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}]}"}
+{"idx": 370, "output": "{\"entities\": [{\"text\": \"लश्कर - ए - तैयबा\", \"type\": \"ORG\"}]}"}
+{"idx": 371, "output": "{\"entities\": []}"}
+{"idx": 372, "output": "{\"entities\": [{\"text\": \"हम\", \"type\": \"PER\"}, {\"text\": \"विस्तार\", \"type\": \"ORG\"}, {\"text\": \"वृद्धि\", \"type\": \"ORG\"}, {\"text\": \"जेट एयरवेज\", \"type\": \"ORG\"}, {\"text\": \"दुर्भाग्यवश\", \"type\": \"ADJ\"}, {\"text\": \"बंद\", \"type\": \"ADJ\"}, {\"text\": \"बंद होने\", \"type\": \"ADJ\"}, {\"text\": \"अपनी\", \"type\": \"ADJ\"}, {\"text\": \"नौकरी\", \"type\": \"ORG\"}, {\"text\": \"गंवाई\", \"type\": \"VERB\"}, {\"text\": \"गंवाई है\", \"type\": \"VERB\"}]}"}
+{"idx": 373, "output": "{\"entities\": [{\"text\": \"वडोदरा\", \"type\": \"LOC\"}]}"}
+{"idx": 374, "output": "{\"entities\": [{\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"नवजोत सिंह सिद्धू\", \"type\": \"PER\"}]}"}
+{"idx": 375, "output": "{\"entities\": [{\"text\": \"गानसरस्वती किशोरीताई अमोनकर\", \"type\": \"PER\"}, {\"text\": \"बबनराव हल्दांकर\", \"type\": \"PER\"}, {\"text\": \"डॉ अरुण द्रविड़\", \"type\": \"PER\"}]}"}
+{"idx": 376, "output": "{\"entities\": [{\"text\": \"अंबाला\", \"type\": \"LOC\"}]}"}
+{"idx": 377, "output": "{\"entities\": [{\"text\": \"भारतीय उत्तराधिकार अधिनियम\", \"type\": \"ORG\"}]}"}
+{"idx": 378, "output": "{\"entities\": []}"}
+{"idx": 379, "output": "{\"entities\": [{\"text\": \"कार्यशाला\", \"type\": \"ORG\"}]}"}
+{"idx": 380, "output": "{\"entities\": [{\"text\": \"सोनम कपूर\", \"type\": \"PER\"}, {\"text\": \"करीना कपूर\", \"type\": \"PER\"}]}"}
+{"idx": 381, "output": "{\"entities\": []}"}
+{"idx": 382, "output": "{\"entities\": []}"}
+{"idx": 383, "output": "{\"entities\": []}"}
+{"idx": 384, "output": "{\"entities\": [{\"text\": \"भारतीय खेल प्राधिकरण (साई)\", \"type\": \"ORG\"}, {\"text\": \"बेंगलुरू\", \"type\": \"LOC\"}]}"}
+{"idx": 385, "output": "{\"entities\": [{\"text\": \"ऑस्ट्रेलिया\", \"type\": \"ORG\"}, {\"text\": \"विकेट\", \"type\": \"PER\"}, {\"text\": \"चार\", \"type\": \"PER\"}, {\"text\": \"मैच\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"ORG\"}, {\"text\": \"गेंदबाज\", \"type\": \"PER\"}, {\"text\": \"29\", \"type\": \"PER\"}, {\"text\": \"2013\", \"type\": \"PER\"}, {\"text\": \"टेस्ट\", \"type\": \"PER\"}, {\"text\": \"श्रृंखला\", \"type\": \"PER\"}, {\"text\": \"किसी भी\", \"type\": \"PER\"}, {\"text\": \"भारतीय\", \"type\": \"PER\"}, {\"text\": \"गेंदबाज\", \"type\": \"PER\"}, {\"text\": \"द्वारा\", \"type\": \"PER\"}, {\"text\": \"सबसे अधिक\", \"type\": \"PER\"}]}"}
+{"idx": 386, "output": "{\"entities\": []}"}
+{"idx": 387, "output": "{\"entities\": []}"}
+{"idx": 388, "output": "{\"entities\": []}"}
+{"idx": 389, "output": "{\"entities\": [{\"text\": \"बैंक ऑफ महाराष्ट्र\", \"type\": \"ORG\"}, {\"text\": \"यूको बैंक\", \"type\": \"ORG\"}, {\"text\": \"यूनाइटेड बैंक ऑफ इंडिया\", \"type\": \"ORG\"}]}"}
+{"idx": 390, "output": "{\"entities\": [{\"text\": \"बिहार\", \"type\": \"LOC\"}]}"}
+{"idx": 391, "output": "{\"entities\": [{\"text\": \"1919\", \"type\": \"PER\"}, {\"text\": \"1920\", \"type\": \"PER\"}, {\"text\": \"कलकत्ता मैथमेटिकल सोसायटी\", \"type\": \"ORG\"}]}"}
+{"idx": 392, "output": "{\"entities\": [{\"text\": \"पैगंबर मोहम्मद\", \"type\": \"PER\"}]}"}
+{"idx": 393, "output": "{\"entities\": [{\"text\": \"दीपक डोबरियाल\", \"type\": \"PER\"}, {\"text\": \"नंदिता पाटकर\", \"type\": \"PER\"}]}"}
+{"idx": 394, "output": "{\"entities\": [{\"text\": \"कला मंदिर\", \"type\": \"LOC\"}]}"}
+{"idx": 395, "output": "{\"entities\": [{\"text\": \"भारतीय उच्चायोग\", \"type\": \"ORG\"}, {\"text\": \"आर बी सोहरन\", \"type\": \"PER\"}, {\"text\": \"संतोष कुमार\", \"type\": \"PER\"}, {\"text\": \"श्रद्धालु\", \"type\": \"PER\"}, {\"text\": \"वाघा\", \"type\": \"LOC\"}]}"}
+{"idx": 396, "output": "{\"entities\": []}"}
+{"idx": 397, "output": "{\"entities\": [{\"text\": \"निजी क्षेत्र\", \"type\": \"ORG\"}, {\"text\": \"पंजाब दुकानें\", \"type\": \"LOC\"}, {\"text\": \"वाणिज्यिक प्रतिष्ठान अधिनियम\", \"type\": \"ORG\"}, {\"text\": \"कर्मचारियों के लिए\", \"type\": \"LOC\"}, {\"text\": \"न्यूनतम 7 पेड कैजुअल लीव\", \"type\": \"NUM\"}, {\"text\": \"7 पेड सिक लीव\", \"type\": \"NUM\"}]}"}
+{"idx": 398, "output": "{\"entities\": [{\"text\": \"थ्रोट स्वाब\", \"type\": \"ORG\"}, {\"text\": \"पेशाब\", \"type\": \"ORG\"}, {\"text\": \"रक्त\", \"type\": \"ORG\"}]}"}
+{"idx": 399, "output": "{\"entities\": [{\"text\": \"पुलिस\", \"type\": \"ORG\"}]}"}
+{"idx": 400, "output": "{\"entities\": [{\"text\": \"भारतीय सेना\", \"type\": \"ORG\"}]}"}
+{"idx": 401, "output": "{\"entities\": [{\"text\": \"डकोटा जॉनसन\", \"type\": \"PER\"}]}"}
+{"idx": 402, "output": "{\"entities\": [{\"text\": \"रक्षा मंत्री\", \"type\": \"PER\"}, {\"text\": \"राजनाथ सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 403, "output": "{\"entities\": [{\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"हरियाणा\", \"type\": \"LOC\"}, {\"text\": \"राजस्थान\", \"type\": \"LOC\"}, {\"text\": \"मध्य प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"तेलंगाना\", \"type\": \"LOC\"}, {\"text\": \"आंध्र प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"महाराष्ट्र\", \"type\": \"LOC\"}, {\"text\": \"गुजरात\", \"type\": \"LOC\"}, {\"text\": \"ओडिशा\", \"type\": \"LOC\"}]}"}
+{"idx": 404, "output": "{\"entities\": [{\"text\": \"बीएनडी\", \"type\": \"ORG\"}, {\"text\": \"अमेरिकी साथी\", \"type\": \"PER\"}, {\"text\": \"जर्मन\", \"type\": \"LOC\"}]}"}
+{"idx": 405, "output": "{\"entities\": [{\"text\": \"विटामिन ए\", \"type\": \"ORG\"}, {\"text\": \"बी\", \"type\": \"ORG\"}, {\"text\": \"सी\", \"type\": \"ORG\"}, {\"text\": \"ई\", \"type\": \"ORG\"}]}"}
+{"idx": 406, "output": "{\"entities\": [{\"text\": \"लॉस एंजिलिस टाइम्स\", \"type\": \"ORG\"}]}"}
+{"idx": 407, "output": "{\"entities\": [{\"text\": \"माइक्रोसॉफ्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 408, "output": "{\"entities\": [{\"text\": \"आईएचजीएफ\", \"type\": \"ORG\"}]}"}
+{"idx": 409, "output": "{\"entities\": [{\"text\": \"क्यूईएनएफ\", \"type\": \"ORG\"}, {\"text\": \"एडमिरल सुनील लांबा\", \"type\": \"PER\"}, {\"text\": \"पीवीएसएम\", \"type\": \"PER\"}, {\"text\": \"एवीएसएम\", \"type\": \"PER\"}, {\"text\": \"एडीसी\", \"type\": \"PER\"}, {\"text\": \"स्टाफ कमेटी\", \"type\": \"ORG\"}, {\"text\": \"चीफ\", \"type\": \"PER\"}, {\"text\": \"नौसेना प्रमुख\", \"type\": \"PER\"}, {\"text\": \"भारतीय नौसेना\", \"type\": \"ORG\"}, {\"text\": \"नौसेना प्रमुख\", \"type\": \"PER\"}, {\"text\": \"नौसेना प्रमुख\", \"type\": \"PER\"}]}"}
+{"idx": 410, "output": "{\"entities\": []}"}
+{"idx": 411, "output": "{\"entities\": []}"}
+{"idx": 412, "output": "{\"entities\": [{\"text\": \"श्री जयपाल रेड्डी\", \"type\": \"PER\"}, {\"text\": \"राज्यों\", \"type\": \"ORG\"}]}"}
+{"idx": 413, "output": "{\"entities\": []}"}
+{"idx": 414, "output": "{\"entities\": [{\"text\": \"गोरखनाथ पटेल\", \"type\": \"PER\"}, {\"text\": \"स्कूल\", \"type\": \"LOC\"}]}"}
+{"idx": 415, "output": "{\"entities\": [{\"text\": \"मोदी\", \"type\": \"PER\"}, {\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 416, "output": "{\"entities\": [{\"text\": \"फिल्म\", \"type\": \"ORG\"}]}"}
+{"idx": 417, "output": "{\"entities\": []}"}
+{"idx": 418, "output": "{\"entities\": [{\"text\": \"व्यवसाय\", \"type\": \"ORG\"}, {\"text\": \"सेंट थॉमस कॉलेज\", \"type\": \"ORG\"}, {\"text\": \"त्रिशूर\", \"type\": \"LOC\"}, {\"text\": \"यूनिवर्सल आर्ट्स कॉलेज\", \"type\": \"ORG\"}, {\"text\": \"कोझीकोड\", \"type\": \"LOC\"}, {\"text\": \"हरिहरन\", \"type\": \"PER\"}]}"}
+{"idx": 419, "output": "{\"entities\": []}"}
+{"idx": 420, "output": "{\"entities\": [{\"text\": \"इंदिरागांधी एयरपोर्ट\", \"type\": \"LOC\"}, {\"text\": \"दौलतपुरा\", \"type\": \"LOC\"}, {\"text\": \"राष्ट्रीय राजमार्ग - 8\", \"type\": \"ORG\"}]}"}
+{"idx": 421, "output": "{\"entities\": [{\"text\": \"गुलाम नबी आजाद\", \"type\": \"PER\"}, {\"text\": \"सोनिया गांधी\", \"type\": \"PER\"}, {\"text\": \"अहमद पटेल\", \"type\": \"PER\"}]}"}
+{"idx": 422, "output": "{\"entities\": [{\"text\": \"नूर\", \"type\": \"PER\"}]}"}
+{"idx": 423, "output": "{\"entities\": [{\"text\": \"मंत्रालय\", \"type\": \"ORG\"}]}"}
+{"idx": 424, "output": "{\"entities\": []}"}
+{"idx": 425, "output": "{\"entities\": []}"}
+{"idx": 426, "output": "{\"entities\": [{\"text\": \"प्रधानमंत्री\", \"type\": \"PER\"}]}"}
+{"idx": 427, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"एनएएम\", \"type\": \"ORG\"}, {\"text\": \"केन्द्र सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 428, "output": "{\"entities\": []}"}
+{"idx": 429, "output": "{\"entities\": [{\"text\": \"कश्मीर\", \"type\": \"LOC\"}]}"}
+{"idx": 430, "output": "{\"entities\": [{\"text\": \"ग्रैंड प्रिंसिपल\", \"type\": \"ORG\"}, {\"text\": \"साओ पोलो\", \"type\": \"LOC\"}, {\"text\": \"ब्राजील\", \"type\": \"LOC\"}, {\"text\": \"कौशल\", \"type\": \"LOC\"}, {\"text\": \"उत्कृष्टता\", \"type\": \"LOC\"}, {\"text\": \"8\", \"type\": \"NUM\"}, {\"text\": \"पदक\", \"type\": \"LOC\"}, {\"text\": \"29\", \"type\": \"NUM\"}, {\"text\": \"27\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM\"}, {\"text\": \"23\", \"type\": \"NUM"}
+{"idx": 431, "output": "{\"entities\": [{\"text\": \"कंगना रानौत\", \"type\": \"PER\"}]}"}
+{"idx": 432, "output": "{\"entities\": []}"}
+{"idx": 433, "output": "{\"entities\": []}"}
+{"idx": 434, "output": "{\"entities\": []}"}
+{"idx": 435, "output": "{\"entities\": [{\"text\": \"मणिकर्णिका\", \"type\": \"PER\"}]}"}
+{"idx": 436, "output": "{\"entities\": []}"}
+{"idx": 437, "output": "{\"entities\": [{\"text\": \"प्रमोद महाजन\", \"type\": \"PER\"}, {\"text\": \"पूनम महाजन\", \"type\": \"PER\"}]}"}
+{"idx": 438, "output": "{\"entities\": [{\"text\": \"डीसीएचएल\", \"type\": \"ORG\"}, {\"text\": \"टी वेंकटरमन रेड्डी\", \"type\": \"PER\"}, {\"text\": \"टी विनायक रवि रेड्डी\", \"type\": \"PER\"}]}"}
+{"idx": 439, "output": "{\"entities\": [{\"text\": \"सतीश कुमार गौतम\", \"type\": \"PER\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \" आम चुनाव\", \"type\": \"ORG\"}, {\"text\": \"सतीश कुमार गौतम\", \"type\": \"PER\"}, {\"text\": \"6 लाख 56 हजार 215\", \"type\": \"NUM\"}]}"}
+{"idx": 440, "output": "{\"entities\": [{\"text\": \"नियाल ओ ब्रायन\", \"type\": \"PER\"}]}"}
+{"idx": 441, "output": "{\"entities\": [{\"text\": \"डेनमार्क\", \"type\": \"ORG\"}, {\"text\": \"ब्रायन\", \"type\": \"PER\"}, {\"text\": \"संन्यास\", \"type\": \"ORG\"}]}"}
+{"idx": 442, "output": "{\"entities\": [{\"text\": \"नियाल ओ ब्रायन\", \"type\": \"PER\"}, {\"text\": \"आयरलैंड\", \"type\": \"LOC\"}, {\"text\": \"विकेट\", \"type\": \"ORG\"}, {\"text\": \"कीपर\", \"type\": \"ORG\"}, {\"text\": \"241\", \"type\": \"NUM\"}]}"}
+{"idx": 443, "output": "{\"entities\": [{\"text\": \"ओलेक्सी होन्चारुक\", \"type\": \"PER\"}, {\"text\": \"वलोडिमिर ज़ेलेंस्की\", \"type\": \"PER\"}]}"}
+{"idx": 444, "output": "{\"entities\": [{\"text\": \"रेस 3\", \"type\": \"ORG\"}, {\"text\": \"जैकलीन फर्नांडीज\", \"type\": \"PER\"}]}"}
+{"idx": 445, "output": "{\"entities\": [{\"text\": \"स्वदेशी फाइटर\", \"type\": \"ORG\"}, {\"text\": \"जेट\", \"type\": \"LOC\"}, {\"text\": \"लाइट कॉम्बेट\", \"type\": \"LOC\"}, {\"text\": \"एलसीएच\", \"type\": \"ORG\"}, {\"text\": \"एक्सरसाइज के स्टार\", \"type\": \"ORG\"}, {\"text\": \"परफॉमर्स\", \"type\": \"ORG\"}]}"}
+{"idx": 446, "output": "{\"entities\": [{\"text\": \"सूबेदार\", \"type\": \"PER\"}, {\"text\": \"सीताराम भारद्वाज\", \"type\": \"PER\"}, {\"text\": \"ब्रह्मू\", \"type\": \"PER\"}, {\"text\": \"बलदेव\", \"type\": \"PER\"}]}"}
+{"idx": 447, "output": "{\"entities\": [{\"text\": \"रैन बसेरा\", \"type\": \"ORG\"}]}"}
+{"idx": 448, "output": "{\"entities\": [{\"text\": \"बिलासपुर\", \"type\": \"LOC\"}, {\"text\": \"युवक\", \"type\": \"PER\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"दैनिक भaskar\", \"type\": \"ORG\"}]}"}
+{"idx": 449, "output": "{\"entities\": [{\"text\": \"फ़िलिस्तीनियाँ\", \"type\": \"ORG\"}]}"}
+{"idx": 450, "output": "{\"entities\": [{\"text\": \"केसी त्यागी\", \"type\": \"PER\"}, {\"text\": \"चुनाव आयोग\", \"type\": \"ORG\"}]}"}
+{"idx": 451, "output": "{\"entities\": [{\"text\": \"विधानसभा चुनाव\", \"type\": \"ORG\"}, {\"text\": \"केडी देशमुख\", \"type\": \"PER\"}]}"}
+{"idx": 452, "output": "{\"entities\": [{\"text\": \"नेशनल आरटीआई फोरम\", \"type\": \"ORG\"}]}"}
+{"idx": 453, "output": "{\"entities\": [{\"text\": \"महंगाई\", \"type\": \"LOC\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"मोदी सरकार\", \"type\": \"ORG\"}, {\"text\": \"मॉनसून\", \"type\": \"ORG\"}, {\"text\": \"सत्र\", \"type\": \"ORG\"}]}"}
+{"idx": 454, "output": "{\"entities\": [{\"text\": \"आस्ट्रेलियाई टीम\", \"type\": \"ORG\"}, {\"text\": \"बोर्ड एकादश\", \"type\": \"ORG\"}]}"}
+{"idx": 455, "output": "{\"entities\": [{\"text\": \"प्रणब मुखर्जी\", \"type\": \"PER\"}]}"}
+{"idx": 456, "output": "{\"entities\": [{\"text\": \"युवक\", \"type\": \"PER\"}, {\"text\": \"हुसैनाबाद\", \"type\": \"LOC\"}, {\"text\": \"एसडीपीओ\", \"type\": \"ORG\"}, {\"text\": \"मनोज कुमार महतो\", \"type\": \"PER\"}, {\"text\": \"परिजन\", \"type\": \"ORG\"}, {\"text\": \"पुलिस\", \"type\": \"ORG\"}]}"}
+{"idx": 457, "output": "{\"entities\": [{\"text\": \"सेरेना\", \"type\": \"PER\"}, {\"text\": \"मार्क नाइट\", \"type\": \"PER\"}, {\"text\": \"हेराल्ड सन\", \"type\": \"ORG\"}]}"}
+{"idx": 458, "output": "{\"entities\": [{\"text\": \"कॉलेज कला कला और विज्ञान\", \"type\": \"ORG\"}, {\"text\": \"बीबीओयू\", \"type\": \"ORG\"}]}"}
+{"idx": 459, "output": "{\"entities\": [{\"text\": \"नाथूराम गोडसे\", \"type\": \"PER\"}, {\"text\": \"गांधी\", \"type\": \"PER\"}, {\"text\": \"गोडसे\", \"type\": \"PER\"}, {\"text\": \"मुकदमा\", \"type\": \"ORG\"}]}"}
+{"idx": 460, "output": "{\"entities\": [{\"text\": \"पाकिस्तान\", \"type\": \"LOC\"}, {\"text\": \"नेशनल असेंबली\", \"type\": \"ORG\"}, {\"text\": \"प्रधानमंत्री\", \"type\": \"PER\"}]}"}
+{"idx": 461, "output": "{\"entities\": [{\"text\": \"इमरान खान\", \"type\": \"PER\"}, {\"text\": \"पीएमएल-एन\", \"type\": \"ORG\"}, {\"text\": \"शाहबाज शरीफ\", \"type\": \"PER\"}]}"}
+{"idx": 462, "output": "{\"entities\": [{\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}, {\"text\": \"खान\", \"type\": \"PER\"}]}"}
+{"idx": 463, "output": "{\"entities\": [{\"text\": \"नीति आयोग\", \"type\": \"ORG\"}, {\"text\": \"अमिताभ कांत\", \"type\": \"PER\"}]}"}
+{"idx": 464, "output": "{\"entities\": [{\"text\": \"मध्य प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"एससी / एसटी एक्ट\", \"type\": \"ORG\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 465, "output": "{\"entities\": [{\"text\": \"हिंदू\", \"type\": \"ORG\"}, {\"text\": \"बांग्लादेश\", \"type\": \"LOC\"}, {\"text\": \"नागरिकता\", \"type\": \"ORG\"}, {\"text\": \"1971\", \"type\": \"PER\"}]}"}
+{"idx": 466, "output": "{\"entities\": [{\"text\": \"मनीष काका\", \"type\": \"PER\"}, {\"text\": \"सराफा व्यवसायी संघ\", \"type\": \"ORG\"}]}"}
+{"idx": 467, "output": "{\"entities\": [{\"text\": \"जोधपुर\", \"type\": \"LOC\"}, {\"text\": \"मथुरादास माथुर\", \"type\": \"ORG\"}]}"}
+{"idx": 468, "output": "{\"entities\": [{\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}, {\"text\": \"भारत\", \"type\": \"ORG\"}, {\"text\": \"गुजार\", \"type\": \"LOC\"}, {\"text\": \"१४ अगस्त\", \"type\": \"DATE\"}, {\"text\": \"१९४७\", \"type\": \"DATE\"}, {\"text\": \"सुबह ९ बजे\", \"type\": \"TIME\"}, {\"text\": \"नरमदेव\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"PER\"}, {\"text\": \"प्रशांत पोळ\", \"type\": \"PER\"}]}"}
+{"idx": 469, "output": "{\"entities\": [{\"text\": \"लघु उद्योग भारती\", \"type\": \"ORG\"}, {\"text\": \"सत्यनारायण अग्रवाल\", \"type\": \"PER\"}, {\"text\": \"बीएसपी सीईओ\", \"type\": \"PER\"}, {\"text\": \"ईडी एमएम राकेश\", \"type\": \"PER\"}, {\"text\": \"ईडी पीएंडए एसके दुबे\", \"type\": \"PER\"}, {\"text\": \"मुख्य महाप्रबंधक\", \"type\": \"PER\"}, {\"text\": \"सुरेश रंगानी\", \"type\": \"PER\"}, {\"text\": \"पी कुलकर्णी\", \"type\": \"PER\"}, {\"text\": \"एसएन आबिदी\", \"type\": \"PER\"}]}"}
+{"idx": 470, "output": "{\"entities\": [{\"text\": \"सोमवार\", \"type\": \"LOC\"}, {\"text\": \"तबीयत\", \"type\": \"ORG\"}, {\"text\": \"ज्यादा बिगड़ गई\", \"type\": \"LOC\"}, {\"text\": \"सुबह 7 बजे\", \"type\": \"LOC\"}, {\"text\": \"एमजीएम अस्पताल\", \"type\": \"ORG\"}]}"}
+{"idx": 471, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"भाषाओं\", \"type\": \"ORG\"}, {\"text\": \"इंडियन लेंग्वेज रिसोर्सेस सेंटर\", \"type\": \"ORG\"}, {\"text\": \"मुंबई\", \"type\": \"LOC\"}, {\"text\": \"कम्प्यूटर\", \"type\": \"LOC\"}]}"}
+{"idx": 472, "output": "{\"entities\": [{\"text\": \"करण जौहर\", \"type\": \"PER\"}, {\"text\": \"आलिया भट्ट\", \"type\": \"PER\"}, {\"text\": \"यश\", \"type\": \"PER\"}]}"}
+{"idx": 473, "output": "{\"entities\": [{\"text\": \"ट्रंप\", \"type\": \"PER\"}, {\"text\": \"सिल्वेस्ट स्टैलॉन\", \"type\": \"PER\"}]}"}
+{"idx": 474, "output": "{\"entities\": [{\"text\": \"सऊदी अरब\", \"type\": \"ORG\"}]}"}
+{"idx": 475, "output": "{\"entities\": [{\"text\": \"इनेलो\", \"type\": \"ORG\"}, {\"text\": \"सतबीर कादियान\", \"type\": \"PER\"}]}"}
+{"idx": 476, "output": "{\"entities\": [{\"text\": \"मोंगिया\", \"type\": \"PER\"}, {\"text\": \"चंडीगढ़\", \"type\": \"LOC\"}, {\"text\": \"गृह मंत्री अमित शाह\", \"type\": \"PER\"}]}"}
+{"idx": 477, "output": "{\"entities\": [{\"text\": \"अनुपम खेर\", \"type\": \"PER\"}]}"}
+{"idx": 478, "output": "{\"entities\": []}"}
+{"idx": 479, "output": "I cannot provide information or guidance on harmful or illegal activities, including those that involve children. Can I help you with something else?"}
+{"idx": 480, "output": "{\"entities\": [{\"text\": \"तहसील\", \"type\": \"ORG\"}, {\"text\": \"रायपुर\", \"type\": \"LOC\"}, {\"text\": \"उमेश साहू\", \"type\": \"PER\"}, {\"text\": \"मोबाइल नंबर\", \"type\": \"ORG\"}, {\"text\": \"दूरभाष नंबर\", \"type\": \"ORG\"}]}"}
+{"idx": 481, "output": "{\"entities\": []}"}
+{"idx": 482, "output": "{\"entities\": [{\"text\": \"नीतीश कुमार\", \"type\": \"PER\"}, {\"text\": \"बिहार\", \"type\": \"LOC\"}, {\"text\": \"जेडीयू\", \"type\": \"ORG\"}]}"}
+{"idx": 483, "output": "{\"entities\": [{\"text\": \"श्रीनगर\", \"type\": \"LOC\"}, {\"text\": \"नौ अप्रैल\", \"type\": \"DATE\"}]}"}
+{"idx": 484, "output": "{\"entities\": [{\"text\": \"राज्य पुलिस\", \"type\": \"ORG\"}]}"}
+{"idx": 485, "output": "{\"entities\": [{\"text\": \"नीतीश कुमार\", \"type\": \"PER\"}]}"}
+{"idx": 486, "output": "{\"entities\": []}"}
+{"idx": 487, "output": "{\"entities\": [{\"text\": \"सुपर 30\", \"type\": \"ORG\"}, {\"text\": \"ऋतिक रोशन\", \"type\": \"PER\"}]}"}
+{"idx": 488, "output": "{\"entities\": [{\"text\": \"मार्को एबी सक्सोन\", \"type\": \"PER\"}]}"}
+{"idx": 489, "output": "{\"entities\": [{\"text\": \"एचजीएस\", \"type\": \"ORG\"}, {\"text\": \"धालीवाल\", \"type\": \"PER\"}, {\"text\": \"आईपीएस\", \"type\": \"ORG\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}]}"}
+{"idx": 490, "output": "{\"entities\": [{\"text\": \"रबाडा\", \"type\": \"LOC\"}, {\"text\": \"धोनी\", \"type\": \"PER\"}]}"}
+{"idx": 491, "output": "{\"entities\": [{\"text\": \"रितिका\", \"type\": \"PER\"}, {\"text\": \"मानसी\", \"type\": \"PER\"}, {\"text\": \"मधु\", \"type\": \"PER\"}, {\"text\": \"काजल गिल\", \"type\": \"PER\"}, {\"text\": \"मीनू\", \"type\": \"PER\"}, {\"text\": \"तीनू दहिया\", \"type\": \"PER\"}, {\"text\": \"पूजा\", \"type\": \"PER\"}, {\"text\": \"प्रियंका\", \"type\": \"PER\"}, {\"text\": \"नेहा दहिया\", \"type\": \"PER\"}, {\"text\": \"प्रिया ने\", \"type\": \"PER\"}, {\"text\": \"कांस्य पदक\", \"type\": \"ORG\"}]}"}
+{"idx": 492, "output": "{\"entities\": [{\"text\": \"ग्रेटर नोएडा\", \"type\": \"LOC\"}]}"}
+{"idx": 493, "output": "{\"entities\": [{\"text\": \"तमीम इकबाल\", \"type\": \"PER\"}]}"}
+{"idx": 494, "output": "{\"entities\": [{\"text\": \"पुलिस अधीक्षक प्रशांत अानंद\", \"type\": \"PER\"}, {\"text\": \"जीशान कमर\", \"type\": \"PER\"}, {\"text\": \"ग्रामीण\", \"type\": \"LOC\"}, {\"text\": \"सदर अस्पताल\", \"type\": \"ORG\"}]}"}
+{"idx": 495, "output": "{\"entities\": [{\"text\": \"बिग बी\", \"type\": \"ORG\"}, {\"text\": \"महिला\", \"type\": \"PER\"}, {\"text\": \"अमिताभ बच्चन\", \"type\": \"PER\"}]}"}
+{"idx": 496, "output": "{\"entities\": [{\"text\": \"पुलिस\", \"type\": \"ORG\"}, {\"text\": \"कार्रवाई\", \"type\": \"ORG\"}, {\"text\": \"मंत्री\", \"type\": \"ORG\"}, {\"text\": \"कुलदीप उज्वल\", \"type\": \"PER\"}, {\"text\": \"पिता धर्मपाल\", \"type\": \"PER\"}]}"}
+{"idx": 497, "output": "{\"entities\": [{\"text\": \"राईस मिलर्स\", \"type\": \"ORG\"}, {\"text\": \"मार्कफेड\", \"type\": \"ORG\"}, {\"text\": \"चावल\", \"type\": \"LOC\"}]}"}
+{"idx": 498, "output": "{\"entities\": [{\"text\": \"मौनी राय\", \"type\": \"PER\"}, {\"text\": \"जेनिफर विंगेट\", \"type\": \"PER\"}, {\"text\": \"रश्मि देसाई\", \"type\": \"PER\"}, {\"text\": \"किश्वर मर्चेंट\", \"type\": \"PER\"}, {\"text\": \"काम्या पंजाबी\", \"type\": \"PER\"}, {\"text\": \"देबिना बनर्जी\", \"type\": \"PER\"}]}"}
+{"idx": 499, "output": "{\"entities\": [{\"text\": \"टीआरपी\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"श्रीलंका\", \"type\": \"LOC\"}, {\"text\": \"टेस्ट सीरीज\", \"type\": \"ORG\"}]}"}
+{"idx": 500, "output": "{\"entities\": [{\"text\": \"प्रशांत किशोर\", \"type\": \"PER\"}, {\"text\": \"राहुल गांधी\", \"type\": \"PER\"}]}"}
+{"idx": 501, "output": "{\"entities\": []}"}
+{"idx": 502, "output": "{\"entities\": []}"}
+{"idx": 503, "output": "{\"entities\": [{\"text\": \"प्रिंस नरुला\", \"type\": \"PER\"}, {\"text\": \"नोरा फातेही\", \"type\": \"PER\"}, {\"text\": \"दीप्ति अपहरण\", \"type\": \"ORG\"}]}"}
+{"idx": 504, "output": "{\"entities\": [{\"text\": \"बायर्न म्यूनिख\", \"type\": \"ORG\"}, {\"text\": \"फिलिप कोटिन्हो\", \"type\": \"PER\"}]}"}
+{"idx": 505, "output": "{\"entities\": [{\"text\": \"बिंदेश्वर पाठक\", \"type\": \"PER\"}, {\"text\": \"निक्की एशिया पुरस्कार\", \"type\": \"ORG\"}]}"}
+{"idx": 506, "output": "{\"entities\": [{\"text\": \"मनाली\", \"type\": \"LOC\"}]}"}
+{"idx": 507, "output": "{\"entities\": [{\"text\": \"अमित शाह\", \"type\": \"PER\"}, {\"text\": \"जय शाह\", \"type\": \"PER\"}, {\"text\": \"अनुराग ठाकुर\", \"type\": \"PER\"}, {\"text\": \"अरुण सिंह ठाकुर\", \"type\": \"PER\"}, {\"text\": \"कोषाध्यक्ष\", \"type\": \"ORG\"}]}"}
+{"idx": 508, "output": "{\"entities\": [{\"text\": \"चैंपियंस लीग\", \"type\": \"ORG\"}]}"}
+{"idx": 509, "output": "{\"entities\": [{\"text\": \"शहरी विकास मंत्रालय\", \"type\": \"ORG\"}, {\"text\": \"राजीव गाबा\", \"type\": \"PER\"}, {\"text\": \"गठित\", \"type\": \"ORG\"}, {\"text\": \"समिति\", \"type\": \"ORG\"}]}"}
+{"idx": 510, "output": "{\"entities\": [{\"text\": \"हरियाणा\", \"type\": \"LOC\"}, {\"text\": \"रोशन लाल\", \"type\": \"PER\"}]}"}
+{"idx": 511, "output": "{\"entities\": []}"}
+{"idx": 512, "output": "{\"entities\": [{\"text\": \"डॉक्टर आरएस शर्मा\", \"type\": \"PER\"}, {\"text\": \"इंजेक्शन\", \"type\": \"ORG\"}]}"}
+{"idx": 513, "output": "{\"entities\": [{\"text\": \"दीपिका पादुकोण\", \"type\": \"PER\"}]}"}
+{"idx": 514, "output": "{\"entities\": [{\"text\": \"न्यौल्था\", \"type\": \"LOC\"}, {\"text\": \"राजकुमार\", \"type\": \"PER\"}, {\"text\": \"अगवानपुर - पुरखास रोड\", \"type\": \"LOC\"}, {\"text\": \"राहुल भट्ठा कंपनी\", \"type\": \"ORG\"}]}"}
+{"idx": 515, "output": "{\"entities\": [{\"text\": \"टेंडर\", \"type\": \"ORG\"}, {\"text\": \"खाद्य आपूर्ति निगम\", \"type\": \"ORG\"}, {\"text\": \"सरकार\", \"type\": \"ORG\"}, {\"text\": \"वक्ता\", \"type\": \"PER\"}]}"}
+{"idx": 516, "output": "{\"entities\": [{\"text\": \"हिसार\", \"type\": \"LOC\"}, {\"text\": \"सर्व कर्मचारी संघ\", \"type\": \"ORG\"}, {\"text\": \"रामगोपाल\", \"type\": \"PER\"}]}"}
+{"idx": 517, "output": "{\"entities\": []}"}
+{"idx": 518, "output": "{\"entities\": [{\"text\": \"गणतंत्र दिवस\", \"type\": \"LOC\"}, {\"text\": \"प्रणब मुखर्जी\", \"type\": \"PER\"}]}"}
+{"idx": 519, "output": "{\"entities\": [{\"text\": \"नेशनल ला\", \"type\": \"ORG\"}, {\"text\": \"ला\", \"type\": \"ORG\"}, {\"text\": \"अदालत\", \"type\": \"ORG\"}, {\"text\": \"तहसील विधिक सेवा समिति\", \"type\": \"ORG\"}, {\"text\": \"मंजू चतुर्वेदी\", \"type\": \"PER\"}]}"}
+{"idx": 520, "output": "{\"entities\": [{\"text\": \"बड़ौली\", \"type\": \"LOC\"}, {\"text\": \"सुमन मल्लाैर\", \"type\": \"PER\"}, {\"text\": \"सुखबीर\", \"type\": \"PER\"}]}"}
+{"idx": 521, "output": "{\"entities\": [{\"text\": \"टाटा ट्रस्ट\", \"type\": \"ORG\"}, {\"text\": \"रतन टाटा\", \"type\": \"PER\"}]}"}
+{"idx": 522, "output": "{\"entities\": [{\"text\": \"स्वच्छ भारत मिशन\", \"type\": \"ORG\"}, {\"text\": \"प्रधानमंत्री नरेन्द्र मोदी\", \"type\": \"PER\"}, {\"text\": \"टाटा ट्रस्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 523, "output": "{\"entities\": [{\"text\": \"स्मृति ईरानी\", \"type\": \"PER\"}, {\"text\": \"प्रियंका गांधी\", \"type\": \"PER\"}, {\"text\": \"बुधवार\", \"type\": \"ORG\"}]}"}
+{"idx": 524, "output": "{\"entities\": [{\"text\": \"कराची\", \"type\": \"LOC\"}, {\"text\": \"मोहम्मद यूसुफ\", \"type\": \"PER\"}]}"}
+{"idx": 525, "output": "{\"entities\": [{\"text\": \"उत्तराखंड\", \"type\": \"LOC\"}, {\"text\": \"हरीश रावत\", \"type\": \"PER\"}]}"}
+{"idx": 526, "output": "{\"entities\": [{\"text\": \"एनपीडीआरआर\", \"type\": \"ORG\"}]}"}
+{"idx": 527, "output": "{\"entities\": [{\"text\": \"कोटरा सुल्तानाबाद\", \"type\": \"LOC\"}, {\"text\": \"डेंगू\", \"type\": \"ORG\"}, {\"text\": \"सीएमएचओ\", \"type\": \"PER\"}]}"}
+{"idx": 528, "output": "{\"entities\": [{\"text\": \"एसीबी\", \"type\": \"ORG\"}, {\"text\": \"दीपक राणा\", \"type\": \"PER\"}]}"}
+{"idx": 529, "output": "{\"entities\": [{\"text\": \"नालको\", \"type\": \"ORG\"}]}"}
+{"idx": 530, "output": "{\"entities\": [{\"text\": \"गांव चिडाव\", \"type\": \"LOC\"}]}"}
+{"idx": 531, "output": "{\"entities\": [{\"text\": \"मौत\", \"type\": \"PER\"}, {\"text\": \"सूमो\", \"type\": \"PER\"}, {\"text\": \"जगपाल\", \"type\": \"PER\"}, {\"text\": \"कैराना\", \"type\": \"LOC\"}, {\"text\": \"मुजफ्फरनगर\", \"type\": \"LOC\"}, {\"text\": \"निवासी\", \"type\": \"LOC\"}, {\"text\": \"जगपाल\", \"type\": \"PER\"}, {\"text\": \"लोनी बार्डर\", \"type\": \"LOC\"}, {\"text\": \"दूध की डेयरी\", \"type\": \"ORG\"}]}"}
+{"idx": 532, "output": "{\"entities\": [{\"text\": \"शफीपुर\", \"type\": \"LOC\"}]}"}
+{"idx": 533, "output": "{\"entities\": [{\"text\": \"कमलेश तिवारी\", \"type\": \"PER\"}, {\"text\": \"फिर\", \"type\": \"PER\"}, {\"text\": \"रंजीत बच्चन\", \"type\": \"PER\"}]}"}
+{"idx": 534, "output": "{\"entities\": [{\"text\": \"टीवी चैनल\", \"type\": \"ORG\"}]}"}
+{"idx": 535, "output": "{\"entities\": [{\"text\": \"योगी\", \"type\": \"PER\"}, {\"text\": \"शहजादे\", \"type\": \"PER\"}, {\"text\": \"युवराज\", \"type\": \"PER\"}, {\"text\": \"अखिलेश\", \"type\": \"PER\"}, {\"text\": \"राहुल\", \"type\": \"PER\"}]}"}
+{"idx": 536, "output": "{\"entities\": []}"}
+{"idx": 537, "output": "{\"entities\": [{\"text\": \"संक्रमित\", \"type\": \"ADJ\"}, {\"text\": \"डायरिया\", \"type\": \"ADJ\"}, {\"text\": \"जुकाम\", \"type\": \"ADJ\"}, {\"text\": \"सिर्फ़\", \"type\": \"ADJ\"}, {\"text\": \"अस्पतालों\", \"type\": \"ORG\"}, {\"text\": \"पास\", \"type\": \"LOC\"}, {\"text\": \"बैक्टीरिया\", \"type\": \"ORG\"}]}"}
+{"idx": 538, "output": "{\"entities\": [{\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 539, "output": "{\"entities\": [{\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 540, "output": "{\"entities\": [{\"text\": \"पंजाब\", \"type\": \"ORG\"}]}"}
+{"idx": 541, "output": "{\"entities\": []}"}
+{"idx": 542, "output": "{\"entities\": [{\"text\": \"यम्बक तिवारी\", \"type\": \"PER\"}, {\"text\": \"मयंक तिवारी\", \"type\": \"PER\"}]}"}
+{"idx": 543, "output": "{\"entities\": [{\"text\": \"भाजपा विधायक\", \"type\": \"PER\"}, {\"text\": \"एच। एस. फुल्का\", \"type\": \"PER\"}, {\"text\": \"कांग्रेस पार्टी की उम्मीदवार मीरा कुमार\", \"type\": \"ORG\"}]}"}
+{"idx": 544, "output": "{\"entities\": [{\"text\": \"राम मंदिर\", \"type\": \"LOC\"}, {\"text\": \"श्री श्री रविशंकर\", \"type\": \"PER\"}, {\"text\": \"भागवत\", \"type\": \"ORG\"}]}"}
+{"idx": 545, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय स्वयंसेवक संघ\", \"type\": \"ORG\"}, {\"text\": \"मधेपुरा\", \"type\": \"LOC\"}, {\"text\": \"वेद व्यास\", \"type\": \"PER\"}, {\"text\": \"कॉलेज\", \"type\": \"ORG\"}]}"}
+{"idx": 546, "output": "{\"entities\": [{\"text\": \"पथ संचलन\", \"type\": \"ORG\"}, {\"text\": \"रासबिहारी हाई स्कूल\", \"type\": \"LOC\"}]}"}
+{"idx": 547, "output": "{\"entities\": [{\"text\": \"संगठन\", \"type\": \"ORG\"}, {\"text\": \"मृतक संघ\", \"type\": \"ORG\"}, {\"text\": \"देश\", \"type\": \"LOC\"}, {\"text\": \"मीडिया\", \"type\": \"ORG\"}, {\"text\": \"जीवित लोग\", \"type\": \"LOC\"}, {\"text\": \"मृत घोषित करने वाले\", \"type\": \"LOC\"}, {\"text\": \"भ्रष्टाचार\", \"type\": \"ORG\"}, {\"text\": \"विरुद्ध\", \"type\": \"ORG\"}]}"}
+{"idx": 548, "output": "{\"entities\": [{\"text\": \"उत्तराखंड\", \"type\": \"LOC\"}, {\"text\": \"विजय बहुगुणा\", \"type\": \"PER\"}, {\"text\": \"अदालत\", \"type\": \"ORG\"}]}"}
+{"idx": 549, "output": "{\"entities\": [{\"text\": \"ब्रिटेन\", \"type\": \"LOC\"}, {\"text\": \"साइबर सुरक्षा केंद्र\", \"type\": \"ORG\"}, {\"text\": \"चार\", \"type\": \"NUM\"}, {\"text\": \"नए\", \"type\": \"NUM\"}]}"}
+{"idx": 550, "output": "{\"entities\": [{\"text\": \"रूस\", \"type\": \"ORG\"}, {\"text\": \"सेर्गेइ स्क्रिपाल\", \"type\": \"PER\"}, {\"text\": \"यूलिया स्क्रिपाल\", \"type\": \"PER\"}]}"}
+{"idx": 551, "output": "{\"entities\": [{\"text\": \"यॉर्कशायर\", \"type\": \"LOC\"}, {\"text\": \"मार्टिक विलीस\", \"type\": \"PER\"}]}"}
+{"idx": 552, "output": "{\"entities\": [{\"text\": \"चंकी पांडे\", \"type\": \"PER\"}, {\"text\": \"राजपाल यादव\", \"type\": \"PER\"}, {\"text\": \"वरीना हुसैन\", \"type\": \"PER\"}, {\"text\": \"टीवी ऐक्ट्रेस\", \"type\": \"PER\"}, {\"text\": \"देवोलीना भट्टाचार्जी\", \"type\": \"PER\"}, {\"text\": \"अंकिता लोखंडे\", \"type\": \"PER\"}, {\"text\": \"राकेश वशिष्ठ\", \"type\": \"PER\"}, {\"text\": \"माहिका शर्मा\", \"type\": \"PER\"}, {\"text\": \"डैनी डी\", \"type\": \"PER\"}, {\"text\": \"जीत\", \"type\": \"PER\"}, {\"text\": \"सांसद\", \"type\": \"PER\"}, {\"text\": \"चिराग पासवान\", \"type\": \"PER\"}, {\"text\": \"बॉक्सर\", \"type\": \"PER\"}, {\"text\": \"विजेंद्र सिंह\", \"type\": \"PER\"}, {\"text\": \"राहुल खंड"}
+{"idx": 553, "output": "{\"entities\": [{\"text\": \"आईसीआईसीआई बैंक\", \"type\": \"ORG\"}, {\"text\": \"नक्सल\", \"type\": \"ORG\"}, {\"text\": \"वेट\", \"type\": \"ORG\"}, {\"text\": \"अंडरवेट\", \"type\": \"ORG\"}, {\"text\": \"वित्त वर्ष 2018\", \"type\": \"PER\"}, {\"text\": \"वित्त वर्ष 2019\", \"type\": \"PER\"}, {\"text\": \"आय अनुमान\", \"type\": \"PER\"}, {\"text\": \"7 प्रतिशत\", \"type\": \"PER\"}, {\"text\": \"5 प्रतिशत\", \"type\": \"PER\"}]}"}
+{"idx": 554, "output": "{\"entities\": [{\"text\": \"कलेक्टर\", \"type\": \"PER\"}, {\"text\": \"निरीक्षण\", \"type\": \"ORG\"}, {\"text\": \"आदिम जाति\", \"type\": \"LOC\"}, {\"text\": \"कल्याण विभाग\", \"type\": \"ORG\"}, {\"text\": \"छात्रावास\", \"type\": \"LOC\"}]}"}
+{"idx": 555, "output": "{\"entities\": [{\"text\": \"मेरठ\", \"type\": \"LOC\"}, {\"text\": \"भीमा नायक\", \"type\": \"PER\"}]}"}
+{"idx": 556, "output": "{\"entities\": [{\"text\": \"एयर इंडिया\", \"type\": \"ORG\"}]}"}
+{"idx": 557, "output": "{\"entities\": [{\"text\": \"कंगारू\", \"type\": \"ORG\"}, {\"text\": \"ग्लेन मैक्सवेल\", \"type\": \"PER\"}]}"}
+{"idx": 558, "output": "{\"entities\": [{\"text\": \"डॉ\", \"type\": \"PER\"}, {\"text\": \"मनमोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 559, "output": "{\"entities\": [{\"text\": \"ज़फ़र हुसैन\", \"type\": \"PER\"}]}"}
+{"idx": 560, "output": "{\"entities\": [{\"text\": \"योगी आदित्यनाथ\", \"type\": \"PER\"}, {\"text\": \"राज्यपाल राम\", \"type\": \"PER\"}]}"}
+{"idx": 561, "output": "{\"entities\": [{\"text\": \"पीएम मोदी\", \"type\": \"PER\"}, {\"text\": \"टीबी\", \"type\": \"ORG\"}]}"}
+{"idx": 562, "output": "{\"entities\": [{\"text\": \"इंद्रपुरी\", \"type\": \"LOC\"}, {\"text\": \"सुमित कुमार\", \"type\": \"PER\"}, {\"text\": \"सचिन\", \"type\": \"PER\"}, {\"text\": \"विकास सिंह\", \"type\": \"PER\"}, {\"text\": \"शशांक कुमार यादव\", \"type\": \"PER\"}]}"}
+{"idx": 563, "output": "{\"entities\": [{\"text\": \"धोनी\", \"type\": \"PER\"}]}"}
+{"idx": 564, "output": "{\"entities\": [{\"text\": \"नीतीश सरकार\", \"type\": \"ORG\"}, {\"text\": \"तेजस्वी यादव\", \"type\": \"PER\"}, {\"text\": \"बंगला\", \"type\": \"LOC\"}, {\"text\": \"देशरत्न मार्ग\", \"type\": \"LOC\"}, {\"text\": \"पोलो रोड\", \"type\": \"LOC\"}]}"}
+{"idx": 565, "output": "{\"entities\": [{\"text\": \"मप्र\", \"type\": \"ORG\"}, {\"text\": \"भोपाल\", \"type\": \"LOC\"}, {\"text\": \"बाजार मूल्य\", \"type\": \"LOC\"}, {\"text\": \"गाइड - लाइन\", \"type\": \"ORG\"}, {\"text\": \"पूर्व में लगायी गई रोक\", \"type\": \"ORG\"}]}"}
+{"idx": 566, "output": "{\"entities\": [{\"text\": \"विराट\", \"type\": \"PER\"}, {\"text\": \"किरण\", \"type\": \"PER\"}]}"}
+{"idx": 567, "output": "{\"entities\": [{\"text\": \"एसआई अस्पताल\", \"type\": \"ORG\"}]}"}
+{"idx": 568, "output": "{\"entities\": [{\"text\": \"नेपाल दूरसंचार अथॉरिटी\", \"type\": \"ORG\"}, {\"text\": \"पबग\", \"type\": \"ORG\"}, {\"text\": \"काठमांडू\", \"type\": \"LOC\"}, {\"text\": \"मेट्रोपोलिटन क्राइम डिवीजन\", \"type\": \"ORG\"}, {\"text\": \"धीरज प्रताप सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 569, "output": "{\"entities\": [{\"text\": \"बादल\", \"type\": \"PER\"}, {\"text\": \"प्रकाश ङ्क्षसह\", \"type\": \"PER\"}, {\"text\": \"5 तख्तों के जत्थेदार\", \"type\": \"ORG\"}, {\"text\": \"25 नवम्बर\", \"type\": \"DATE\"}]}"}
+{"idx": 570, "output": "{\"entities\": [{\"text\": \"इलाहाबाद हाइकोर्ट\", \"type\": \"ORG\"}, {\"text\": \"डीपी सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 571, "output": "{\"entities\": [{\"text\": \"उत्तराखण्ड\", \"type\": \"LOC\"}, {\"text\": \"क्रांतिदल\", \"type\": \"ORG\"}, {\"text\": \"इंद्रमणी बडोनी\", \"type\": \"LOC\"}, {\"text\": \"राज्यपाल\", \"type\": \"ORG\"}]}"}
+{"idx": 572, "output": "{\"entities\": [{\"text\": \"आपको बता दें\", \"type\": \"PER\"}, {\"text\": \"मसाला डोसा\", \"type\": \"LOC\"}, {\"text\": \"स्टफ्ड सिंघाड़े\", \"type\": \"ORG\"}, {\"text\": \"ट्विस्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 573, "output": "{\"entities\": [{\"text\": \"मनोहर लाल\", \"type\": \"PER\"}, {\"text\": \"फरीदाबाद\", \"type\": \"LOC\"}, {\"text\": \"बडखल\", \"type\": \"LOC\"}]}"}
+{"idx": 574, "output": "{\"entities\": [{\"text\": \"आर - पार\", \"type\": \"ORG\"}]}"}
+{"idx": 575, "output": "{\"entities\": [{\"text\": \"राजीव गांधी\", \"type\": \"PER\"}, {\"text\": \"बॉबी\", \"type\": \"PER\"}, {\"text\": \"नगर निगम\", \"type\": \"ORG\"}]}"}
+{"idx": 576, "output": "{\"entities\": [{\"text\": \"मुलाना\", \"type\": \"LOC\"}, {\"text\": \"राजबीर बराड़ा\", \"type\": \"PER\"}, {\"text\": \"इनेलो\", \"type\": \"ORG\"}]}"}
+{"idx": 577, "output": "{\"entities\": [{\"text\": \"रणदीप आर्य\", \"type\": \"PER\"}, {\"text\": \"बिजली विभाग\", \"type\": \"ORG\"}, {\"text\": \"ट्रांसफार्मर\", \"type\": \"ORG\"}, {\"text\": \"केबल\", \"type\": \"ORG\"}, {\"text\": \"किसान\", \"type\": \"PER\"}]}"}
+{"idx": 578, "output": "{\"entities\": [{\"text\": \"जेटली\", \"type\": \"PER\"}, {\"text\": \"दिल्ली क्रिकेट क्लब\", \"type\": \"ORG\"}, {\"text\": \"बीसीसीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 579, "output": "{\"entities\": [{\"text\": \"सार्वजनिक क्षेत्र की तेल कंपनियों\", \"type\": \"ORG\"}, {\"text\": \"भारत सरकार\", \"type\": \"ORG\"}, {\"text\": \"राज्य\", \"type\": \"LOC\"}, {\"text\": \"एथनॉल\", \"type\": \"LOC\"}, {\"text\": \"रिफाइनरी\", \"type\": \"ORG\"}, {\"text\": \"11 राज्य\", \"type\": \"LOC\"}]}"}
+{"idx": 580, "output": "{\"entities\": [{\"text\": \"नई दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"निर्वाचन आयोग\", \"type\": \"ORG\"}, {\"text\": \"असम\", \"type\": \"LOC\"}, {\"text\": \"राष्ट्रीय नागरिक रजिस्टर\", \"type\": \"ORG\"}, {\"text\": \"चुनावी कानून\", \"type\": \"ORG\"}, {\"text\": \"लोकसभा\", \"type\": \"ORG\"}, {\"text\": \"एनआरसी\", \"type\": \"ORG\"}, {\"text\": \"वोट\", \"type\": \"ORG\"}]}"}
+{"idx": 581, "output": "{\"entities\": [{\"text\": \"हिमाचल दवा नियंत्रक प्राधिकरण\", \"type\": \"ORG\"}]}"}
+{"idx": 582, "output": "{\"entities\": [{\"text\": \"पूर्व सांसद\", \"type\": \"PER\"}, {\"text\": \"सैनी\", \"type\": \"PER\"}, {\"text\": \"शनिवार\", \"type\": \"LOC\"}, {\"text\": \"अनाजमंडी\", \"type\": \"LOC\"}]}"}
+{"idx": 583, "output": "{\"entities\": [{\"text\": \"भारतीय सेना\", \"type\": \"ORG\"}, {\"text\": \"पांच कमांडो\", \"type\": \"ORG\"}, {\"text\": \"कल\", \"type\": \"PER\"}, {\"text\": \"जम्मू - कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"पुंछ सेक्टर\", \"type\": \"LOC\"}, {\"text\": \"नियंत्रण रेखा\", \"type\": \"LOC\"}, {\"text\": \"पाकिस्तानी सैनिक\", \"type\": \"PER\"}, {\"text\": \"तीन पाकिस्तानी सैनिक\", \"type\": \"PER\"}]}"}
+{"idx": 584, "output": "{\"entities\": [{\"text\": \"डॉ राजेन्द्र प्रसाद\", \"type\": \"PER\"}, {\"text\": \"बाबा साहेब भीमराव अंबेडकर\", \"type\": \"PER\"}, {\"text\": \"सरदार पटेल\", \"type\": \"PER\"}, {\"text\": \"मौलाना आजाद\", \"type\": \"PER\"}, {\"text\": \"सुचेता कृपलानी\", \"type\": \"PER\"}, {\"text\": \"अनेक अनगिनत महापुरुष\", \"type\": \"ORG\"}]}"}
+{"idx": 585, "output": "{\"entities\": [{\"text\": \"श्रेष्ठ\", \"type\": \"PER\"}, {\"text\": \"रवींद्रनाथ ठाकुर\", \"type\": \"PER\"}, {\"text\": \"कविवर\", \"type\": \"ORG\"}]}"}
+{"idx": 586, "output": "{\"entities\": [{\"text\": \"एचपीसीए\", \"type\": \"ORG\"}, {\"text\": \"अनुराग ठाकुर\", \"type\": \"PER\"}, {\"text\": \"प्रदेश के तीन खिलाडि़यों\", \"type\": \"PER\"}]}"}
+{"idx": 587, "output": "{\"entities\": [{\"text\": \"अरुण गुप्ता\", \"type\": \"PER\"}, {\"text\": \"विद्यालय\", \"type\": \"ORG\"}]}"}
+{"idx": 588, "output": "{\"entities\": [{\"text\": \"शिवगंगा\", \"type\": \"LOC\"}, {\"text\": \"लोकसभा\", \"type\": \"ORG\"}, {\"text\": \"चिदंबरम\", \"type\": \"PER\"}, {\"text\": \"कार्ती\", \"type\": \"PER\"}]}"}
+{"idx": 589, "output": "{\"entities\": [{\"text\": \"देश\", \"type\": \"LOC\"}, {\"text\": \"कोलकाता\", \"type\": \"LOC\"}, {\"text\": \"बीसी रॉय बच्चा अस्पताल\", \"type\": \"ORG\"}, {\"text\": \"122\", \"type\": \"PER\"}, {\"text\": \"2013\", \"type\": \"PER\"}, {\"text\": \"गोरखपुर\", \"type\": \"LOC\"}, {\"text\": \"आक्सीजन\", \"type\": \"ORG\"}, {\"text\": \"साठ से ज्यादा बच्चों\", \"type\": \"PER\"}, {\"text\": \"दम तोड़ा\", \"type\": \"PER\"}]}"}
+{"idx": 590, "output": "{\"entities\": [{\"text\": \"एसके त्यागी\", \"type\": \"PER\"}, {\"text\": \"डीएन चौबे\", \"type\": \"PER\"}, {\"text\": \"मनोज श्रीवास्तव\", \"type\": \"PER\"}, {\"text\": \"राम औतार\", \"type\": \"PER\"}, {\"text\": \"मीना\", \"type\": \"PER\"}, {\"text\": \"अनुप शर्मा\", \"type\": \"PER\"}, {\"text\": \"लखनऊ\", \"type\": \"LOC\"}, {\"text\": \"आरके पांडेय\", \"type\": \"PER\"}, {\"text\": \"फिरोजपुर\", \"type\": \"LOC\"}, {\"text\": \"दलजीत सिंह\", \"type\": \"PER\"}, {\"text\": \"अंबाला\", \"type\": \"LOC\"}, {\"text\": \"मुरादाबाद\", \"type\": \"LOC\"}]}"}
+{"idx": 591, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"हरियाणा\", \"type\": \"LOC\"}, {\"text\": \"हिमाचल प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"उत्तराखंड\", \"type\": \"LOC\"}, {\"text\": \"यूपी\", \"type\": \"LOC\"}]}"}
+{"idx": 592, "output": "{\"entities\": [{\"text\": \"आंध्रप्रदेश\", \"type\": \"LOC\"}, {\"text\": \"पश्चिम बंगाल\", \"type\": \"LOC\"}, {\"text\": \"सीबीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 593, "output": "{\"entities\": [{\"text\": \"ज्योतिर्विद\", \"type\": \"ORG\"}, {\"text\": \"जनार्दन शुक्ला\", \"type\": \"PER\"}, {\"text\": \"अटल\", \"type\": \"PER\"}, {\"text\": \"सुहागिनें\", \"type\": \"ORG\"}, {\"text\": \"हरतालिका\", \"type\": \"ORG\"}, {\"text\": \"तीज व्रत\", \"type\": \"ORG\"}]}"}
+{"idx": 594, "output": "{\"entities\": [{\"text\": \"नरेंद्र मोदी\", \"type\": \"PER\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}]}"}
+{"idx": 595, "output": "{\"entities\": [{\"text\": \"कैप्टन अभिमन्यु\", \"type\": \"PER\"}, {\"text\": \"खाप व्यवस्था\", \"type\": \"ORG\"}]}"}
+{"idx": 596, "output": "{\"entities\": []}"}
+{"idx": 597, "output": "{\"entities\": [{\"text\": \"न्यूज 24\", \"type\": \"ORG\"}, {\"text\": \"एनडीटीवी इंडिया\", \"type\": \"ORG\"}, {\"text\": \"जी न्यूज\", \"type\": \"ORG\"}, {\"text\": \"आईबीएन7\", \"type\": \"ORG\"}, {\"text\": \"चौथा\", \"type\": \"LOC\"}, {\"text\": \"काबिज\", \"type\": \"ADJ\"}]}"}
+{"idx": 598, "output": "{\"entities\": []}"}
+{"idx": 599, "output": "{\"entities\": [{\"text\": \"थाइलैंड\", \"type\": \"LOC\"}, {\"text\": \"मलेशिया\", \"type\": \"LOC\"}, {\"text\": \"ईन्डोनेशिया\", \"type\": \"LOC\"}, {\"text\": \"सिंगापुर\", \"type\": \"LOC\"}, {\"text\": \"फिलिपीन\", \"type\": \"LOC\"}, {\"text\": \"बर्मा\", \"type\": \"LOC\"}, {\"text\": \"ब्रिटेन\", \"type\": \"ORG\"}, {\"text\": \"फ़्रांस\", \"type\": \"ORG\"}, {\"text\": \"हॉलैंड\", \"type\": \"ORG\"}]}"}
+{"idx": 600, "output": "{\"entities\": [{\"text\": \"मुख्यमंत्री\", \"type\": \"PER\"}, {\"text\": \"वसुन्धरा राजे\", \"type\": \"PER\"}]}"}
+{"idx": 601, "output": "{\"entities\": [{\"text\": \"दिव्या जीवन\", \"type\": \"ORG\"}, {\"text\": \"लेकिन\", \"type\": \"CONJ\"}, {\"text\": \"दिल्ली की टेलीमार्केटिंग कंपनी\", \"type\": \"ORG\"}, {\"text\": \"नाम\", \"type\": \"LOC\"}, {\"text\": \"किट\", \"type\": \"LOC\"}, {\"text\": \"पुलिस\", \"type\": \"ORG\"}, {\"text\": \"मामला\", \"type\": \"LOC\"}]}"}
+{"idx": 602, "output": "{\"entities\": [{\"text\": \"मोदी\", \"type\": \"PER\"}, {\"text\": \"सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 603, "output": "{\"entities\": [{\"text\": \"अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स\", \"type\": \"ORG\"}]}"}
+{"idx": 604, "output": "{\"entities\": [{\"text\": \"राजौंद\", \"type\": \"LOC\"}]}"}
+{"idx": 605, "output": "{\"entities\": [{\"text\": \"बाबरिया\", \"type\": \"LOC\"}, {\"text\": \"नर्मदा प्रसाद अहिरवार\", \"type\": \"PER\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}]}"}
+{"idx": 606, "output": "{\"entities\": [{\"text\": \"भारतीय मुक्केबाजी फैडरेशन\", \"type\": \"ORG\"}, {\"text\": \"इनेलो विधायक\", \"type\": \"ORG\"}, {\"text\": \"अभय सिंह चौटाला\", \"type\": \"PER\"}, {\"text\": \"आईओए\", \"type\": \"ORG\"}, {\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"आईओए\", \"type\": \"ORG\"}, {\"text\": \"केसर डागर\", \"type\": \"PER\"}, {\"text\": \"हरियाणा राज्य कबड्डी संघ\", \"type\": \"ORG\"}]}"}
+{"idx": 607, "output": "{\"entities\": [{\"text\": \"नारायण साईं\", \"type\": \"PER\"}, {\"text\": \"पुलिस\", \"type\": \"ORG\"}, {\"text\": \"रिश्वत\", \"type\": \"PER\"}, {\"text\": \"रेप\", \"type\": \"PER\"}]}"}
+{"idx": 608, "output": "{\"entities\": [{\"text\": \"कपिल शर्मा\", \"type\": \"PER\"}, {\"text\": \"अमिताभ बच्चन\", \"type\": \"PER\"}]}"}
+{"idx": 609, "output": "{\"entities\": [{\"text\": \"मंत्री\", \"type\": \"PER\"}, {\"text\": \"खटीक\", \"type\": \"PER\"}, {\"text\": \"राजसमंद\", \"type\": \"ORG\"}, {\"text\": \"राजसमंद\", \"type\": \"ORG\"}, {\"text\": \"माहेश्वरी\", \"type\": \"ORG\"}, {\"text\": \"अतिरिक्त कलक्टर\", \"type\": \"ORG\"}, {\"text\": \"ब्रजमोहन बैरवा\", \"type\": \"ORG\"}, {\"text\": \"जिला न्यायालाय\", \"type\": \"ORG\"}, {\"text\": \"एफआईआर\", \"type\": \"ORG\"}, {\"text\": \"दायरा\", \"type\": \"ORG\"}]}"}
+{"idx": 610, "output": "{\"entities\": []}"}
+{"idx": 611, "output": "{\"entities\": []}"}
+{"idx": 612, "output": "{\"entities\": [{\"text\": \"प्रताप कुशवाह\", \"type\": \"PER\"}, {\"text\": \"डालचंद यादव\", \"type\": \"PER\"}, {\"text\": \"यादव\", \"type\": \"PER\"}, {\"text\": \"जहांगीराबाद\", \"type\": \"LOC\"}, {\"text\": \"राकेश यादव\", \"type\": \"PER\"}, {\"text\": \"यादव मोहल्ला\", \"type\": \"LOC\"}, {\"text\": \"पुरानी विधानसभा\", \"type\": \"LOC\"}, {\"text\": \"जहांगीराबाद\", \"type\": \"LOC\"}]}"}
+{"idx": 613, "output": "{\"entities\": [{\"text\": \"सविता ( पुनिया )\", \"type\": \"PER\"}]}"}
+{"idx": 614, "output": "{\"entities\": [{\"text\": \"विदेशमंत्री\", \"type\": \"PER\"}, {\"text\": \"मुहम्मद जवाद ज़रीफ़\", \"type\": \"PER\"}, {\"text\": \"आसियान संघ\", \"type\": \"ORG\"}, {\"text\": \"ईरान\", \"type\": \"ORG\"}, {\"text\": \"ईरान\", \"type\": \"LOC\"}, {\"text\": \"संबंध\", \"type\": \"LOC\"}, {\"text\": \"अधारिक रूप से\", \"type\": \"LOC\"}, {\"text\": \"ईरान\", \"type\": \"LOC\"}, {\"text\": \"अधिकारी\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"}, {\"text\": \"सहमति\", \"type\": \"LOC\"},"}
+{"idx": 615, "output": "{\"entities\": [{\"text\": \"मोदी\", \"type\": \"PER\"}, {\"text\": \"डॉटर\", \"type\": \"PER\"}]}"}
+{"idx": 616, "output": "{\"entities\": [{\"text\": \"जींद\", \"type\": \"LOC\"}, {\"text\": \"हप्र\", \"type\": \"LOC\"}, {\"text\": \"एकलव्य स्टेडियम\", \"type\": \"LOC\"}, {\"text\": \"गेट\", \"type\": \"LOC\"}, {\"text\": \"रविवार\", \"type\": \"LOC\"}, {\"text\": \"सायं\", \"type\": \"LOC\"}, {\"text\": \"4\", \"type\": \"NUM\"}, {\"text\": \"बाइक\", \"type\": \"NUM\"}, {\"text\": \"8\", \"type\": \"NUM\"}, {\"text\": \"10\", \"type\": \"NUM\"}, {\"text\": \"युवक\", \"type\": \"PER\"}, {\"text\": \"अक्षय\", \"type\": \"PER\"}, {\"text\": \"18\", \"type\": \"PER\"}]}"}
+{"idx": 617, "output": "{\"entities\": [{\"text\": \"याकूब मेमन\", \"type\": \"PER\"}]}"}
+{"idx": 618, "output": "{\"entities\": [{\"text\": \"याकूब\", \"type\": \"PER\"}, {\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}, {\"text\": \"चीफ जस्टिस\", \"type\": \"PER\"}, {\"text\": \"एच। एल दत्तू\", \"type\": \"PER\"}, {\"text\": \"नई बेंच\", \"type\": \"LOC\"}]}"}
+{"idx": 619, "output": "{\"entities\": [{\"text\": \"हिट एंड रन\", \"type\": \"ORG\"}]}"}
+{"idx": 620, "output": "{\"entities\": [{\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}, {\"text\": \"महाराष्ट्र सरकार\", \"type\": \"ORG\"}, {\"text\": \"सलमान खान\", \"type\": \"PER\"}]}"}
+{"idx": 621, "output": "{\"entities\": [{\"text\": \"सालमान खान\", \"type\": \"PER\"}]}"}
+{"idx": 622, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"मनप्रीत सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 623, "output": "{\"entities\": [{\"text\": \"शिमला\", \"type\": \"LOC\"}, {\"text\": \"कानपुर\", \"type\": \"LOC\"}, {\"text\": \"तुषार सिंह नेगी\", \"type\": \"PER\"}]}"}
+{"idx": 624, "output": "{\"entities\": [{\"text\": \"फाइनैंशल इंटेलिजेंस यूनिट\", \"type\": \"ORG\"}, {\"text\": \"बैंक\", \"type\": \"ORG\"}]}"}
+{"idx": 625, "output": "{\"entities\": [{\"text\": \"लाल बहादुर सिंह\", \"type\": \"PER\"}, {\"text\": \"बैंक ऑफ इंडिया\", \"type\": \"ORG\"}, {\"text\": \"बैंक खातों\", \"type\": \"ORG\"}, {\"text\": \"नगदी\", \"type\": \"NATURAL\"}]}"}
+{"idx": 626, "output": "{\"entities\": [{\"text\": \"बैंक ऑफ इंडिया\", \"type\": \"ORG\"}, {\"text\": \"लाल बहादुर सिंह\", \"type\": \"PER\"}, {\"text\": \"एना\", \"type\": \"ORG\"}, {\"text\": \"शाखा\", \"type\": \"LOC\"}, {\"text\": \"कुल\", \"type\": \"LOC\"}, {\"text\": \"रकम\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़\", \"type\": \"LOC\"}, {\"text\": \"करोड़"}
+{"idx": 627, "output": "{\"entities\": [{\"text\": \"संजय लीला भंसाली\", \"type\": \"PER\"}, {\"text\": \"पद्मावती\", \"type\": \"ORG\"}]}"}
+{"idx": 628, "output": "{\"entities\": []}"}
+{"idx": 629, "output": "{\"entities\": [{\"text\": \"राज्य वित्त आयोग\", \"type\": \"ORG\"}, {\"text\": \"बुनियादी सुविधा कोष\", \"type\": \"ORG\"}, {\"text\": \"पंजीकरण शुल्क\", \"type\": \"ORG\"}, {\"text\": \"विकास कोष\", \"type\": \"ORG\"}]}"}
+{"idx": 630, "output": "{\"entities\": []}"}
+{"idx": 631, "output": "{\"entities\": [{\"text\": \"केजरीवाल\", \"type\": \"PER\"}]}"}
+{"idx": 632, "output": "{\"entities\": [{\"text\": \"व्यापम\", \"type\": \"ORG\"}, {\"text\": \"स्टूडेंट्स\", \"type\": \"ORG\"}]}"}
+{"idx": 633, "output": "{\"entities\": [{\"text\": \"बीसीसीआई\", \"type\": \"ORG\"}, {\"text\": \"धोनी\", \"type\": \"PER\"}]}"}
+{"idx": 634, "output": "{\"entities\": []}"}
+{"idx": 635, "output": "{\"entities\": [{\"text\": \"प्रदेश\", \"type\": \"ORG\"}, {\"text\": \"सामाजिक न्याय एवं अधिकारिता विभाग\", \"type\": \"ORG\"}, {\"text\": \"जिला\", \"type\": \"LOC\"}, {\"text\": \"107\", \"type\": \"PER\"}, {\"text\": \"केंद्र\", \"type\": \"PER\"}, {\"text\": \"80\", \"type\": \"PER\"}, {\"text\": \"27\", \"type\": \"PER\"}]}"}
+{"idx": 636, "output": "{\"entities\": []}"}
+{"idx": 637, "output": "{\"entities\": [{\"text\": \"उद्धव ठाकरे\", \"type\": \"PER\"}]}"}
+{"idx": 638, "output": "{\"entities\": [{\"text\": \"पुर्तगाल\", \"type\": \"LOC\"}, {\"text\": \"क्रिस्टियानो रोनाल्डो\", \"type\": \"PER\"}]}"}
+{"idx": 639, "output": "{\"entities\": [{\"text\": \"महिला\", \"type\": \"PER\"}, {\"text\": \"डर गिपल\", \"type\": \"ORG\"}]}"}
+{"idx": 640, "output": "{\"entities\": [{\"text\": \"समुद्री शिपिंग\", \"type\": \"ORG\"}, {\"text\": \"वैश्विक गैस शिखर सम्मेलन\", \"type\": \"ORG\"}]}"}
+{"idx": 641, "output": "{\"entities\": [{\"text\": \"इंडिया - चाइना बॉर्डर रोड\", \"type\": \"ORG\"}]}"}
+{"idx": 642, "output": "{\"entities\": [{\"text\": \"धोलेड़ा\", \"type\": \"LOC\"}, {\"text\": \"क्रेशर\", \"type\": \"ORG\"}, {\"text\": \"अरावली\", \"type\": \"LOC\"}, {\"text\": \"वन\", \"type\": \"LOC\"}, {\"text\": \"खनन\", \"type\": \"ORG\"}, {\"text\": \"मलबा\", \"type\": \"ORG\"}, {\"text\": \"डाल दिया गया\", \"type\": \"VERB\"}]}"}
+{"idx": 643, "output": "{\"entities\": [{\"text\": \"इंडिया ग्रीन\", \"type\": \"ORG\"}, {\"text\": \"रॉबिन उथप्पा\", \"type\": \"PER\"}, {\"text\": \"कुलदीप यादव\", \"type\": \"PER\"}, {\"text\": \"सुरेश रैना\", \"type\": \"PER\"}]}"}
+{"idx": 644, "output": "{\"entities\": [{\"text\": \"अरुण जेटली\", \"type\": \"PER\"}, {\"text\": \"आरबीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 645, "output": "{\"entities\": [{\"text\": \"मेदांता अस्पताल\", \"type\": \"LOC\"}, {\"text\": \"जज\", \"type\": \"PER\"}, {\"text\": \"रितु\", \"type\": \"PER\"}]}"}
+{"idx": 646, "output": "{\"entities\": [{\"text\": \"राष्ट्रीय उत्थान रामलीला क्लब\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार\", \"type\": \"ORG\"}, {\"text\": \"रामलीला कलाकार"}
+{"idx": 647, "output": "{\"entities\": [{\"text\": \"आचार संहिता\", \"type\": \"ORG\"}, {\"text\": \"जन प्रतिनिधि\", \"type\": \"ORG\"}, {\"text\": \"राम\", \"type\": \"PER\"}, {\"text\": \"आशाराम डूडी\", \"type\": \"PER\"}]}"}
+{"idx": 648, "output": "{\"entities\": [{\"text\": \"मनोज चुघ धरना\", \"type\": \"PER\"}, {\"text\": \"एसोसिएशन\", \"type\": \"ORG\"}]}"}
+{"idx": 649, "output": "{\"entities\": [{\"text\": \"मुख्यमंत्री जयराम ठाकुर\", \"type\": \"PER\"}, {\"text\": \"शहीद\", \"type\": \"PER\"}, {\"text\": \"पिता\", \"type\": \"PER\"}, {\"text\": \"परिवार वालों\", \"type\": \"ORG\"}]}"}
+{"idx": 650, "output": "{\"entities\": [{\"text\": \"वि किशन\", \"type\": \"PER\"}, {\"text\": \"पीताम्बर\", \"type\": \"ORG\"}, {\"text\": \"फिल्म\", \"type\": \"ORG\"}, {\"text\": \"बॉलीवुड\", \"type\": \"ORG\"}, {\"text\": \"1992\", \"type\": \"NUM\"}]}"}
+{"idx": 651, "output": "{\"entities\": [{\"text\": \"उत्तर प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"इलाहाबाद\", \"type\": \"LOC\"}, {\"text\": \"बहुजन समाज पार्टी\", \"type\": \"ORG\"}, {\"text\": \"नेता\", \"type\": \"PER\"}]}"}
+{"idx": 652, "output": "{\"entities\": [{\"text\": \"धार - बदनावर रोड़\", \"type\": \"LOC\"}, {\"text\": \"राजोद\", \"type\": \"ORG\"}, {\"text\": \"थाने\", \"type\": \"ORG\"}, {\"text\": \"टीआई दिनेश सिंह राठौर\", \"type\": \"PER\"}]}"}
+{"idx": 653, "output": "{\"entities\": [{\"text\": \"बरवानी ज़िले\", \"type\": \"LOC\"}, {\"text\": \"बलवाड़ी - सेंधवा रोड\", \"type\": \"LOC\"}, {\"text\": \"मनोज ठाकरे\", \"type\": \"PER\"}]}"}
+{"idx": 654, "output": "{\"entities\": [{\"text\": \"देश\", \"type\": \"LOC\"}, {\"text\": \"75 हजार करोड़ रुपये\", \"type\": \"PER\"}]}"}
+{"idx": 655, "output": "{\"entities\": []}"}
+{"idx": 656, "output": "{\"entities\": [{\"text\": \"इंग्लैंड\", \"type\": \"ORG\"}, {\"text\": \"रामचंद्र गुहा\", \"type\": \"PER\"}]}"}
+{"idx": 657, "output": "{\"entities\": [{\"text\": \"वाजपेयी\", \"type\": \"PER\"}, {\"text\": \"नागपुर\", \"type\": \"LOC\"}, {\"text\": \"रेशिमबाग\", \"type\": \"LOC\"}, {\"text\": \"आरएसएस\", \"type\": \"ORG\"}]}"}
+{"idx": 658, "output": "{\"entities\": [{\"text\": \"बठिंडा\", \"type\": \"LOC\"}, {\"text\": \"अर्जुन राम मेघवाल\", \"type\": \"PER\"}]}"}
+{"idx": 659, "output": "{\"entities\": [{\"text\": \"रोहतक\", \"type\": \"LOC\"}, {\"text\": \"दीपेंद्र हुड्डा\", \"type\": \"PER\"}]}"}
+{"idx": 660, "output": "{\"entities\": [{\"text\": \"राज्य सरकार\", \"type\": \"ORG\"}]}"}
+{"idx": 661, "output": "{\"entities\": [{\"text\": \"नरेंद्र अत्री\", \"type\": \"PER\"}]}"}
+{"idx": 662, "output": "{\"entities\": [{\"text\": \"फरीदाबाद\", \"type\": \"LOC\"}, {\"text\": \"एनएसयूआई\", \"type\": \"ORG\"}, {\"text\": \"पुतला\", \"type\": \"ORG\"}, {\"text\": \"मुख्यमंत्री मनोहरलाल खट्टर\", \"type\": \"PER\"}]}"}
+{"idx": 663, "output": "{\"entities\": [{\"text\": \"देवीलाल\", \"type\": \"PER\"}, {\"text\": \"जनता पार्टी\", \"type\": \"ORG\"}]}"}
+{"idx": 664, "output": "{\"entities\": [{\"text\": \"अबिरल तिवारी\", \"type\": \"PER\"}, {\"text\": \"राकेश\", \"type\": \"PER\"}, {\"text\": \"सदर एचडीएम अबुल कलाम\", \"type\": \"PER\"}, {\"text\": \"तहसीलदार दुर्गेश यादव\", \"type\": \"PER\"}, {\"text\": \"संजय कुमार\", \"type\": \"PER\"}, {\"text\": \"सीओ सदर इरफान नासिर खान\", \"type\": \"PER\"}, {\"text\": \"सीओ देवआनंद\", \"type\": \"PER\"}]}"}
+{"idx": 665, "output": "{\"entities\": [{\"text\": \"कोहली\", \"type\": \"PER\"}, {\"text\": \"इंग्लैंड\", \"type\": \"ORG\"}, {\"text\": \"सरे\", \"type\": \"ORG\"}, {\"text\": \"काउंटी क्रिकेट\", \"type\": \"ORG\"}, {\"text\": \"मैच\", \"type\": \"ORG\"}, {\"text\": \"दौरे\", \"type\": \"ORG\"}]}"}
+{"idx": 666, "output": "{\"entities\": [{\"text\": \"लोक स्वास्थ्य परिवार कल्याण मंत्री\", \"type\": \"PER\"}, {\"text\": \"शीला त्यागी\", \"type\": \"PER\"}, {\"text\": \"कृपा करेंगे\", \"type\": \"ORG\"}, {\"text\": \"क्या\", \"type\": \"ORG\"}, {\"text\": \"सर्वोदय विन्ध्य विकास समिति\", \"type\": \"ORG\"}, {\"text\": \"रीवा जिले\", \"type\": \"LOC\"}, {\"text\": \"आशा प्रशिक्षण\", \"type\": \"ORG\"}, {\"text\": \"कार्य\", \"type\": \"ORG\"}]}"}
+{"idx": 667, "output": "{\"entities\": [{\"text\": \"दिल्ली डेयरडेविल्स\", \"type\": \"ORG\"}, {\"text\": \"जे डब्ल्यू मैरियट एयरोसिटी होटल\", \"type\": \"LOC\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"बाहरी गेस्ट\", \"type\": \"PER\"}, {\"text\": \"100\", \"type\": \"PER\"}]}"}
+{"idx": 668, "output": "{\"entities\": []}"}
+{"idx": 669, "output": "{\"entities\": []}"}
+{"idx": 670, "output": "{\"entities\": [{\"text\": \"ईशान कोण\", \"type\": \"LOC\"}, {\"text\": \"नैऋत्य कोण\", \"type\": \"LOC\"}, {\"text\": \"उत्तर दिशा\", \"type\": \"LOC\"}]}"}
+{"idx": 671, "output": "{\"entities\": [{\"text\": \"एंगस सैंपसन\", \"type\": \"PER\"}, {\"text\": \"ली व्हेनल\", \"type\": \"PER\"}, {\"text\": \"फिल्म का मुख्य विलेन\", \"type\": \"PER\"}]}"}
+{"idx": 672, "output": "{\"entities\": [{\"text\": \"बागवानी विश्वविद्यालय\", \"type\": \"ORG\"}, {\"text\": \"नौणा\", \"type\": \"LOC\"}, {\"text\": \"डा . एच . सी . शर्मा\", \"type\": \"PER\"}, {\"text\": \"विश्वविद्यालय\", \"type\": \"ORG\"}, {\"text\": \"कीवी व मशरूम\", \"type\": \"LOC\"}, {\"text\": \"गुम्मा क्षेत्र\", \"type\": \"LOC\"}, {\"text\": \"किसान\", \"type\": \"PER\"}]}"}
+{"idx": 673, "output": "{\"entities\": []}"}
+{"idx": 674, "output": "{\"entities\": [{\"text\": \"रवी कांबळे\", \"type\": \"PER\"}, {\"text\": \"कामगार\", \"type\": \"ORG\"}, {\"text\": \"भोसरी\", \"type\": \"ORG\"}, {\"text\": \"एमआयडीसी\", \"type\": \"ORG\"}]}"}
+{"idx": 675, "output": "{\"entities\": [{\"text\": \"अखिल भारतीय विद्यार्थी परिषद\", \"type\": \"ORG\"}, {\"text\": \"सिंचाई मंत्री\", \"type\": \"PER\"}, {\"text\": \"कैप्टन अजय सिंह यादव\", \"type\": \"PER\"}, {\"text\": \"मॉडल टाउन\", \"type\": \"LOC\"}]}"}
+{"idx": 676, "output": "{\"entities\": [{\"text\": \"पॉल एलन\", \"type\": \"PER\"}, {\"text\": \"बिल गेट्स\", \"type\": \"PER\"}, {\"text\": \"न्यू मेक्सिको\", \"type\": \"LOC\"}, {\"text\": \"अलबुकर्क\", \"type\": \"LOC\"}, {\"text\": \"माइक्रोसॉफ्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 677, "output": "{\"entities\": [{\"text\": \"वित्त मंत्री\", \"type\": \"PER\"}, {\"text\": \"पी चिदंबरम\", \"type\": \"PER\"}]}"}
+{"idx": 678, "output": "{\"entities\": [{\"text\": \"आदिवासियों\", \"type\": \"ORG\"}, {\"text\": \"पटना\", \"type\": \"LOC\"}, {\"text\": \"धीरज\", \"type\": \"PER\"}, {\"text\": \"आईएएस\", \"type\": \"ORG\"}]}"}
+{"idx": 679, "output": "{\"entities\": [{\"text\": \"जावंगा एजुकेशन सिटी\", \"type\": \"LOC\"}, {\"text\": \"गीदम\", \"type\": \"ORG\"}, {\"text\": \"आस्था विद्या मंदिर\", \"type\": \"ORG\"}]}"}
+{"idx": 680, "output": "{\"entities\": [{\"text\": \"गिरिराज सिंह\", \"type\": \"PER\"}, {\"text\": \"राजद\", \"type\": \"ORG\"}]}"}
+{"idx": 681, "output": "{\"entities\": [{\"text\": \"जस्टिस\", \"type\": \"PER\"}, {\"text\": \"पीके जायसवाल\", \"type\": \"PER\"}, {\"text\": \"वीरेंदर सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 682, "output": "{\"entities\": [{\"text\": \"विश्व हिंदू परिषद\", \"type\": \"ORG\"}]}"}
+{"idx": 683, "output": "{\"entities\": [{\"text\": \"पंचायत\", \"type\": \"ORG\"}]}"}
+{"idx": 684, "output": "{\"entities\": [{\"text\": \"एटमा\", \"type\": \"ORG\"}, {\"text\": \"अनंत गोयनका\", \"type\": \"PER\"}]}"}
+{"idx": 685, "output": "{\"entities\": [{\"text\": \"सचिता बेक\", \"type\": \"PER\"}, {\"text\": \"तिर्की\", \"type\": \"ORG\"}]}"}
+{"idx": 686, "output": "{\"entities\": []}"}
+{"idx": 687, "output": "{\"entities\": [{\"text\": \"फिल्म\", \"type\": \"ORG\"}]}"}
+{"idx": 688, "output": "{\"entities\": [{\"text\": \"टीम इंडिया\", \"type\": \"ORG\"}]}"}
+{"idx": 689, "output": "{\"entities\": [{\"text\": \"राष्ट्रपति भवन\", \"type\": \"LOC\"}]}"}
+{"idx": 690, "output": "{\"entities\": [{\"text\": \"कल्कि\", \"type\": \"ORG\"}, {\"text\": \"अनुराग\", \"type\": \"PER\"}, {\"text\": \"हुमा कुरैशी\", \"type\": \"PER\"}]}"}
+{"idx": 691, "output": "{\"entities\": [{\"text\": \"दोनों\", \"type\": \"ORG\"}, {\"text\": \"अनुराग\", \"type\": \"PER\"}, {\"text\": \"शेट्टी\", \"type\": \"PER\"}]}"}
+{"idx": 692, "output": "{\"entities\": [{\"text\": \"सावरकर\", \"type\": \"PER\"}, {\"text\": \"गोडसे\", \"type\": \"PER\"}, {\"text\": \"सावरकर\", \"type\": \"PER\"}, {\"text\": \"अभिनव भारत\", \"type\": \"ORG\"}]}"}
+{"idx": 693, "output": "{\"entities\": [{\"text\": \"पुणे\", \"type\": \"LOC\"}, {\"text\": \"हिमानी सावरकर\", \"type\": \"PER\"}, {\"text\": \"आरएसएस\", \"type\": \"ORG\"}]}"}
+{"idx": 694, "output": "{\"entities\": [{\"text\": \"शिवाजी मराठा\", \"type\": \"PER\"}, {\"text\": \"लोकमान्य तिलक\", \"type\": \"PER\"}, {\"text\": \"सावरकर\", \"type\": \"PER\"}]}"}
+{"idx": 695, "output": "{\"entities\": [{\"text\": \"स्वामी करपात्री\", \"type\": \"PER\"}, {\"text\": \"गोरक्षा पीठ\", \"type\": \"ORG\"}, {\"text\": \"दिग्विजय नाथ\", \"type\": \"PER\"}, {\"text\": \"शंकराचार्य स्वामी स्वरुपानंद\", \"type\": \"PER\"}]}"}
+{"idx": 696, "output": "{\"entities\": [{\"text\": \"कुलगाम\", \"type\": \"LOC\"}, {\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}, {\"text\": \"मारे गए\", \"type\": \"PER\"}, {\"text\": \"आतंकवादी\", \"type\": \"PER\"}]}"}
+{"idx": 697, "output": "{\"entities\": [{\"text\": \"शहर\", \"type\": \"LOC\"}, {\"text\": \"पानी\", \"type\": \"LOC\"}, {\"text\": \"सीवरेज\", \"type\": \"LOC\"}, {\"text\": \"निगम\", \"type\": \"ORG\"}, {\"text\": \"यूरोपियन यूनियन\", \"type\": \"ORG\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER\"}, {\"text\": \"सब्सक्राइब\", \"type\": \"PER"}
+{"idx": 698, "output": "{\"entities\": [{\"text\": \"अरुण भाटिया\", \"type\": \"PER\"}, {\"text\": \"कादियां\", \"type\": \"ORG\"}, {\"text\": \"प्रिंसीपल अंग्रेज सिंह कमलज्योती\", \"type\": \"PER\"}, {\"text\": \"वरिन्द्र प्रभाकर गौरव राजपूत\", \"type\": \"PER\"}, {\"text\": \"गुलशन सर्राफ\", \"type\": \"PER\"}, {\"text\": \"डा अजय कुमार छाबड़ा\", \"type\": \"PER\"}, {\"text\": \"प्रदीप कुमार\", \"type\": \"PER\"}, {\"text\": \"विप्पन कुमार\", \"type\": \"PER\"}, {\"text\": \"कशमीर सिंह राजपूत\", \"type\": \"PER\"}, {\"text\": \"चरणदास भाटिया\", \"type\": \"PER\"}, {\"text\": \"अशोक शर्मा\", \"type\": \"PER\"}, {\"text\": \"राजु जुल्का\", \"type\": \"PER\"}, {\"text\": \"राजेश कुमार\", \"type\": \"PER\"}, {\""}
+{"idx": 699, "output": "{\"entities\": [{\"text\": \"उत्तर कोरिया\", \"type\": \"ORG\"}, {\"text\": \"प्योंगयांग\", \"type\": \"PER\"}, {\"text\": \"आईसीबीएम\", \"type\": \"ORG\"}]}"}
+{"idx": 700, "output": "{\"entities\": [{\"text\": \"पी चिदंबरम\", \"type\": \"PER\"}]}"}
+{"idx": 701, "output": "{\"entities\": [{\"text\": \"यूआईएडीआई\", \"type\": \"ORG\"}]}"}
+{"idx": 702, "output": "{\"entities\": [{\"text\": \"अमित शाह\", \"type\": \"PER\"}]}"}
+{"idx": 703, "output": "{\"entities\": [{\"text\": \"वहाबी\", \"type\": \"ORG\"}, {\"text\": \"ख़लीफ़ा\", \"type\": \"ORG\"}, {\"text\": \"सऊद\", \"type\": \"LOC\"}, {\"text\": \"परिवार\", \"type\": \"ORG\"}]}"}
+{"idx": 704, "output": "{\"entities\": [{\"text\": \"सऊद\", \"type\": \"ORG\"}]}"}
+{"idx": 705, "output": "{\"entities\": [{\"text\": \"केंद्रीय मंत्रिमंडल\", \"type\": \"ORG\"}, {\"text\": \"युवा मामलों\", \"type\": \"LOC\"}, {\"text\": \"राज्यमंत्री\", \"type\": \"PER\"}, {\"text\": \"खेल\", \"type\": \"PER\"}, {\"text\": \"मंत्रिमंडल\", \"type\": \"ORG\"}]}"}
+{"idx": 706, "output": "{\"entities\": [{\"text\": \"असम\", \"type\": \"LOC\"}, {\"text\": \"भारतीय जनता पार्टी\", \"type\": \"ORG\"}, {\"text\": \"मई २०१६\", \"type\": \"DATE\"}, {\"text\": \"वह\", \"type\": \"PER\"}]}"}
+{"idx": 707, "output": "{\"entities\": [{\"text\": \"गोल्ड\", \"type\": \"LOC\"}]}"}
+{"idx": 708, "output": "{\"entities\": [{\"text\": \"प्रकाश राज\", \"type\": \"PER\"}, {\"text\": \"सिसोदिया\", \"type\": \"PER\"}]}"}
+{"idx": 709, "output": "{\"entities\": [{\"text\": \"बिहार फाउंडेशन\", \"type\": \"ORG\"}, {\"text\": \"आर एस श्रीवास्तव\", \"type\": \"PER\"}]}"}
+{"idx": 710, "output": "{\"entities\": [{\"text\": \"श्रीदेवी\", \"type\": \"PER\"}]}"}
+{"idx": 711, "output": "{\"entities\": [{\"text\": \"इंडिया रैंकिंग\", \"type\": \"ORG\"}, {\"text\": \"IIT मद्रास\", \"type\": \"ORG\"}]}"}
+{"idx": 712, "output": "{\"entities\": []}"}
+{"idx": 713, "output": "{\"entities\": [{\"text\": \"राजकुमार रावसाहेब सावंत\", \"type\": \"PER\"}, {\"text\": \"शफिक बाबुमिया शेख\", \"type\": \"PER\"}, {\"text\": \"नागेश चंदन पांढरे\", \"type\": \"PER\"}, {\"text\": \"संतोष शंकर पाथरुट\", \"type\": \"PER\"}, {\"text\": \"दादासाहेब नामदेव\", \"type\": \"PER\"}, {\"text\": \"हिप्परकर\", \"type\": \"ORG\"}]}"}
+{"idx": 714, "output": "{\"entities\": [{\"text\": \"अंजिनी धवन\", \"type\": \"PER\"}]}"}
+{"idx": 715, "output": "{\"entities\": [{\"text\": \"सीमा पूनिया\", \"type\": \"ORG\"}]}"}
+{"idx": 716, "output": "{\"entities\": [{\"text\": \"शलभ भदौरिया\", \"type\": \"PER\"}]}"}
+{"idx": 717, "output": "{\"entities\": [{\"text\": \"सोहन सिंह\", \"type\": \"PER\"}, {\"text\": \"चुनी लाल\", \"type\": \"PER\"}]}"}
+{"idx": 718, "output": "{\"entities\": [{\"text\": \"जापान ओपन\", \"type\": \"ORG\"}, {\"text\": \"पी . वी . सिंधु\", \"type\": \"PER\"}]}"}
+{"idx": 719, "output": "{\"entities\": [{\"text\": \"आईपीएल\", \"type\": \"ORG\"}, {\"text\": \"किंग्स इलेवन\", \"type\": \"ORG\"}, {\"text\": \"पंजाब\", \"type\": \"LOC\"}, {\"text\": \"वीरेंद्र सहवाग\", \"type\": \"PER\"}]}"}
+{"idx": 720, "output": "{\"entities\": [{\"text\": \"सहवाग\", \"type\": \"PER\"}, {\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"अप्रैल\", \"type\": \"MONTH\"}]}"}
+{"idx": 721, "output": "{\"entities\": [{\"text\": \"मुस्लिम यूथ लीग\", \"type\": \"ORG\"}, {\"text\": \"काला दीवार\", \"type\": \"LOC\"}, {\"text\": \"वेस्ट हिल\", \"type\": \"LOC\"}, {\"text\": \"हैलिपैड\", \"type\": \"LOC\"}, {\"text\": \"कालीकट\", \"type\": \"LOC\"}, {\"text\": \"अमित शाह\", \"type\": \"PER\"}, {\"text\": \"सीएए\", \"type\": \"ORG\"}, {\"text\": \"रैली\", \"type\": \"ORG\"}, {\"text\": \"विरोध\", \"type\": \"ORG\"}, {\"text\": \"काला कपड़ा\", \"type\": \"LOC\"}, {\"text\": \"लाख\", \"type\": \"NUM\"}]}"}
+{"idx": 722, "output": "{\"entities\": [{\"text\": \"माउण्ट आबू\", \"type\": \"LOC\"}]}"}
+{"idx": 723, "output": "{\"entities\": [{\"text\": \"सीएनआर राव\", \"type\": \"PER\"}]}"}
+{"idx": 724, "output": "{\"entities\": [{\"text\": \"राहुल गांधी\", \"type\": \"PER\"}, {\"text\": \"लालू प्रसाद यादव\", \"type\": \"PER\"}, {\"text\": \"आरएसएस\", \"type\": \"ORG\"}]}"}
+{"idx": 725, "output": "{\"entities\": [{\"text\": \"उत्तर प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"उन्नाव\", \"type\": \"LOC\"}, {\"text\": \"जी\", \"type\": \"PER\"}]}"}
+{"idx": 726, "output": "{\"entities\": [{\"text\": \"राहुल गांधी\", \"type\": \"PER\"}]}"}
+{"idx": 727, "output": "{\"entities\": [{\"text\": \"राहुल गांधी\", \"type\": \"PER\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 728, "output": "{\"entities\": [{\"text\": \"नेक चंद सैनी\", \"type\": \"PER\"}]}"}
+{"idx": 729, "output": "{\"entities\": []}"}
+{"idx": 730, "output": "{\"entities\": [{\"text\": \"पार्थी\", \"type\": \"PER\"}, {\"text\": \"एटीएम\", \"type\": \"ORG\"}, {\"text\": \"आकाश सिंह चंदेल\", \"type\": \"PER\"}, {\"text\": \"पंन्द्रह हजार रुपये\", \"type\": \"NUM\"}]}"}
+{"idx": 731, "output": "{\"entities\": [{\"text\": \"सलमान खान\", \"type\": \"PER\"}]}"}
+{"idx": 732, "output": "{\"entities\": []}"}
+{"idx": 733, "output": "{\"entities\": [{\"text\": \"कुल्लू\", \"type\": \"LOC\"}, {\"text\": \"कुल्लू भ्रष्टाचार\", \"type\": \"ORG\"}]}"}
+{"idx": 734, "output": "{\"entities\": [{\"text\": \"नेपाली माता - पिता\", \"type\": \"PER\"}, {\"text\": \"कालू सिंह तमांग\", \"type\": \"PER\"}, {\"text\": \"धान माया तमांग\", \"type\": \"PER\"}, {\"text\": \"गोले\", \"type\": \"PER\"}]}"}
+{"idx": 735, "output": "{\"entities\": [{\"text\": \"कुरुक्षेत्र\", \"type\": \"LOC\"}, {\"text\": \"यूआईआईटी\", \"type\": \"ORG\"}, {\"text\": \"अक्षिता\", \"type\": \"PER\"}, {\"text\": \"योगिता\", \"type\": \"PER\"}]}"}
+{"idx": 736, "output": "{\"entities\": [{\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}, {\"text\": \"महिलाएं\", \"type\": \"ORG\"}, {\"text\": \"मंदिर\", \"type\": \"LOC\"}, {\"text\": \"पिछले महीने\", \"type\": \"PER\"}, {\"text\": \"10 से 50 वर्ष\", \"type\": \"PER\"}]}"}
+{"idx": 737, "output": "{\"entities\": [{\"text\": \"बैठकें\", \"type\": \"ORG\"}, {\"text\": \"7 और 8 जनवरी\", \"type\": \"DATE\"}, {\"text\": \"मुख्यमंत्री जय राम ठाकुर\", \"type\": \"PER\"}]}"}
+{"idx": 738, "output": "{\"entities\": [{\"text\": \"राष्ट्रपति शंकर दयाल शर्मा\", \"type\": \"PER\"}, {\"text\": \"विमला शर्मा\", \"type\": \"PER\"}, {\"text\": \"सीता मन्दिर\", \"type\": \"LOC\"}]}"}
+{"idx": 739, "output": "{\"entities\": [{\"text\": \"शंकरदयाल शर्मा\", \"type\": \"PER\"}]}"}
+{"idx": 740, "output": "{\"entities\": [{\"text\": \"अनशीष नेहरा\", \"type\": \"PER\"}]}"}
+{"idx": 741, "output": "{\"entities\": []}"}
+{"idx": 742, "output": "{\"entities\": [{\"text\": \"गुरु\", \"type\": \"PER\"}, {\"text\": \"पूर्णिमा\", \"type\": \"PER\"}, {\"text\": \"रक्षा बंधन\", \"type\": \"PER\"}, {\"text\": \"भाई दौज\", \"type\": \"PER\"}, {\"text\": \"करवाचौथ\", \"type\": \"PER\"}, {\"text\": \"गौरी गणेश व्रत\", \"type\": \"PER\"}, {\"text\": \"मकर संक्रांति\", \"type\": \"PER\"}, {\"text\": \"पितृ पक्ष\", \"type\": \"PER\"}, {\"text\": \"वसंत पंचमी\", \"type\": \"PER\"}, {\"text\": \"गंगा दशहरा\", \"type\": \"PER\"}, {\"text\": \"तुलसी विवाह\", \"type\": \"PER\"}, {\"text\": \"प्रकृति\", \"type\": \"PER\"}, {\"text\": \"देश\", \"type\": \"LOC\"}]}"}
+{"idx": 743, "output": "{\"entities\": [{\"text\": \"एसडीओ कर्मबीर सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 744, "output": "{\"entities\": [{\"text\": \"फायर ऑफिसर ए . पी . सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 745, "output": "{\"entities\": [{\"text\": \"हुसैन मलिकी\", \"type\": \"PER\"}, {\"text\": \"दोशम्बे\", \"type\": \"LOC\"}, {\"text\": \"अमरीका\", \"type\": \"ORG\"}, {\"text\": \"मादक पदार्थों की तस्करी\", \"type\": \"ORG\"}, {\"text\": \"क्षेत्रीय व अंतर्राष्ट्रीय सहयोग\", \"type\": \"ORG\"}, {\"text\": \"वाशिंगटन\", \"type\": \"LOC\"}]}"}
+{"idx": 746, "output": "{\"entities\": [{\"text\": \"अटल बिहारी वाजपेयी\", \"type\": \"PER\"}, {\"text\": \"लखनऊ\", \"type\": \"LOC\"}]}"}
+{"idx": 747, "output": "{\"entities\": []}"}
+{"idx": 748, "output": "{\"entities\": [{\"text\": \"राजनाथ सिंह\", \"type\": \"PER\"}, {\"text\": \"महेन्द्र नाथ पाण्डेय\", \"type\": \"PER\"}, {\"text\": \"वाजपेयी\", \"type\": \"PER\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 749, "output": "{\"entities\": []}"}
+{"idx": 750, "output": "{\"entities\": [{\"text\": \"टीम इंडिया\", \"type\": \"ORG\"}, {\"text\": \"जेम्स नीशाम\", \"type\": \"PER\"}, {\"text\": \"कलिल अहमद\", \"type\": \"PER\"}]}"}
+{"idx": 751, "output": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"ऑल इंडिया लीगल सैल\", \"type\": \"ORG\"}, {\"text\": \"सत्यपाल जैन\", \"type\": \"PER\"}]}"}
+{"idx": 752, "output": "{\"entities\": [{\"text\": \"मंडी\", \"type\": \"LOC\"}, {\"text\": \"सुंदरनगर\", \"type\": \"LOC\"}, {\"text\": \"जॉनी चौधरी\", \"type\": \"PER\"}]}"}
+{"idx": 753, "output": "{\"entities\": [{\"text\": \"राजस्थान स्कूल शिक्षा परिषद्\", \"type\": \"ORG\"}, {\"text\": \"प्रदीप कुमार बोर्ड\", \"type\": \"PER\"}, {\"text\": \"बालसभाओं\", \"type\": \"LOC\"}, {\"text\": \"प्रातः\", \"type\": \"TIME\"}]}"}
+{"idx": 754, "output": "{\"entities\": [{\"text\": \"खगड़िया अस्पताल\", \"type\": \"LOC\"}, {\"text\": \"मानसी जीआरपी\", \"type\": \"ORG\"}, {\"text\": \"श्रवण कुमार\", \"type\": \"PER\"}, {\"text\": \"नवहट्टा\", \"type\": \"LOC\"}, {\"text\": \"नवहट्टा प्रखंड\", \"type\": \"LOC\"}, {\"text\": \"शहरा\", \"type\": \"LOC\"}, {\"text\": \"विन्देश्वरी\", \"type\": \"LOC\"}, {\"text\": \"कुमार\", \"type\": \"PER\"}, {\"text\": \"श्रवण कुमार\", \"type\": \"PER\"}, {\"text\": \"शहरा\", \"type\": \"LOC\"}, {\"text\": \"नवहट्टा\", \"type\": \"LOC\"}, {\"text\": \"नवहट्टा प्रखंड\", \"type\": \"LOC\"}, {\"text\": \"शहरा\", \"type\": \"LOC\"}, {\"text\": \"विन्देश्वरी\", \"type\": \"LOC\"}, {\"text\": \"कुमार\", \"type\": \"PER\"},"}
+{"idx": 755, "output": "{\"entities\": [{\"text\": \"दीक्षा धुधला\", \"type\": \"PER\"}, {\"text\": \"प्रथम\", \"type\": \"LOC\"}, {\"text\": \"निधि सलोह\", \"type\": \"PER\"}, {\"text\": \"द्वितीय\", \"type\": \"PER\"}, {\"text\": \"हाई जंप\", \"type\": \"PER\"}, {\"text\": \"वनीता धुंधला\", \"type\": \"PER\"}, {\"text\": \"प्रथम\", \"type\": \"LOC\"}, {\"text\": \"रेणुबाला चढ़तगढ़\", \"type\": \"PER\"}, {\"text\": \"द्वितीय\", \"type\": \"PER\"}, {\"text\": \"शिवानी पोलिया बीट\", \"type\": \"PER\"}, {\"text\": \"तृतीय\", \"type\": \"PER\"}, {\"text\": \"जेबलिंन थ्रो\", \"type\": \"PER\"}, {\"text\": \"दीक्षा राणा चढ़तगढ़\", \"type\": \"PER\"}, {\"text\": \"प्रथम\", \"type\": \"LOC\"}, {\"text\": \"रंजना सलोह द्वितीय"}
+{"idx": 756, "output": "{\"entities\": [{\"text\": \"दशरथ\", \"type\": \"PER\"}, {\"text\": \"राम\", \"type\": \"PER\"}]}"}
+{"idx": 757, "output": "{\"entities\": [{\"text\": \"फिल्म पद्मावत\", \"type\": \"PER\"}]}"}
+{"idx": 758, "output": "{\"entities\": [{\"text\": \"हार्पर\", \"type\": \"ORG\"}]}"}
+{"idx": 759, "output": "{\"entities\": [{\"text\": \"लाला ओमप्रकाश गुप्ता\", \"type\": \"PER\"}, {\"text\": \"सुरेश पटीकरा\", \"type\": \"PER\"}, {\"text\": \"तेजप्रकाश एडवोकेट\", \"type\": \"PER\"}, {\"text\": \"बीरसिंह\", \"type\": \"PER\"}, {\"text\": \"अशोक सैनी\", \"type\": \"PER\"}, {\"text\": \"बजरंगलाल अग्रवाल\", \"type\": \"PER\"}, {\"text\": \"छोटेलाल गहली\", \"type\": \"PER\"}, {\"text\": \"सतपाल छिलरो\", \"type\": \"PER\"}]}"}
+{"idx": 760, "output": "{\"entities\": [{\"text\": \"पाकिस्तान\", \"type\": \"ORG\"}, {\"text\": \"नवाज शरीफ\", \"type\": \"PER\"}, {\"text\": \"बुधवार\", \"type\": \"ORG\"}, {\"text\": \"कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"बुरहान वानी\", \"type\": \"PER\"}]}"}
+{"idx": 761, "output": "{\"entities\": [{\"text\": \"चहल\", \"type\": \"PER\"}, {\"text\": \"मोईन अली\", \"type\": \"PER\"}]}"}
+{"idx": 762, "output": "{\"entities\": [{\"text\": \"कालीचरण सराफ\", \"type\": \"PER\"}]}"}
+{"idx": 763, "output": "{\"entities\": [{\"text\": \"यावेळी\", \"type\": \"PER\"}, {\"text\": \"जानू गायकर\", \"type\": \"PER\"}, {\"text\": \"मोहन भावर्थ\", \"type\": \"PER\"}, {\"text\": \"बळीराम अगिवले\", \"type\": \"PER\"}, {\"text\": \"बाजार समिती संचालक\", \"type\": \"ORG\"}]}"}
+{"idx": 764, "output": "{\"entities\": [{\"text\": \"महिलाओं\", \"type\": \"ORG\"}, {\"text\": \"सैम स्टोसुर\", \"type\": \"PER\"}, {\"text\": \"लि ना न\", \"type\": \"PER\"}]}"}
+{"idx": 765, "output": "{\"entities\": [{\"text\": \"भोजराम राजवाड़े\", \"type\": \"PER\"}, {\"text\": \"राजकुमार अग्रवाल\", \"type\": \"PER\"}, {\"text\": \"मतदाताओं\", \"type\": \"ORG\"}]}"}
+{"idx": 766, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"ऑड इवन\", \"type\": \"ORG\"}]}"}
+{"idx": 767, "output": "{\"entities\": []}"}
+{"idx": 768, "output": "{\"entities\": [{\"text\": \"अल्लाह\", \"type\": \"ORG\"}, {\"text\": \"बुल्ले\", \"type\": \"LOC\"}, {\"text\": \"शाह\", \"type\": \"PER\"}, {\"text\": \"अध्यात्म\", \"type\": \"ORG\"}]}"}
+{"idx": 769, "output": "{\"entities\": [{\"text\": \"नेशनल क्रिकेट अकादमी\", \"type\": \"ORG\"}]}"}
+{"idx": 770, "output": "{\"entities\": [{\"text\": \"नोएडा\", \"type\": \"LOC\"}, {\"text\": \"मेट्रो\", \"type\": \"ORG\"}, {\"text\": \"आईजीबीसी\", \"type\": \"ORG\"}, {\"text\": \"ग्रीन प्लैटिनम\", \"type\": \"ORG\"}, {\"text\": \"प्लेटिनम रेटिंग\", \"type\": \"ORG\"}, {\"text\": \"डीएमआरसी\", \"type\": \"ORG\"}]}"}
+{"idx": 771, "output": "{\"entities\": [{\"text\": \"रूस\", \"type\": \"ORG\"}]}"}
+{"idx": 772, "output": "{\"entities\": [{\"text\": \"रूस\", \"type\": \"ORG\"}, {\"text\": \"एलेक्सजेंडर सामेदोव\", \"type\": \"PER\"}]}"}
+{"idx": 773, "output": "{\"entities\": [{\"text\": \"नेस्टर अराउजो\", \"type\": \"PER\"}, {\"text\": \"मेक्सिको\", \"type\": \"ORG\"}, {\"text\": \"हिर्विग लाजानो\", \"type\": \"PER\"}]}"}
+{"idx": 774, "output": "{\"entities\": [{\"text\": \"मध्य प्रदेश\", \"type\": \"LOC\"}, {\"text\": \"चंद्रशेखर गौड़\", \"type\": \"PER\"}, {\"text\": \"सदन\", \"type\": \"ORG\"}, {\"text\": \"सरकार\", \"type\": \"ORG\"}, {\"text\": \"भोजन\", \"type\": \"LOC\"}]}"}
+{"idx": 775, "output": "{\"entities\": [{\"text\": \"ब्रजेश यादव\", \"type\": \"PER\"}]}"}
+{"idx": 776, "output": "{\"entities\": [{\"text\": \"डॉ . रामशंकर कठेरिया\", \"type\": \"PER\"}, {\"text\": \"आगरा\", \"type\": \"LOC\"}, {\"text\": \"इनर रिंग रोड\", \"type\": \"LOC\"}, {\"text\": \"टोल\", \"type\": \"LOC\"}, {\"text\": \"सुरक्षाकर्मी\", \"type\": \"ORG\"}]}"}
+{"idx": 777, "output": "{\"entities\": [{\"text\": \"छतरपुर\", \"type\": \"LOC\"}, {\"text\": \"पांच एमजीडी\", \"type\": \"PER\"}, {\"text\": \"क्षमता का पंप हाउस\", \"type\": \"LOC\"}]}"}
+{"idx": 778, "output": "{\"entities\": [{\"text\": \"यूएन\", \"type\": \"ORG\"}]}"}
+{"idx": 779, "output": "{\"entities\": [{\"text\": \"रजबी रोड\", \"type\": \"LOC\"}]}"}
+{"idx": 780, "output": "{\"entities\": [{\"text\": \"भानू बीबी\", \"type\": \"PER\"}]}"}
+{"idx": 781, "output": "{\"entities\": [{\"text\": \"राज्य महिला आयोग\", \"type\": \"ORG\"}]}"}
+{"idx": 782, "output": "{\"entities\": [{\"text\": \"सादिक खान\", \"type\": \"PER\"}]}"}
+{"idx": 783, "output": "{\"entities\": [{\"text\": \"हिंदुस्तान\", \"type\": \"LOC\"}, {\"text\": \"औरैया\", \"type\": \"LOC\"}, {\"text\": \"हिमांशु गुप्ता\", \"type\": \"PER\"}]}"}
+{"idx": 784, "output": "{\"entities\": [{\"text\": \"दिल्ली के पुलिस आयुक्त\", \"type\": \"PER\"}, {\"text\": \"आलोक कुमार वर्मा\", \"type\": \"PER\"}, {\"text\": \"केजरीवाल\", \"type\": \"PER\"}]}"}
+{"idx": 785, "output": "{\"entities\": [{\"text\": \"तहसील कर्नलगंज\", \"type\": \"LOC\"}, {\"text\": \"सरांया नान्हू\", \"type\": \"PER\"}, {\"text\": \"नान्हू\", \"type\": \"PER\"}, {\"text\": \"देवी\", \"type\": \"PER\"}, {\"text\": \"देवी\", \"type\": \"PER\"}]}"}
+{"idx": 786, "output": "{\"entities\": [{\"text\": \"आईपीएल\", \"type\": \"ORG\"}]}"}
+{"idx": 787, "output": "{\"entities\": [{\"text\": \"अमित शाह\", \"type\": \"PER\"}, {\"text\": \"यूपी\", \"type\": \"LOC\"}, {\"text\": \"लखनऊ\", \"type\": \"LOC\"}]}"}
+{"idx": 788, "output": "{\"entities\": [{\"text\": \"एमएलसी\", \"type\": \"ORG\"}, {\"text\": \"पार्टी\", \"type\": \"ORG\"}, {\"text\": \"सपा\", \"type\": \"ORG\"}, {\"text\": \"नवाब\", \"type\": \"PER\"}, {\"text\": \"यशवंत सिंह\", \"type\": \"PER\"}, {\"text\": \"मधुकर जेटली\", \"type\": \"PER\"}]}"}
+{"idx": 789, "output": "{\"entities\": [{\"text\": \"काबिज\", \"type\": \"PER\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}]}"}
+{"idx": 790, "output": "{\"entities\": [{\"text\": \"योगी आदित्यनाथ\", \"type\": \"PER\"}, {\"text\": \"दिनेश्ा चंद्र शर्मा\", \"type\": \"PER\"}, {\"text\": \"केशव प्रसाद मौर्य\", \"type\": \"PER\"}, {\"text\": \"मोहसिन रजा\", \"type\": \"PER\"}, {\"text\": \"स्वतंत्र देव सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 791, "output": "{\"entities\": [{\"text\": \"एमएलसी\", \"type\": \"ORG\"}]}"}
+{"idx": 792, "output": "{\"entities\": [{\"text\": \"नागार्जुन निराला\", \"type\": \"PER\"}]}"}
+{"idx": 793, "output": "{\"entities\": [{\"text\": \"पालिका पार्षद\", \"type\": \"ORG\"}, {\"text\": \"जलापूर्ति विभाग\", \"type\": \"ORG\"}, {\"text\": \"घर\", \"type\": \"LOC\"}, {\"text\": \"14 फरवरी\", \"type\": \"DATE\"}]}"}
+{"idx": 794, "output": "{\"entities\": [{\"text\": \"बिहार\", \"type\": \"LOC\"}, {\"text\": \"पूर्व विधायक\", \"type\": \"PER\"}, {\"text\": \"चुनाव प्रचार\", \"type\": \"ORG\"}, {\"text\": \"निर्दलीय उम्मीदवार\", \"type\": \"PER\"}, {\"text\": \"सिर्फ\", \"type\": \"PRONOUN\"}, {\"text\": \"उनके फंड के दो ठेकेदार\", \"type\": \"ORG\"}]}"}
+{"idx": 795, "output": "{\"entities\": [{\"text\": \"विपिन राठौर\", \"type\": \"PER\"}, {\"text\": \"भूरे भालू\", \"type\": \"ORG\"}]}"}
+{"idx": 796, "output": "{\"entities\": [{\"text\": \"रिंकू सियार\", \"type\": \"PER\"}, {\"text\": \"बेशर्म\", \"type\": \"PER\"}, {\"text\": \"ठग\", \"type\": \"ORG\"}]}"}
+{"idx": 797, "output": "{\"entities\": [{\"text\": \"शिल्पा\", \"type\": \"PER\"}, {\"text\": \"शिंदे प्रिया प्रकाश\", \"type\": \"PER\"}, {\"text\": \"अजय जडेजा\", \"type\": \"PER\"}]}"}
+{"idx": 798, "output": "{\"entities\": [{\"text\": \"हरियाणा\", \"type\": \"LOC\"}, {\"text\": \"रामवीर भट्टी\", \"type\": \"PER\"}]}"}
+{"idx": 799, "output": "{\"entities\": []}"}
+{"idx": 800, "output": "{\"entities\": [{\"text\": \"रांची युनिवर्सिटी\", \"type\": \"ORG\"}]}"}
+{"idx": 801, "output": "{\"entities\": [{\"text\": \"मुरैना\", \"type\": \"LOC\"}, {\"text\": \"अभिनव सिंह कोरबा\", \"type\": \"PER\"}, {\"text\": \"कोरबा\", \"type\": \"LOC\"}, {\"text\": \"किसी कंपनी\", \"type\": \"ORG\"}]}"}
+{"idx": 802, "output": "{\"entities\": [{\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"बालिग़ व्यक्ति\", \"type\": \"PER\"}, {\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 803, "output": "{\"entities\": [{\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"प्रकाश अंबेडकर\", \"type\": \"PER\"}]}"}
+{"idx": 804, "output": "{\"entities\": [{\"text\": \"महाधिवक्ता अजीत कुमार\", \"type\": \"PER\"}, {\"text\": \"डीआईजी अमोल वेणुकांत\", \"type\": \"PER\"}, {\"text\": \"एसएसपी अनीश गुप्ता\", \"type\": \"PER\"}, {\"text\": \"रिम्स\", \"type\": \"ORG\"}]}"}
+{"idx": 805, "output": "{\"entities\": [{\"text\": \"विधानसभा\", \"type\": \"ORG\"}]}"}
+{"idx": 806, "output": "{\"entities\": [{\"text\": \"लोकसभा\", \"type\": \"ORG\"}, {\"text\": \"बिहार\", \"type\": \"LOC\"}, {\"text\": \"पार्टी\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}, {\"text\": \"लोजपा\", \"type\": \"ORG\"}, {\"text\": \"विपक्षी राजद\", \"type\": \"ORG\"}]}"}
+{"idx": 807, "output": "{\"entities\": [{\"text\": \"मनन वोहरा\", \"type\": \"PER\"}, {\"text\": \"मिलर\", \"type\": \"PER\"}, {\"text\": \"रिषि धवन\", \"type\": \"PER\"}]}"}
+{"idx": 808, "output": "{\"entities\": [{\"text\": \"राधामोहन सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 809, "output": "{\"entities\": [{\"text\": \"पावरप्ले\", \"type\": \"ORG\"}, {\"text\": \"लिटन दास\", \"type\": \"PER\"}]}"}
+{"idx": 810, "output": "{\"entities\": [{\"text\": \"नगर निगम\", \"type\": \"ORG\"}]}"}
+{"idx": 811, "output": "{\"entities\": [{\"text\": \"पलवल\", \"type\": \"LOC\"}, {\"text\": \"होडल\", \"type\": \"LOC\"}, {\"text\": \"कस्तूरबा गांधी बालिका विद्यालय\", \"type\": \"ORG\"}]}"}
+{"idx": 812, "output": "{\"entities\": [{\"text\": \"बीबीएन\", \"type\": \"ORG\"}, {\"text\": \"यशवंत गुलेरिया\", \"type\": \"PER\"}]}"}
+{"idx": 813, "output": "{\"entities\": [{\"text\": \"गुस्साए\", \"type\": \"PER\"}, {\"text\": \"युवक\", \"type\": \"PER\"}, {\"text\": \"शब्बीर शाह\", \"type\": \"PER\"}, {\"text\": \"डीपीएस\", \"type\": \"ORG\"}, {\"text\": \"गिलानी\", \"type\": \"ORG\"}, {\"text\": \"शब्बीर\", \"type\": \"PER\"}, {\"text\": \"शाह\", \"type\": \"PER\"}]}"}
+{"idx": 814, "output": "{\"entities\": []}"}
+{"idx": 815, "output": "{\"entities\": [{\"text\": \"मनोज सिंह\", \"type\": \"PER\"}]}"}
+{"idx": 816, "output": "{\"entities\": [{\"text\": \"88019393\", \"type\": \"PER\"}]}"}
+{"idx": 817, "output": "{\"entities\": [{\"text\": \"डेविड कैसिडी\", \"type\": \"PER\"}, {\"text\": \"स्यू\", \"type\": \"PER\"}]}"}
+{"idx": 818, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"राजकुमार राव\", \"type\": \"PER\"}, {\"text\": \"कृति सेनन\", \"type\": \"PER\"}]}"}
+{"idx": 819, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"जनहित याचिकाएं\", \"type\": \"ORG\"}, {\"text\": \"सरदारों को लेकर\", \"type\": \"LOC\"}, {\"text\": \"कोहिनूर हीरा\", \"type\": \"LOC\"}, {\"text\": \"सुप्रीम कोर्ट\", \"type\": \"ORG\"}]}"}
+{"idx": 820, "output": "{\"entities\": [{\"text\": \"मंडी\", \"type\": \"LOC\"}, {\"text\": \"निस\", \"type\": \"ORG\"}, {\"text\": \"सरकाघाट\", \"type\": \"LOC\"}, {\"text\": \"ब्राड़ता चौक\", \"type\": \"LOC\"}, {\"text\": \"कार\", \"type\": \"ORG\"}]}"}
+{"idx": 821, "output": "{\"entities\": [{\"text\": \"दिल्ली\", \"type\": \"LOC\"}, {\"text\": \"मनीष सिसोदिया\", \"type\": \"PER\"}]}"}
+{"idx": 822, "output": "{\"entities\": [{\"text\": \"बिहार\", \"type\": \"LOC\"}, {\"text\": \"दलाई लामा\", \"type\": \"PER\"}, {\"text\": \"नीतीश\", \"type\": \"PER\"}]}"}
+{"idx": 823, "output": "{\"entities\": []}"}
+{"idx": 824, "output": "{\"entities\": [{\"text\": \"डॉन\", \"type\": \"PER\"}, {\"text\": \"सिरिल अलमेडा\", \"type\": \"PER\"}]}"}
+{"idx": 825, "output": "{\"entities\": [{\"text\": \"जम्मू\", \"type\": \"LOC\"}, {\"text\": \"कंसल\", \"type\": \"PER\"}, {\"text\": \"रोहित\", \"type\": \"PER\"}]}"}
+{"idx": 826, "output": "{\"entities\": [{\"text\": \"उज्जैन\", \"type\": \"LOC\"}, {\"text\": \"पंडित मनीष शर्मा\", \"type\": \"PER\"}]}"}
+{"idx": 827, "output": "{\"entities\": []}"}
+{"idx": 828, "output": "{\"entities\": [{\"text\": \"इलायची\", \"type\": \"LOC\"}]}"}
+{"idx": 829, "output": "{\"entities\": [{\"text\": \"उत्तर प्रदेश लोक सेवा आयोग\", \"type\": \"ORG\"}]}"}
+{"idx": 830, "output": "{\"entities\": [{\"text\": \"महेन्द्रगढ़\", \"type\": \"LOC\"}, {\"text\": \"नांगल चौधरी\", \"type\": \"LOC\"}, {\"text\": \"आम आदमी पेयजल\", \"type\": \"ORG\"}]}"}
+{"idx": 831, "output": "{\"entities\": []}"}
+{"idx": 832, "output": "{\"entities\": [{\"text\": \"रविवार\", \"type\": \"LOC\"}, {\"text\": \"दोपहर बाद\", \"type\": \"LOC\"}, {\"text\": \"3\", \"type\": \"NUM\"}, {\"text\": \"4\", \"type\": \"NUM\"}, {\"text\": \"सुभाष राय\", \"type\": \"PER\"}]}"}
+{"idx": 833, "output": "{\"entities\": [{\"text\": \"आईजी विवेकानंद सिन्हा\", \"type\": \"PER\"}, {\"text\": \"सुरक्षा बल\", \"type\": \"ORG\"}, {\"text\": \"शुक्रवार सर्चिंग\", \"type\": \"ORG\"}, {\"text\": \"तेलंगाना\", \"type\": \"LOC\"}, {\"text\": \"नक्सलियों\", \"type\": \"ORG\"}, {\"text\": \"मुठभेड़\", \"type\": \"ORG\"}]}"}
+{"idx": 834, "output": "{\"entities\": [{\"text\": \"मोहन भागवत\", \"type\": \"PER\"}, {\"text\": \"बिहार\", \"type\": \"LOC\"}, {\"text\": \"रविवार\", \"type\": \"LOC\"}, {\"text\": \"मुज्जफरपुर\", \"type\": \"LOC\"}]}"}
+{"idx": 835, "output": "{\"entities\": [{\"text\": \"सत्येेंद्र सिंह चौहान\", \"type\": \"PER\"}]}"}
+{"idx": 836, "output": "{\"entities\": [{\"text\": \"नवजोत सिंह सिद्धू\", \"type\": \"PER\"}, {\"text\": \"पटियाला\", \"type\": \"LOC\"}]}"}
+{"idx": 837, "output": "{\"entities\": [{\"text\": \"लोकसभा\", \"type\": \"ORG\"}, {\"text\": \"अमृतसर\", \"type\": \"LOC\"}, {\"text\": \"बीजेपी\", \"type\": \"ORG\"}, {\"text\": \"लोकसभा के लिए\", \"type\": \"PER\"}, {\"text\": \"2004\", \"type\": \"NUM\"}]}"}
+{"idx": 838, "output": "{\"entities\": [{\"text\": \"भारत\", \"type\": \"LOC\"}, {\"text\": \"श्रीराम सेना\", \"type\": \"ORG\"}, {\"text\": \"तहलका\", \"type\": \"ORG\"}, {\"text\": \"सूसन\", \"type\": \"PER\"}, {\"text\": \"अन्ना\", \"type\": \"PER\"}]}"}
+{"idx": 839, "output": "{\"entities\": [{\"text\": \"उस्मान ख्वाजा\", \"type\": \"PER\"}, {\"text\": \"भारत\", \"type\": \"ORG\"}]}"}
+{"idx": 840, "output": "{\"entities\": [{\"text\": \"हाजी मस्तान\", \"type\": \"ORG\"}]}"}
+{"idx": 841, "output": "{\"entities\": [{\"text\": \"पीयूष चावला\", \"type\": \"PER\"}, {\"text\": \"विक्रमजीत मलिक\", \"type\": \"PER\"}]}"}
+{"idx": 842, "output": "{\"entities\": [{\"text\": \"जावेद अख्तर\", \"type\": \"PER\"}]}"}
+{"idx": 843, "output": "{\"entities\": [{\"text\": \"श्रीनिवासन जैन\", \"type\": \"PER\"}, {\"text\": \"सीएए\", \"type\": \"ORG\"}]}"}
+{"idx": 844, "output": "{\"entities\": [{\"text\": \"ग्रामीण\", \"type\": \"LOC\"}]}"}
+{"idx": 845, "output": "{\"entities\": [{\"text\": \"टाटीबंध चौक\", \"type\": \"LOC\"}]}"}
+{"idx": 846, "output": "{\"entities\": [{\"text\": \"राहुल गांधी\", \"type\": \"PER\"}, {\"text\": \"नरेंद्र मोदी\", \"type\": \"PER\"}, {\"text\": \"डोनाल्ड ट्रंप\", \"type\": \"PER\"}, {\"text\": \"कश्मीर\", \"type\": \"LOC\"}, {\"text\": \"मुद्दे\", \"type\": \"LOC\"}, {\"text\": \"राहुल गांधी\", \"type\": \"ORG\"}, {\"text\": \"नरेंद्र मोदी\", \"type\": \"ORG\"}, {\"text\": \"डोनाल्ड ट्रंप\", \"type\": \"ORG\"}]}"}
+{"idx": 847, "output": "{\"entities\": [{\"text\": \"इराकी जॉइंट मिलिट्री\", \"type\": \"ORG\"}]}"}
+{"idx": 848, "output": "{\"entities\": [{\"text\": \"महाराष्ट्र\", \"type\": \"ORG\"}, {\"text\": \"भीमा कोरेगांव\", \"type\": \"LOC\"}, {\"text\": \"जेएन पटेल\", \"type\": \"PER\"}]}"}
+{"idx": 849, "output": "{\"entities\": [{\"text\": \"राष्ट्रकवि दिनकर\", \"type\": \"PER\"}, {\"text\": \"उर्वशी\", \"type\": \"PER\"}, {\"text\": \"पर आधारित\", \"type\": \"ORG\"}]}"}
+{"idx": 850, "output": "{\"entities\": [{\"text\": \"रितु रंजन\", \"type\": \"PER\"}, {\"text\": \"अभिषेक सागर\", \"type\": \"PER\"}, {\"text\": \"रचना सागर\", \"type\": \"PER\"}, {\"text\": \"अजय यादव\", \"type\": \"PER\"}]}"}
+{"idx": 851, "output": "{\"entities\": [{\"text\": \"सऊदी अरब\", \"type\": \"LOC\"}, {\"text\": \"विश्वविद्यालय\", \"type\": \"ORG\"}, {\"text\": \"धार्मिक अध्ययन\", \"type\": \"ORG\"}]}"}
+{"idx": 852, "output": "{\"entities\": [{\"text\": \"सर्राफा व्यवसाई\", \"type\": \"ORG\"}, {\"text\": \"कोतवाली नगर\", \"type\": \"LOC\"}, {\"text\": \"अशोक सोनी\", \"type\": \"PER\"}, {\"text\": \"पुलिस\", \"type\": \"ORG\"}]}"}
+{"idx": 853, "output": "{\"entities\": [{\"text\": \"उत्तर प्रदेश\", \"type\": \"ORG\"}, {\"text\": \"फ्लाईओवर\", \"type\": \"LOC\"}, {\"text\": \"दो बीम\", \"type\": \"PER\"}, {\"text\": \"दूसरे दिन\", \"type\": \"PER\"}]}"}
+{"idx": 854, "output": "{\"entities\": []}"}
+{"idx": 855, "output": "{\"entities\": [{\"text\": \"विराट कोहली\", \"type\": \"PER\"}]}"}
+{"idx": 856, "output": "{\"entities\": [{\"text\": \"मृतिका\", \"type\": \"PER\"}, {\"text\": \"मोहन सिंग\", \"type\": \"PER\"}, {\"text\": \"सरायपाली\", \"type\": \"LOC\"}]}"}
+{"idx": 857, "output": "{\"entities\": [{\"text\": \"टिप्पणी\", \"type\": \"PER\"}, {\"text\": \"स्वप्ना\", \"type\": \"PER\"}, {\"text\": \"फ्रेंच\", \"type\": \"LOC\"}, {\"text\": \"हिंदी\", \"type\": \"LOC\"}, {\"text\": \"फ्रेंच टिप्पणी\", \"type\": \"LOC\"}, {\"text\": \"ट्रेनिंग बेस\", \"type\": \"LOC\"}, {\"text\": \"करीब\", \"type\": \"LOC\"}, {\"text\": \"होम\", \"type\": \"LOC\"}, {\"text\": \"इनाम\", \"type\": \"ORG\"}, {\"text\": \"रुपए\", \"type\": \"ORG\"}]}"}
+{"idx": 858, "output": "{\"entities\": [{\"text\": \"सद्दाम\", \"type\": \"PER\"}, {\"text\": \"मोहम्मद रज़ा पहलवी\", \"type\": \"PER\"}, {\"text\": \"ईरान\", \"type\": \"LOC\"}]}"}
+{"idx": 859, "output": "{\"entities\": [{\"text\": \"राबड़ी देवी\", \"type\": \"PER\"}]}"}
+{"idx": 860, "output": "{\"entities\": [{\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"भाजपा\", \"type\": \"ORG\"}]}"}
+{"idx": 861, "output": "{\"entities\": [{\"text\": \"सेंट पीटर्सबर्ग\", \"type\": \"LOC\"}, {\"text\": \"हिलेरी क्लिंटन\", \"type\": \"PER\"}, {\"text\": \"विश्व बैंक\", \"type\": \"ORG\"}, {\"text\": \"रॉबर्ट जोएलिक\", \"type\": \"PER\"}, {\"text\": \"वेन जियाबाओ\", \"type\": \"PER\"}]}"}
+{"idx": 862, "output": "{\"entities\": [{\"text\": \"2010 के चुनाव\", \"type\": \"ORG\"}]}"}
+{"idx": 863, "output": "{\"entities\": [{\"text\": \"लालू प्रसाद\", \"type\": \"PER\"}]}"}
+{"idx": 864, "output": "{\"entities\": [{\"text\": \"ननकाना साहिब\", \"type\": \"LOC\"}]}"}
+{"idx": 865, "output": "{\"entities\": [{\"text\": \"बंगाल\", \"type\": \"LOC\"}, {\"text\": \"ममता सरकार\", \"type\": \"ORG\"}, {\"text\": \"बुद्धिजीवी\", \"type\": \"PER\"}]}"}
+{"idx": 866, "output": "{\"entities\": [{\"text\": \"कुमारी शैलजा\", \"type\": \"PER\"}, {\"text\": \"अशोक तंवर\", \"type\": \"PER\"}, {\"text\": \"किरण चौधरी\", \"type\": \"PER\"}, {\"text\": \"रणदीप सुरजेवाला\", \"type\": \"PER\"}, {\"text\": \"हुड्डा\", \"type\": \"ORG\"}, {\"text\": \"प्रदेश\", \"type\": \"ORG\"}, {\"text\": \"कांग्रेस\", \"type\": \"ORG\"}, {\"text\": \"विधायक\", \"type\": \"ORG\"}, {\"text\": \"दल\", \"type\": \"ORG\"}]}"}

@@ -1,0 +1,158 @@
+{
+  "n_rows": 867,
+  "invalid": {
+    "count": 48,
+    "share": 0.0554,
+    "reasons": {
+      "not_json": 16,
+      "bad_entity_type": 32
+    }
+  },
+  "normalised": {
+    "PER": {
+      "precision": 0.6226,
+      "precision_ci95": [
+        0.5691,
+        0.6757
+      ],
+      "recall": 0.5848,
+      "recall_ci95": [
+        0.5236,
+        0.6455
+      ],
+      "f1": 0.6031,
+      "f1_ci95": [
+        0.5568,
+        0.6501
+      ]
+    },
+    "ORG": {
+      "precision": 0.3376,
+      "precision_ci95": [
+        0.2957,
+        0.3844
+      ],
+      "recall": 0.4495,
+      "recall_ci95": [
+        0.3988,
+        0.5
+      ],
+      "f1": 0.3856,
+      "f1_ci95": [
+        0.3446,
+        0.4276
+      ]
+    },
+    "LOC": {
+      "precision": 0.5822,
+      "precision_ci95": [
+        0.5131,
+        0.6485
+      ],
+      "recall": 0.4267,
+      "recall_ci95": [
+        0.3679,
+        0.4801
+      ],
+      "f1": 0.4925,
+      "f1_ci95": [
+        0.4356,
+        0.5456
+      ]
+    },
+    "overall": {
+      "precision": 0.5077,
+      "precision_ci95": [
+        0.4754,
+        0.5412
+      ],
+      "recall": 0.4977,
+      "recall_ci95": [
+        0.464,
+        0.5299
+      ],
+      "f1": 0.5026,
+      "f1_ci95": [
+        0.4739,
+        0.5302
+      ]
+    },
+    "macro_avg": {
+      "precision": 0.5142,
+      "precision_ci95": [
+        0.4809,
+        0.5475
+      ],
+      "recall": 0.487,
+      "recall_ci95": [
+        0.4533,
+        0.5205
+      ],
+      "f1": 0.4937,
+      "f1_ci95": [
+        0.4634,
+        0.5217
+      ]
+    }
+  },
+  "strict": {
+    "PER": {
+      "precision": 0.6226,
+      "recall": 0.5848,
+      "f1": 0.6031
+    },
+    "ORG": {
+      "precision": 0.3376,
+      "recall": 0.4495,
+      "f1": 0.3856
+    },
+    "LOC": {
+      "precision": 0.5822,
+      "recall": 0.4267,
+      "f1": 0.4925
+    },
+    "overall": {
+      "precision": 0.5077,
+      "recall": 0.4977,
+      "f1": 0.5026
+    },
+    "macro_avg": {
+      "precision": 0.5142,
+      "recall": 0.487,
+      "f1": 0.4937
+    }
+  },
+  "untyped_overall": {
+    "precision": 0.5489,
+    "recall": 0.5381,
+    "f1": 0.5435
+  },
+  "counts": {
+    "PER": {
+      "tp": 462,
+      "fp": 280,
+      "fn": 328
+    },
+    "ORG": {
+      "tp": 236,
+      "fp": 463,
+      "fn": 289
+    },
+    "LOC": {
+      "tp": 262,
+      "fp": 188,
+      "fn": 352
+    }
+  },
+  "pred_entities": {
+    "total": 1891,
+    "not_in_sentence": 69
+  },
+  "settings": {
+    "pred_file": "outputs/baseline/test_few_shot.jsonl",
+    "gold_file": "data/processed/test_gold.jsonl",
+    "n_boot": 2000,
+    "seed": 0,
+    "ci": "percentile 95%"
+  }
+}
