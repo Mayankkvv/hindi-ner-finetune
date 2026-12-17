@@ -76,6 +76,45 @@ Tokens per sentence were measured on 2,000 random TRAIN sentences (never on test
 6. **JSON format:** `json.dumps(obj, ensure_ascii=False)`, key order `text`, `type`.
 7. **Scoring duplicates:** count-aware matching (to be implemented in the scorer).
 
+
+### Training set construction (Step 12)
+Code: `src/dataset_rules.py`, `src/build_dataset.py`. Counts: `outputs/dataset_stats.json`.
+
+1. **Leak control uses sentences only.** Test labels are never read for building the data. Matching is exact
+   and also after normalisation (NFC, letters and combining marks only, casefolded). The normalised check
+   found 61 more train rows and 7 more validation rows than exact matching.
+2. **Duplicates** are removed within each split (22,605 in train, first copy kept). Step 4 found zero label
+   conflicts among repeats.
+3. **Validation** excludes every sentence that is in test or in train (357 + 7 + 543 rows), is cleaned with
+   the same rules as train, and is sampled to 1,000 rows (seed 0) for fast checkpoint selection.
+4. **Quality rules** were chosen from train evidence and from reading 8 examples per detector (Step 11).
+   "Removed" counts credit the first rule that fires; "flagged alone" counts every hit.
+
+| Rule | Removed | Flagged alone |
+|---|---:|---:|
+| Q1 broken BIO sequence | 3,732 | 3,732 |
+| Q2 adjacent same-type entities | 31,215 | 32,592 |
+| Q3 ORG/LOC starts with function word or punctuation | 3,185 | 6,779 |
+| Q4 ORG/LOC starts with an honorific (not "श्री लंका") | 730 | 821 |
+| Q5 PER starts with punctuation | 275 | 537 |
+| Q6 entity ends with function word, punctuation or honorific | 10,451 | 24,425 |
+| Q7 entity without letters | 196 | 717 |
+| Q8 minority type for a >=90% majority string | 11,842 | 13,218 |
+| Q9 missed entity (frequent entity token tagged O) | 2,077 | 2,546 |
+| Q10 sentence under 50% Devanagari | 8,552 | 9,140 |
+| Q11 violation left by the honorific fix | 6 | n/a |
+
+5. **Honorific fix:** a leading honorific (and a following ".") in a PER entity is retagged O. 72.9% of
+   train PER entities already follow this convention (41,194 against 15,317). 11,839 rows changed.
+6. **Kept on purpose:** very long entities (6+ tokens). In the reading they were mixed, and filtering them
+   would teach the model that long names do not exist.
+7. **Size:** 30,000 rows per run, a uniform random sample (seed 0) of the 890,840-row clean pool. The limit is
+   free-GPU time, not data. The ablation set is a 30,000-row sample of the 963,101-row pool with only the
+   leak, duplicate and empty-row rules.
+8. **Limits:** the rules flag about 10% of rows, while 44% of audited sentences disagree with human labels,
+   so most label noise is not removable by rules. The filtered set also has fewer entities per row
+   (2.04 against 2.21), which the ablation cannot separate from label quality.
+
 _More decisions are added as the cleaning rules are built._
 
 ## 3. What did not work

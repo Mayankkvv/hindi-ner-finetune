@@ -250,3 +250,20 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   sentences differ from the human labels.
 - My reading of the examples (R = mostly real errors, M = mixed, F = mostly fine): 1:R 2:R 3:R 4:R 5:R
   6:M 7:R 8:R 9:M.
+
+  ## Step 12: Training/validation set build (src/dataset_rules.py, src/build_dataset.py -> outputs/dataset_stats.json, outputs/dataset_rules.md)
+- Leak checks use test SENTENCES only (863 distinct, 861 after normalisation); no test label is read.
+  Normalisation = NFC, keep letters and combining marks, casefold.
+- TRAIN: 985,787 rows read. Pool rules (first match): empty 0 | exact test overlap 20 rows (16 distinct sentences) |
+  normalised-only test overlap 61 | duplicates 22,605 -> pool 963,101.
+- TRAIN quality rules (removed by first match / flagged alone): Q1 broken BIO 3,732/3,732 | Q2 adjacent same type
+  31,215/32,592 | Q3 non-PER starts with function word or punctuation 3,185/6,779 | Q4 non-PER starts with honorific
+  730/821 | Q5 PER starts with punctuation 275/537 | Q6 ends with function word, punctuation or honorific
+  10,451/24,425 | Q7 no letters 196/717 | Q8 minority type 11,842/13,218 | Q9 missed entity 2,077/2,546 |
+  Q10 non-Hindi 8,552/9,140 | Q11 violation after honorific fix 6. Pool 963,101 -> 890,840 kept (7.50% removed).
+- Honorific fix (retag a leading honorific and a following "." as O in PER entities; justified by the 72.9%
+  majority convention in train): 11,839 rows, 12,017 entities in the pool.
+- VALIDATION: 13,460 rows. Removed: 357 test overlap, 7 normalised test overlap, 5 duplicates, 543 also in train
+  -> 12,548; quality rules removed 940 -> 11,608; 1,000 sampled (seed 0). Same rules and fix as train.
+- Row budget: 30,000 per training set (uniform reservoir sample, seed 0), about 42 min per run on a T4 at about
+  12 examples/s. Two sets: train.jsonl (filtered + honorific fix) and
