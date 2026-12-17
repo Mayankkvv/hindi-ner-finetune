@@ -1,0 +1,197 @@
+{
+  "args": {
+    "n_train": 30000,
+    "n_val": 1000,
+    "seed": 0
+  },
+  "train": {
+    "pool_rules": {
+      "P1_empty_row": 0,
+      "P2_test_exact": 20,
+      "P3_test_normalised": 61,
+      "P4_duplicate": 22605
+    },
+    "rows_read": 985787,
+    "distinct_sentences_in_test": 16,
+    "pool_size": 963101,
+    "quality_removed_first_match": {
+      "Q2_adjacent_same_type": 31215,
+      "Q6_end_function_punct_or_honorific": 10451,
+      "Q10_non_hindi_sentence": 8552,
+      "Q1_broken_bio": 3732,
+      "Q8_minority_type": 11842,
+      "Q3_start_function_or_punct_nonPER": 3185,
+      "Q9_missed_entity": 2077,
+      "Q7_no_letters": 196,
+      "Q5_start_punct_PER": 275,
+      "Q4_start_honorific_nonPER": 730,
+      "Q11_violation_after_honorific_fix": 6
+    },
+    "quality_flagged_independently": {
+      "Q2_adjacent_same_type": 32592,
+      "Q6_end_function_punct_or_honorific": 24425,
+      "Q10_non_hindi_sentence": 9140,
+      "Q1_broken_bio": 3732,
+      "Q3_start_function_or_punct_nonPER": 6779,
+      "Q8_minority_type": 13218,
+      "Q9_missed_entity": 2546,
+      "Q7_no_letters": 717,
+      "Q5_start_punct_PER": 537,
+      "Q4_start_honorific_nonPER": 821
+    },
+    "kept_after_quality": 890840,
+    "honorific_fix": {
+      "rows": 11839,
+      "entities": 12017,
+      "first_5_examples": [
+        {
+          "id": 11,
+          "sentence": "वाणिज्य और उद्योग मंत्री श्री पीयूष गोयल ने कहा कि यह एक वास्तविक एकल खिड़की प्रणाली होगी और इसके तहत सभी संबंधित राज्य सरकारों और केंद्रीय मंत्रालयों को बोर्ड में लिया जा रहा है ।",
+          "before": "{\"entities\": [{\"text\": \"श्री पीयूष गोयल\", \"type\": \"PER\"}, {\"text\": \"केंद्रीय मंत्रालयों\", \"type\": \"ORG\"}]}",
+          "after": "{\"entities\": [{\"text\": \"पीयूष गोयल\", \"type\": \"PER\"}, {\"text\": \"केंद्रीय मंत्रालयों\", \"type\": \"ORG\"}]}"
+        },
+        {
+          "id": 223,
+          "sentence": "क्षेत्रीय फिल्म निर्माताओं की कठिनाइयों के बारे में श्री पाटिल ने कहा कि क्षेत्रीय सिनेमा का अपना जोखिम है । फिल्म बनाना एक कठिन कार्य है ।",
+          "before": "{\"entities\": [{\"text\": \"श्री पाटिल\", \"type\": \"PER\"}]}",
+          "after": "{\"entities\": [{\"text\": \"पाटिल\", \"type\": \"PER\"}]}"
+        },
+        {
+          "id": 254,
+          "sentence": "श्री नायडू के साथ उनकी पत्नी श्रीमती उषाम्मा , उनके पुत्र , उनके दामाद , बेटी और नाती - पोते भी गए थे ।",
+          "before": "{\"entities\": [{\"text\": \"श्री नायडू\", \"type\": \"PER\"}, {\"text\": \"श्रीमती उषाम्मा\", \"type\": \"PER\"}]}",
+          "after": "{\"entities\": [{\"text\": \"नायडू\", \"type\": \"PER\"}, {\"text\": \"उषाम्मा\", \"type\": \"PER\"}]}"
+        },
+        {
+          "id": 275,
+          "sentence": "यह अवसर हमें साहू शांति प्रसाद जैन और स्वर्गीय श्रीमती रमा जैन के योगदान का स्मरण करने का मौका भी देता है जिनके भारतीय भाषाओं और साहित्य के प्रोत्साहन तथा भारतीय ज्ञानपीठ स्थापना के प्रयास अनुकरणीय बने हुए हैं ।",
+          "before": "{\"entities\": [{\"text\": \"साहू शांति प्रसाद जैन\", \"type\": \"PER\"}, {\"text\": \"श्रीमती रमा जैन\", \"type\": \"PER\"}]}",
+          "after": "{\"entities\": [{\"text\": \"साहू शांति प्रसाद जैन\", \"type\": \"PER\"}, {\"text\": \"रमा जैन\", \"type\": \"PER\"}]}"
+        },
+        {
+          "id": 451,
+          "sentence": "श्री नितिन जयराम गडकरी , सड़क परिवहन और राजमार्ग मंत्री . सूक्ष्म , लघु और मध्यम उद्यम मंत्रालय",
+          "before": "{\"entities\": [{\"text\": \"श्री नितिन जयराम गडकरी\", \"type\": \"PER\"}, {\"text\": \"सड़क परिवहन और राजमार्ग\", \"type\": \"ORG\"}]}",
+          "after": "{\"entities\": [{\"text\": \"नितिन जयराम गडकरी\", \"type\": \"PER\"}, {\"text\": \"सड़क परिवहन और राजमार्ग\", \"type\": \"ORG\"}]}"
+        }
+      ]
+    }
+  },
+  "validation": {
+    "pool_rules": {
+      "P1_empty_row": 0,
+      "P2_test_exact": 357,
+      "P3_test_normalised": 7,
+      "P4_duplicate": 5,
+      "V5_in_train": 543
+    },
+    "rows_read": 13460,
+    "distinct_sentences_in_test": 357,
+    "quality_removed_first_match": {
+      "Q2_adjacent_same_type": 422,
+      "Q4_start_honorific_nonPER": 10,
+      "Q1_broken_bio": 53,
+      "Q8_minority_type": 142,
+      "Q7_no_letters": 4,
+      "Q6_end_function_punct_or_honorific": 141,
+      "Q10_non_hindi_sentence": 89,
+      "Q3_start_function_or_punct_nonPER": 37,
+      "Q9_missed_entity": 39,
+      "Q5_start_punct_PER": 3
+    },
+    "quality_flagged_independently": {
+      "Q2_adjacent_same_type": 444,
+      "Q6_end_function_punct_or_honorific": 338,
+      "Q4_start_honorific_nonPER": 11,
+      "Q1_broken_bio": 53,
+      "Q3_start_function_or_punct_nonPER": 88,
+      "Q8_minority_type": 163,
+      "Q7_no_letters": 10,
+      "Q10_non_hindi_sentence": 97,
+      "Q9_missed_entity": 47,
+      "Q5_start_punct_PER": 4
+    },
+    "kept_after_all_rules": 11608
+  },
+  "outputs": {
+    "train": {
+      "rows": 30000,
+      "entities_per_type": {
+        "PER": 21466,
+        "ORG": 19017,
+        "LOC": 20806
+      },
+      "entities_total": 61289,
+      "mean_entities_per_row": 2.043,
+      "rows_without_entities": 3198,
+      "share_without_entities": 0.1066,
+      "mean_tokens_per_row": 21.72,
+      "rows_with_honorific_fix": 382
+    },
+    "train_unfiltered": {
+      "rows": 30000,
+      "entities_per_type": {
+        "PER": 23302,
+        "ORG": 20998,
+        "LOC": 21879
+      },
+      "entities_total": 66179,
+      "mean_entities_per_row": 2.206,
+      "rows_without_entities": 2876,
+      "share_without_entities": 0.0959,
+      "mean_tokens_per_row": 22.13,
+      "rows_with_honorific_fix": 0
+    },
+    "validation": {
+      "rows": 1000,
+      "entities_per_type": {
+        "PER": 760,
+        "ORG": 614,
+        "LOC": 765
+      },
+      "entities_total": 2139,
+      "mean_entities_per_row": 2.139,
+      "rows_without_entities": 116,
+      "share_without_entities": 0.116,
+      "mean_tokens_per_row": 22.58,
+      "rows_with_honorific_fix": 7
+    }
+  },
+  "verification": {
+    "train: duplicate sentences": 0,
+    "train: exact overlap with test": 0,
+    "train: normalised overlap with test": 0,
+    "train: targets the scorer cannot parse": 0,
+    "train_unfiltered: duplicate sentences": 0,
+    "train_unfiltered: exact overlap with test": 0,
+    "train_unfiltered: normalised overlap with test": 0,
+    "train_unfiltered: targets the scorer cannot parse": 0,
+    "validation: duplicate sentences": 0,
+    "validation: exact overlap with test": 0,
+    "validation: normalised overlap with test": 0,
+    "validation: targets the scorer cannot parse": 0,
+    "validation & train: exact overlap": 0,
+    "validation & train_unfiltered: exact overlap": 0,
+    "validation & train: normalised overlap (info)": 3,
+    "validation & train_unfiltered: normalised overlap (info)": 2,
+    "train & train_unfiltered: shared sentences (info)": 976
+  },
+  "rule_descriptions": {
+    "P1_empty_row": "Row has no tokens after cleaning.",
+    "P2_test_exact": "Sentence is identical to a test sentence (leak).",
+    "P3_test_normalised": "Sentence matches a test sentence after normalisation, but not exactly (near-duplicate leak).",
+    "P4_duplicate": "Exact repeat of an earlier sentence in the same split (first copy kept).",
+    "V5_in_train": "VALIDATION only: sentence also occurs in the raw train split.",
+    "Q1_broken_bio": "An I- tag that does not continue an entity of the same type.",
+    "Q2_adjacent_same_type": "Two entities of the same type directly next to each other.",
+    "Q3_start_function_or_punct_nonPER": "ORG/LOC entity starts with a function word or punctuation.",
+    "Q4_start_honorific_nonPER": "ORG/LOC entity starts with an honorific (except 'श्री लंका' = Sri Lanka).",
+    "Q5_start_punct_PER": "PER entity starts with punctuation.",
+    "Q6_end_function_punct_or_honorific": "Entity ends with a function word, punctuation or an honorific.",
+    "Q7_no_letters": "Entity text contains no letters (digits or punctuation only).",
+    "Q8_minority_type": "Entity string whose type disagrees with a >=90% majority seen >=30 times in train.",
+    "Q9_missed_entity": "O-tagged token that is inside an entity >=97% of its >=100 train occurrences.",
+    "Q10_non_hindi_sentence": "Fewer than half of the tokens contain a Devanagari character.",
+    "Q11_violation_after_honorific_fix": "Honorific fix left a rule violation."
+  }
+}
