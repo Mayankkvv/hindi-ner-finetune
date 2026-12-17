@@ -207,3 +207,25 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Weak spot: ORG precision 0.3376; LOC recall 0.4267.
 - The CI half-width of about 2.8 F1 points reflects only 867 test sentences. The gain claim will rest on the
   paired bootstrap of the difference.
+
+  
+## Step 10 (addendum): dev scores, failure inspection, cost (src/inspect_baseline.py)
+- Dev set (200 validation sentences, 357 validation rows that also occur in test removed), F1 / invalid share /
+  outputs hitting the 256-token limit: zero_shot 0.2529 / 22.0% / 13; few_shot 0.4191 / 4.0% / 1.
+  The rule fixed in advance chose few_shot. Dev and test F1 are not comparable (different sentences; dev gold is
+  machine-labelled, test gold is human).
+- Test invalid outputs (48): 16 not_json, 32 bad_entity_type. 15 outputs hit the 256-token limit, so almost all
+  not_json rows are degenerate repetition loops cut off mid-JSON (e.g. row 165); row 317 is broken syntax.
+- Types the model invented in the 32 bad-type rows: NUM 21, ADJ 9, DATE 8, VERB 4, PRP 3, TIME 2, CONJ 1,
+  NATURAL 1, MONTH 1, PRONOUN 1 (51 uses): it tags numbers, adjectives and verbs as if doing general tagging.
+- Examples of wrong entities seen in the printed rows: a common noun as PER (row 108), an economic term as LOC
+  (row 99), generic words as ORG (row 221), a chip model number as PER (row 94).
+- 69 predicted entities are not in their sentence; I did not look at the source sentences, so whether these
+  are spelling or inflection changes, merged words or invented text is NOT established. To check in the fine-tuned
+  model's error analysis.
+- Cost (Part 4 item 6): mean tokens per Hindi test sentence with the Llama tokenizer 59.48 (median 53, p95 124.7,
+  864 non-empty rows, no special tokens). Baseline generation time 365.2 s for 864 sentences on a Colab T4
+  (few-shot prompt, batch 8, 15 looping outputs ran to the 256-token limit); peak GPU memory 3.31 GB.
+  Not the fine-tuned model's inference time.
+- Baseline run environment: Tesla T4, torch 2.14.1+cu130, transformers 5.24.1 (full details in run_info.json).
+
