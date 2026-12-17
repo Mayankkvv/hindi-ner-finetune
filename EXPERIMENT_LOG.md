@@ -248,5 +248,5 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   are not a random sample and a model can partly average out label noise.
 - Most of the noise is not detectable by rules: about 10% of train rows are flagged, but 43.7% of the audited
   sentences differ from the human labels.
-- My reading of the examples (R = mostly real errors, M = mixed, F = mostly fine): 1:__ 2:__ 3:__ 4:__ 5:__
-  6:__ 7:__ 8:__ 9:__.  Other patterns noticed: ____ .
+- My reading of the examples (R = mostly real errors, M = mixed, F = mostly fine): 1:R 2:R 3:R 4:R 5:R
+  6:M 7:R 8:R 9:M.
