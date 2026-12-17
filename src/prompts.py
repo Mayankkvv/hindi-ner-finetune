@@ -1,0 +1,34 @@
+"""Prompt used for the zero-shot / few-shot baseline. Version-stamped so the report can cite it."""
+from src.ner_utils import dumps
+
+PROMPT_VERSION = "v1"
+
+SYSTEM_PROMPT = """You are an expert annotator of named entities in Hindi text.
+
+Extract the named entities from the Hindi sentence the user gives you.
+
+Entity types:
+- PER: names of people
+- ORG: names of organisations (companies, political parties, government bodies, institutions, ...)
+- LOC: names of places (countries, states, cities, ...)
+
+Rules:
+- Copy each entity exactly as it appears in the sentence.
+- Answer with JSON only, in exactly this format, and nothing else:
+{"entities": [{"text": "<entity>", "type": "PER"}, {"text": "<entity>", "type": "LOC"}]}
+- If the same entity appears twice in the sentence, list it twice.
+- If there are no entities, answer {"entities": []}."""
+
+
+def user_message(sentence: str) -> str:
+    return f"Sentence: {sentence}"
+
+
+def build_messages(sentence: str, shots=None) -> list:
+    """Chat messages for one sentence. `shots` = list of {"sentence": str, "answer": {"entities": [...]}}."""
+    messages = [{"role": "system", "content": SYSTEM_PROMPT}]
+    for s in shots or []:
+        messages.append({"role": "user", "content": user_message(s["sentence"])})
+        messages.append({"role": "assistant", "content": dumps(s["answer"])})
+    messages.append({"role": "user", "content": user_message(sentence)})
+    return messages
