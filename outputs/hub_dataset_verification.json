@@ -1,0 +1,37 @@
+{
+  "repo": "https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean",
+  "commit": "79c2a1344cf30d17264b391d3566c50814276140",
+  "checked_at_utc": "2026-12-17 15:52:24",
+  "rows": {
+    "train": 30000,
+    "train_unfiltered": 30000,
+    "validation": 1000
+  },
+  "sha256": {
+    "train": "02e674b1a10222e203a292cb6fba2456caff02dfede919734b7d4ea3e2c96e95",
+    "train_unfiltered": "73998cda0022cea7e9dd57f113a02a910af153d14fcdf6a5965e98b82ec26823",
+    "validation": "a14fdcc34cef87cdcbeef3e40d05c83ddabec2b048fa4ce3ba5c843c82e65950"
+  },
+  "must_be_zero": {
+    "train: duplicate sentences": 0,
+    "train: exact overlap with test": 0,
+    "train: normalised overlap with test": 0,
+    "train: targets the scorer cannot parse": 0,
+    "train_unfiltered: duplicate sentences": 0,
+    "train_unfiltered: exact overlap with test": 0,
+    "train_unfiltered: normalised overlap with test": 0,
+    "train_unfiltered: targets the scorer cannot parse": 0,
+    "validation: duplicate sentences": 0,
+    "validation: exact overlap with test": 0,
+    "validation: normalised overlap with test": 0,
+    "validation: targets the scorer cannot parse": 0,
+    "validation & train: exact overlap": 0,
+    "validation & train_unfiltered: exact overlap": 0,
+    "files whose downloaded bytes differ from the local files": 0
+  },
+  "info": {
+    "validation & train: normalised overlap (info)": 3,
+    "validation & train_unfiltered: normalised overlap (info)": 2,
+    "train & train_unfiltered: shared sentences (info)": 976
+  }
+}

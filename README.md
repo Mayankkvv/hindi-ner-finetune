@@ -9,6 +9,7 @@ from Hindi sentences as JSON, starting from noisy machine-labelled data
 
 **Built with Llama.** This project fine-tunes `meta-llama/Llama-3.2-1B-Instruct` under the
 Llama 3.2 Community License.
+**Processed dataset:** ____ (CC0). **Model adapter:** to be added.
 
 **Status:** work in progress
 

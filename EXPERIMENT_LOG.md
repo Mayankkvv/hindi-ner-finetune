@@ -266,4 +266,24 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - VALIDATION: 13,460 rows. Removed: 357 test overlap, 7 normalised test overlap, 5 duplicates, 543 also in train
   -> 12,548; quality rules removed 940 -> 11,608; 1,000 sampled (seed 0). Same rules and fix as train.
 - Row budget: 30,000 per training set (uniform reservoir sample, seed 0), about 42 min per run on a T4 at about
-  12 examples/s. Two sets: train.jsonl (filtered + honorific fix) and
+  12 examples/s. Two sets: train.jsonl (filtered + honorific fix) and train_unfiltered.jsonl (pool rules only).
+- Output sizes: train PER/ORG/LOC 21,466/19,017/20,806 (10.7% rows without entities); train_unfiltered
+  23,302/20,998/21,879 (9.6%); validation 760/614/765 (11.6%).
+- CONFOUND for the ablation: filtered has 2.04 entities per row, unfiltered 2.21, because most rules need an
+  entity to fire. The ablation measures filtering together with this shift.
+- Verification (re-read written files): 0 duplicates, 0 exact or normalised test overlap, 0 targets the scorer
+  cannot parse, 0 exact validation/train overlap. Info: 3 and 2 normalised validation/train overlaps.
+- Judgement calls added in this step: "श्री लंका" exempt from Q4; rows that violate a rule after the honorific
+  fix are dropped (Q11); duplicates removed before the quality rules.
+- Rules are NOT tuned on test. Most noise is invisible to rules (Step 11 audit: 44% of audited sentences differ
+  from human labels).
+
+  ## Step 13: Dataset published to the Hub (src/publish_dataset.py -> outputs/dataset_card.md, outputs/hub_dataset_verification.json)
+- Dataset repo: https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean (public, licence cc0-1.0), commit 79c2a1344cf30d17264b391d3566c50814276140. Files: train.jsonl (30,000), validation.jsonl (1,000),
+  train_unfiltered.jsonl (30,000, config unfiltered_ablation). The test split is not uploaded.
+- The card is generated from outputs/dataset_stats.json, so its numbers come from the build code.
+- After upload the files were downloaded back from the Hub at that commit: bytes identical to the local files;
+  0 duplicate sentences; 0 exact and 0 normalised overlap with test; 0 exact validation/train overlap; every
+  target parses with the scorer. Info only: 3 (train) and 2 (train_unfiltered) normalised near-duplicates
+  against validation, kept.
+- Card states the source-card mismatch (test size 437 vs actual 867) and the limits: most noise remains, and the filtered set has fewer entities per row (2.04 vs 2.21).
