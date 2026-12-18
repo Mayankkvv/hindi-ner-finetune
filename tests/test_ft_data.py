@@ -1,4 +1,4 @@
-from src.ft_data import IGNORE, collate, encode_example, lr_factor, make_batches
+from src.ft_data import IGNORE, collate, encode_example, lr_factor, make_batches, render_prompt
 from src.prompts import FT_SYSTEM_PROMPT, build_ft_messages
 
 
@@ -58,3 +58,11 @@ def test_ft_prompt_layout():
     assert [m["role"] for m in msgs] == ["system", "user"]
     assert msgs[0]["content"] == FT_SYSTEM_PROMPT
     assert msgs[1]["content"] == "Sentence: x"
+
+
+def test_render_prompt_is_the_prompt_used_for_training():
+    tok = StubTok()
+    ex = encode_example(tok, "दिल्ली", "T", eot_id=1, max_len=10_000)
+    prompt_ids = tok(render_prompt(tok, "दिल्ली"), add_special_tokens=False)["input_ids"]
+    assert ex["input_ids"][:len(prompt_ids)] == prompt_ids
+    assert ex["labels"][:len(prompt_ids)] == [IGNORE] * len(prompt_ids)

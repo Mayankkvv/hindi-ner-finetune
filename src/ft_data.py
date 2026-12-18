@@ -14,9 +14,7 @@ def encode_example(tok, sentence: str, target: str, eot_id: int, max_len: int):
     answer is tokenised separately so the boundary is identical in training and inference. The answer ends with the
     end-of-turn token so the model learns to stop.
     """
-    prompt = tok.apply_chat_template(build_ft_messages(sentence), add_generation_prompt=True, tokenize=False,
-                                     date_string=CHAT_DATE_STRING)
-    prompt_ids = tok(prompt, add_special_tokens=False)["input_ids"]  # the template already writes <|begin_of_text|>
+    prompt_ids = tok(render_prompt(tok, sentence), add_special_tokens=False)["input_ids"]  # template writes <|begin_of_text|>
     answer_ids = tok(target, add_special_tokens=False)["input_ids"] + [eot_id]
     if len(prompt_ids) + len(answer_ids) > max_len:
         return None
@@ -24,6 +22,14 @@ def encode_example(tok, sentence: str, target: str, eot_id: int, max_len: int):
             "labels": [IGNORE] * len(prompt_ids) + answer_ids,
             "n_answer": len(answer_ids)}
 
+
+def render_prompt(tok, sentence: str) -> str:
+    """The exact prompt text for one sentence, ending right after the assistant header (where generation starts).
+
+    Used by BOTH training (encode_example) and inference (src/predict.py), so the model sees the same prompt.
+    """
+    return tok.apply_chat_template(build_ft_messages(sentence), add_generation_prompt=True, tokenize=False,
+                                   date_string=CHAT_DATE_STRING)
 
 def make_batches(lengths: list, batch_size: int, seed: int, window: int = 50) -> list:
     """Shuffle, sort by length inside windows of batch_size*window rows (less padding), then shuffle the batches.
