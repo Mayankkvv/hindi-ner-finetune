@@ -1,0 +1,43 @@
+{
+  "error_items": 602,
+  "kinds": {
+    "spurious": 273,
+    "missed": 118,
+    "boundary_and_type": 32,
+    "type": 40,
+    "boundary": 139
+  },
+  "boundary_subkinds": {
+    "boundary_and_type: too short: content words dropped": 16,
+    "boundary: too long: extra content words": 73,
+    "boundary: too short: content words dropped": 61,
+    "boundary_and_type: too long: extra content words": 16,
+    "boundary: partial overlap (neither contains the other)": 4,
+    "boundary: too long: extra function word or punctuation": 1
+  },
+  "type_confusions_gold_to_model": {
+    "ORG -> LOC": 17,
+    "LOC -> ORG": 20,
+    "LOC -> PER": 13,
+    "ORG -> PER": 11,
+    "PER -> ORG": 7,
+    "PER -> LOC": 4
+  },
+  "missed_by_gold_type": {
+    "LOC": 43,
+    "ORG": 57,
+    "PER": 18
+  },
+  "spurious_by_predicted_type": {
+    "PER": 80,
+    "ORG": 118,
+    "LOC": 75
+  },
+  "predicted_text_not_in_sentence": 4,
+  "reconciles_with_scorer": {
+    "missed_items": 329,
+    "scorer_fn": 329,
+    "spurious_items": 484,
+    "scorer_fp": 484
+  }
+}
