@@ -1,0 +1,14 @@
+{
+  "repo": "Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA",
+  "commit": "cd4fbd51d37c3553e16ae5ca22650b604a9fdf07",
+  "private": false,
+  "license": "llama3.2",
+  "files": {
+    "adapter_config.json": "594b94c5ceb49e6ea5618b5a828f80bd6f20889aba3f57bd55ea7aa3234629d1",
+    "adapter_model.safetensors": "574ce457e9bf2e5bd39155508fd9651130122d0d6c8b0dc066be5a10ba60d795",
+    "LICENSE": "0b4284c1f87029e67654c7953afa16279961632cf73dcfe33374c4c2f298fa35",
+    "NOTICE": "936eeb4541346da28a8847bf3431edd1cc3f188062c2df5f8d98bb6459c07861",
+    "README.md": "546292892fd2e776c602aca9b28622db5b5ad2b489699d106711dbfe0aff8592",
+    "USE_POLICY.md": "40e2777d7faa6beaf98400654170f414d8ab29b921b5163ad4ea0a1d39894201"
+  }
+}

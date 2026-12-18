@@ -354,3 +354,17 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Caveat: one reviewer (me), 40 items, no second opinion. I made one
   judgement call that I rechecked for consistency (generic nouns such as
   "college" are not named entities). Headline scores were not changed.
+
+  ## Step 17: publish the adapter
+
+- Published the main adapter (best validation loss, step 936) to
+  Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA at the repo root, with model card,
+  NOTICE ("Built with Llama"), and the LICENSE / USE_POLICY.md copied from
+  Meta's official repo. Repo name starts with "Llama" as the licence requires.
+- Single atomic commit; old best_checkpoint/ folder removed in the same commit.
+  Verified by anonymous download and SHA-256 comparison
+  (outputs/hub_model_verification.json).
+- Ablation adapter left private (not required; its predictions are committed
+  and the code/data are public).
+- Not yet done: an end-to-end run of the published adapter from a fresh clone
+  (planned for the final reproduction check).
