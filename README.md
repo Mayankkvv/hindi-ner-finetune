@@ -59,6 +59,24 @@ tokenizer cost, and measured speed. All numbers are from a free Colab Tesla T4 (
 
 Tokens per sentence were measured on 2,000 random TRAIN sentences (never on test). The instruct variant was chosen so that the zero-shot baseline can follow a format instruction.
 
+## Training
+LoRA fine-tune of `meta-llama/Llama-3.2-1B-Instruct` with my own training loop (`src/train_lora.py`) on a free
+Colab Tesla T4 (15.6 GB, no bf16): fp16 autocast, fp32 LoRA weights, GradScaler.
+
+| Setting | Value |
+|---|---|
+| Data | `train.jsonl`, 30,000 rows, 1 epoch (936 optimizer steps) |
+| LoRA | r=16, alpha=32, dropout 0.05, all 7 linear projections |
+| Batch | micro-batch 4 x 8 accumulation = 32 |
+| Optimiser | AdamW, lr 2e-4, 5% warmup, cosine decay, weight decay 0.01, clip 1.0 |
+| Loss | cross-entropy on answer tokens only (JSON plus end-of-turn token) |
+| Checkpoint choice | lowest validation loss (validation only), evaluated every 100 steps |
+| GPU time | 54.5 min for training plus validation, peak memory 9.18 GB |
+
+Validation loss fell from 0.2147 to 0.0577 per answer token (`outputs/runs/main/loss_curve.png`). This is
+agreement with machine labels, not an F1 gain; test results are in the Results section. The loss was still
+falling at the end of the epoch, so the model is probably under-trained.
+
 
 ## 2. Data decisions
 

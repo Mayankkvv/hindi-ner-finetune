@@ -287,3 +287,18 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   target parses with the scorer. Info only: 3 (train) and 2 (train_unfiltered) normalised near-duplicates
   against validation, kept.
 - Card states the source-card mismatch (test size 437 vs actual 867) and the limits: most noise remains, and the filtered set has fewer entities per row (2.04 vs 2.21).
+
+
+## Step 14: LoRA fine-tune, main run (src/prompts.py, src/ft_data.py, src/train_lora.py -> outputs/runs/main/)
+- Base model meta-llama/Llama-3.2-1B-Instruct. Data: published dataset commit 79c2a1344cf30d17264b391d3566c50814276140, train.jsonl (30,000 rows; ____ dropped for exceeding 512 tokens), validation.jsonl (1,000 rows). The test split is never read by the training script.
+- Prompt ft-v1 (short system prompt, built by build_ft_messages for both training and inference). Loss only on the
+  answer tokens plus <|eot_id|>; prompt and answer tokenised separately so the boundary matches inference.
+- LoRA r=16, alpha=32, dropout 0.05 on q,k,v,o,gate,up,down. 1 epoch, micro-batch 4 x 8 accumulation = effective 32,
+  936 optimizer steps, lr 2e-4 with 5% warmup and cosine decay, weight decay 0.01, grad clip 1.0, seed 0.
+- Precision: Tesla T4 (15.6 GB, compute capability 7.5, no bf16): fp16 autocast, fp32 LoRA weights, GradScaler.
+  Skipped optimizer steps 0, non-finite losses 0. Peak memory 9.18 GB.
+- Validation loss (per answer token, every 100 steps): 0.2147 (step 0) | 0.0852 | 0.0736 | 0.0684 | 0.0664 | 0.0638 |0.0610 | 0.0593 | 0.0580 | 0.0577 (step 900) | 0.0577 (step 936). Best checkpoint chosen on validation loss
+  only: step 936.
+- GPU time: 3,272.8 s for the train-and-validate loop (448.1 s of it validation) = 54.5 min; about 10.6 training examples/s. Colab session total 59 min.
+- Caveats: validation loss is measured against machine labels, and it is not F1, so no accuracy claim is made until the test evaluation. The loss was still falling at the end, so one epoch on 30k rows is under-trained. The last two validation losses are equal because the cosine schedule reached about 0.
+- Best adapter pushed to the PRIVATE Hub repo Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA (best_checkpoint/). It becomes public with a model card, licence copy and NOTICE file in the publishing step.
