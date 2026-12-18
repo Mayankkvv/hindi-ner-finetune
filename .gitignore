@@ -17,7 +17,7 @@ data/
 *.ckpt
 checkpoints/
 wandb/
-runs/
+/runs/
 
 # OS / editor
 .DS_Store

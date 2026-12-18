@@ -1,0 +1,134 @@
+{
+  "run_name": "ablation_unfiltered",
+  "config": {
+    "run_name": "ablation_unfiltered",
+    "train_file": "train_unfiltered",
+    "val_file": "validation",
+    "model": "meta-llama/Llama-3.2-1B-Instruct",
+    "hub_repo_name": "Llama-3.2-1B-Hindi-NER-LoRA-ablation-unfiltered",
+    "no_hub_push": false,
+    "micro_batch": 4,
+    "accum": 8,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "max_len": 512,
+    "eval_every": 100,
+    "eval_batch": 16,
+    "seed": 0,
+    "max_train_rows": 0,
+    "max_val_rows": 0,
+    "ckpt_dir": "/content/checkpoints",
+    "out_dir": "outputs/runs"
+  },
+  "prompt_version": "ft-v1",
+  "chat_date_string": "26 Jul 2024",
+  "model": "meta-llama/Llama-3.2-1B-Instruct",
+  "model_revision": "9213176726f574b556790deb65791e0c5aa438b6",
+  "dataset": {
+    "repo": "Mayank2803/hindi-ner-naamapadam-clean",
+    "revision": "79c2a1344cf30d17264b391d3566c50814276140",
+    "train_file": "train_unfiltered",
+    "train_sha256": "73998cda0022cea7e9dd57f113a02a910af153d14fcdf6a5965e98b82ec26823",
+    "val_sha256": "a14fdcc34cef87cdcbeef3e40d05c83ddabec2b048fa4ce3ba5c843c82e65950",
+    "train_rows_used": 29867,
+    "train_rows_dropped_too_long": 133,
+    "val_rows_used": 994,
+    "val_rows_dropped_too_long": 6
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable_params": 11272192,
+    "total_params_with_adapter": 1247086592
+  },
+  "training": {
+    "optimizer_steps": 934,
+    "effective_batch": 32,
+    "warmup_steps": 47,
+    "skipped_optimizer_steps": 0,
+    "nonfinite_losses": 0,
+    "examples_per_second": 11.57,
+    "initial_val_loss": 0.2147,
+    "val_curve": [
+      {
+        "step": 0,
+        "val_loss": 0.2147
+      },
+      {
+        "step": 100,
+        "val_loss": 0.08201
+      },
+      {
+        "step": 200,
+        "val_loss": 0.07194
+      },
+      {
+        "step": 300,
+        "val_loss": 0.07298
+      },
+      {
+        "step": 400,
+        "val_loss": 0.06934
+      },
+      {
+        "step": 500,
+        "val_loss": 0.06354
+      },
+      {
+        "step": 600,
+        "val_loss": 0.0627
+      },
+      {
+        "step": 700,
+        "val_loss": 0.06189
+      },
+      {
+        "step": 800,
+        "val_loss": 0.05988
+      },
+      {
+        "step": 900,
+        "val_loss": 0.05968
+      },
+      {
+        "step": 934,
+        "val_loss": 0.05967
+      }
+    ],
+    "best_step": 934,
+    "best_val_loss": 0.05967,
+    "best_path": "/content/checkpoints/ablation_unfiltered/step-00934"
+  },
+  "selection_rule": "lowest validation loss (validation only; the test split is never read)",
+  "gpu": {
+    "name": "Tesla T4",
+    "vram_gb": 15.6,
+    "compute_capability": "7.5",
+    "precision": "fp16 autocast + fp32 LoRA weights + GradScaler",
+    "peak_memory_gb": 9.36
+  },
+  "gpu_time_seconds": {
+    "train_and_eval_loop": 2959.4,
+    "of_which_validation": 378.6
+  },
+  "environment": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0"
+  },
+  "hub_repo": "Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA-ablation-unfiltered"
+}
