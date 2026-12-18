@@ -302,3 +302,25 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - GPU time: 3,272.8 s for the train-and-validate loop (448.1 s of it validation) = 54.5 min; about 10.6 training examples/s. Colab session total 59 min.
 - Caveats: validation loss is measured against machine labels, and it is not F1, so no accuracy claim is made until the test evaluation. The loss was still falling at the end, so one epoch on 30k rows is under-trained. The last two validation losses are equal because the cosine schedule reached about 0.
 - Best adapter pushed to the PRIVATE Hub repo Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA (best_checkpoint/). It becomes public with a model card, licence copy and NOTICE file in the publishing step.
+
+
+## Step 15: Test predictions for both adapters and the unfiltered ablation (src/predict.py -> outputs/predictions/, outputs/runs/ablation_unfiltered/)
+- Evaluation rule set before running: each adapter is evaluated on test ONCE, and nothing (hyperparameters, prompt,
+  checkpoint) is changed after seeing a test score. The checkpoint was fixed earlier by validation loss.
+- Refactor: the prompt text is built by render_prompt in src/ft_data.py for both training and inference; a unit test
+  checks it is identical to the prompt used in training. The main adapter was trained before the refactor; the logic
+  is unchanged.
+- Predictions generated from the adapters on the Hub (main: Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA/best_checkpoint).
+  Greedy, fp16 autocast, batch 16, adapter not merged, 864 sentences sent to the model, 3 empty rows answered by rule.
+- Main adapter: 269.9 s over the test split (0.312 s/sentence), peak 3.22 GB, 0 outputs hit the token limit, 0.0% invalid
+  by the quick view. Tokens per Hindi test sentence (mean) ____, mean answer tokens ____.
+- Ablation (identical command, seed and validation set; only the training file changed, train_unfiltered):
+  934 optimizer steps, 29,867 rows used (133 dropped as longer than 512 tokens), 0 skipped steps, validation loss
+  0.2147 -> 0.05967 (best at step 934), 2,959.4 s loop (378.6 s validation), peak 9.36 GB. Inference 277.3 s, 0.0% invalid.
+  The validation losses of the two runs are not a quality comparison: the unfiltered run was trained on the raw
+  honorific convention while the validation file is cleaned.
+- Confounds in the ablation: the filtered set has 2.04 entities per row against 2.21, and the main run dropped far
+  fewer rows as too long (about 16-47 against 133), so filtering also shifts the length mix.
+- Quick views only (official numbers are scored locally): main F1 0.7974, unfiltered 0.7903, baseline 0.5026.
+- Official scores (src/score.py, paired bootstrap): see outputs/scores_finetuned_main.json,
+  scores_ablation_unfiltered.json, scores_main_vs_unfiltered.json.
