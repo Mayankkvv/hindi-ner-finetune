@@ -324,3 +324,19 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Quick views only (official numbers are scored locally): main F1 0.7974, unfiltered 0.7903, baseline 0.5026.
 - Official scores (src/score.py, paired bootstrap): see outputs/scores_finetuned_main.json,
   scores_ablation_unfiltered.json, scores_main_vs_unfiltered.json.
+
+
+## Step 15 (addendum): Official test scores (src/score.py -> outputs/scores_*.json)
+- Scorer settings: normalised matching (NFC, strip, collapse whitespace), count-aware, an invalid output counts as no
+  entities, percentile bootstrap 95% CI over test rows with 2,000 resamples (seed 0), paired resamples for differences.
+- Fine-tuned main adapter: overall P 0.7678 / R 0.8294 / F1 0.7974 (95% CI 0.7759-0.8176); PER 0.8459, ORG 0.7297,
+  LOC 0.7933 (F1). Invalid outputs 0 (0.00%). Strict matching gives the same F1; type-ignoring F1 0.8173. 2,084
+  predicted entities (4 not found in their sentence) against 1,929 gold.
+- Baseline (few-shot): overall F1 0.5026 (CI 0.4739-0.5302), invalid 5.54%.
+- Paired bootstrap, main minus baseline: overall +0.2948 (CI +0.2634 to +0.3256), PER +0.2428, ORG +0.3441,
+  LOC +0.3008, all CIs exclude 0; no resample had a difference <= 0. The gain is larger than the noise.
+- Ablation, unfiltered (same size, same config): overall F1 0.7903 (CI 0.7668-0.8113), invalid 0.00%.
+- Paired bootstrap, main minus unfiltered: overall +0.0071 (CI -0.0049 to +0.0196; 12.0% of resamples <= 0), PER
+  +0.0074, ORG +0.0010, LOC +0.0108, every CI includes 0. Conclusion: the effect of filtering is not distinguishable from noise in this test. Caveats: one training seed per condition (bootstrap measures test-sampling noise only);
+  confounds are entities per row (2.04 vs 2.21) and length (133 vs about 16-47 rows dropped as too long).
+- Cost (main adapter, T4, batch 16, fp16, adapter not merged): 59.48 Llama tokens per Hindi test sentence on average,45.39 answer tokens, 269.9 s for 864 sentences (0.312 s/sentence), peak 3.22 GB.

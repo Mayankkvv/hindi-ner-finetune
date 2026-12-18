@@ -39,7 +39,27 @@ Llama 3.2 Community License.
 | **Overall (micro)** | **0.5077** | **0.4977** | **0.5026** | **[0.4739, 0.5302]** |
 
 Invalid outputs: 48 of 867 (5.54%), counted as "no entities" for that row: 16 not JSON, 32 with a type outside
-PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test. Fine-tuned results: _TBD_
+PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test. 
+
+### Test results (867 human-labelled sentences, entity-level, normalised exact match)
+| System | PER F1 | ORG F1 | LOC F1 | Overall P | Overall R | Overall F1 (95% CI) | Invalid JSON |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Baseline (Llama-3.2-1B-Instruct, 6-shot) | 0.6031 | 0.3856 | 0.4925 | 0.5077 | 0.4977 | 0.5026 (0.4739-0.5302) | 5.54% |
+| **Fine-tuned (LoRA, filtered 30k)** | **0.8459** | **0.7297** | **0.7933** | 0.7678 | 0.8294 | **0.7974 (0.7759-0.8176)** | 0.00% |
+| Ablation: LoRA, unfiltered 30k | 0.8385 | 0.7287 | 0.7825 | 0.7589 | 0.8243 | 0.7903 (0.7668-0.8113) | 0.00% |
+
+Paired bootstrap (2,000 resamples of the test rows, 95% interval of the F1 difference):
+
+| Comparison | PER | ORG | LOC | Overall |
+|---|---:|---:|---:|---:|
+| Fine-tuned minus baseline | +0.243 (0.195 to 0.293) | +0.344 (0.298 to 0.391) | +0.301 (0.250 to 0.358) | **+0.295 (0.263 to 0.326)** |
+| Filtered minus unfiltered | +0.007 (-0.013 to 0.029) | +0.001 (-0.020 to 0.023) | +0.011 (-0.007 to 0.029) | +0.007 (-0.005 to 0.020) |
+
+**The gain from fine-tuning is far larger than the noise. The effect of filtering is not distinguishable from noise.**
+The intervals measure test-sampling noise only. Each condition was trained once (seed 0).
+
+Cost (Tesla T4, batch 16, fp16): 59.48 tokens per Hindi test sentence, 45.39 answer tokens, 269.9 s for the whole test
+split (0.312 s per sentence), peak memory 3.22 GB.
 
 
 ## Model choice
@@ -146,6 +166,7 @@ _More decisions are added as the cleaning rules are built._
   identical tokenizer to Qwen2.5.
 - The probe's un-tuned generations used a prompt without the output schema, so they are not baseline numbers.
 - Full details: EXPERIMENT_LOG.md.
+- **The data filtering did not measurably help.** Filtered against unfiltered 30k-row training gave +0.7 F1 points (95% CI -0.5 to +2.0, includes zero). Most label noise is invisible to rules (about 10% of rows flagged, 44% of audited sentences differ from human labels), and the filter also changed entities per row and sentence length. One seed per condition, so seed variance is not measured.
 
 ## 4. Next steps (one more week / bigger GPU)
 _TBD_
