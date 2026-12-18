@@ -62,6 +62,36 @@ Cost (Tesla T4, batch 16, fp16): 59.48 tokens per Hindi test sentence, 45.39 ans
 split (0.312 s per sentence), peak memory 3.22 GB.
 
 
+### Error analysis (Part 4, item 5)
+
+All 602 error items on the 867-row test split were classified automatically
+(`src/error_analysis.py`; counts reconcile with the scorer: 329 missed gold
+entities, 484 spurious predictions). I then read a random sample of 40 items
+(seed 0) by hand, judging whether the automatic kind was right and who was
+right (`outputs/error_sample.md`, tallied by `src/review_tally.py`).
+
+| Kind | Items | Share | What would fix it (proposals, not tested) |
+|---|--:|--:|---|
+| spurious (model tags something gold does not) | 273 | 45.3% | Hard negatives in training: generic nouns (college, party), festivals, abbreviations and slogans labelled O. |
+| boundary (right entity, wrong span) | 139 | 23.1% | Make the title/prefix convention uniform in training data ("गांव", "ईडी", dateline words such as "निस"); extend the honorific rule to these prefixes. |
+| missed (gold entity not predicted) | 118 | 19.6% | More LOC/ORG examples with short names and abbreviations (जीआरपी, कासना). 64% of missed gold entities were near-misses with the wrong span or type, so many are boundary problems in disguise. |
+| type (right span, wrong type) | 40 | 6.6% | Largely inherent: LOC vs ORG for states and places that act as institutions. More context or a larger model; small expected gain. |
+| boundary_and_type | 32 | 5.3% | Same fixes as boundary plus type. |
+
+Type confusions, gold to model: LOC to ORG 20, ORG to LOC 17, LOC to PER 13,
+ORG to PER 11, PER to ORG 7, PER to LOC 4. Boundary errors split into too long
+(89) and too short (77), with 4 partial overlaps and 1 stray function word.
+
+**Manual reading of 40 items:** the automatic kind was right in 39. In 24 the
+gold label was right and the model made a real mistake, in 9 the model was
+right and the gold label was wrong (22.5%, 95% Wilson interval 12-38%), and 7
+were ambiguous. About 40% of sampled errors (95% interval 26-55%) are therefore
+not clean model mistakes. Examples of wrong gold labels: "शृृंखला" (series)
+tagged LOC, "शोकसभा" (condolence meeting) tagged ORG, "साई" (Sports Authority
+of India) tagged PER. The sample is small and the headline scores are computed
+against the gold labels as published, so I did not change any of them.
+
+
 ## Model choice
 **Base model:** `meta-llama/Llama-3.2-1B-Instruct`, 1,235,814,400 parameters counted on the loaded model(model card states: 1.23B).
 Licence: Llama 3.2 Community License (research use allowed).

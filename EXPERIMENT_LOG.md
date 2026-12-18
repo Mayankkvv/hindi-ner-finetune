@@ -340,3 +340,17 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   +0.0074, ORG +0.0010, LOC +0.0108, every CI includes 0. Conclusion: the effect of filtering is not distinguishable from noise in this test. Caveats: one training seed per condition (bootstrap measures test-sampling noise only);
   confounds are entities per row (2.04 vs 2.21) and length (133 vs about 16-47 rows dropped as too long).
 - Cost (main adapter, T4, batch 16, fp16, adapter not merged): 59.48 Llama tokens per Hindi test sentence on average,45.39 answer tokens, 269.9 s for 864 sentences (0.312 s/sentence), peak 3.22 GB.
+
+
+## Step 16: predictions file and error analysis
+
+- Built `predictions.jsonl` (867 lines) from the main adapter's raw outputs;
+  it scores identically to the raw outputs (overall F1 0.7974).
+- Classified all 602 error items automatically; counts reconcile with the
+  scorer (329 missed, 484 spurious). Largest kind: spurious 45.3%.
+- Read a random sample of 40 items by hand: 24 gold right, 9 model right,
+  7 ambiguous; automatic kind right in 39/40. Tally is reproducible with
+  `python -m src.review_tally` (`outputs/error_review.json`).
+- Caveat: one reviewer (me), 40 items, no second opinion. I made one
+  judgement call that I rechecked for consistency (generic nouns such as
+  "college" are not named entities). Headline scores were not changed.

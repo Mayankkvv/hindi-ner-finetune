@@ -10,7 +10,7 @@ sentence: यह सलाम दरअसल कालेज की यून�
 gold:  (nothing)
 model: [ORG] कालेज
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y| who is right? (M/G/A): M
 
 
 ## 2. row 85 | automatic kind: boundary / too long: extra content words
@@ -20,7 +20,7 @@ sentence: उपराष्ट्रपति एम वेंकैया न�
 gold:  [LOC] करतारपुर
 model: [LOC] करतारपुर गलियारे
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 3. row 111 | automatic kind: missed
@@ -30,7 +30,7 @@ sentence: साथ ही मानव संसाधन विकास म�
 gold:  [ORG] मनोदर्पण
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind):Y | who is right? (M/G/A): G
 
 
 ## 4. row 145 | automatic kind: boundary / too short: content words dropped
@@ -40,7 +40,7 @@ sentence: कामराज - काली मंदिर एक प्रस�
 gold:  [LOC] हरिद्वार रेलवे स्टेशन
 model: [LOC] हरिद्वार
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y| who is right? (M/G/A): A
 
 
 ## 5. row 168 | automatic kind: spurious
@@ -50,7 +50,7 @@ sentence: सीआईआई , फिक्की , एसोचैम , पी�
 gold:  (nothing)
 model: [ORG] टास्क फोर्स
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 6. row 172 | automatic kind: missed
@@ -60,7 +60,7 @@ sentence: प्रेषित पौलुस ने भजन 40:8 में 
 gold:  [PER] ख्रिस्त
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 7. row 180 | automatic kind: boundary / too short: content words dropped
@@ -70,7 +70,7 @@ sentence: " इसी तरह , द न्यूयॉर्क टाइम�
 gold:  [ORG] द न्यूयॉर्क टाइम्स
 model: [ORG] न्यूयॉर्क टाइम्स
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 8. row 181 | automatic kind: spurious
@@ -80,7 +80,7 @@ sentence: मेरोनपान ( メロンパン meronpan ) ( जिसे �
 gold:  (nothing)
 model: [LOC] मेरोनपान
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 9. row 242 | automatic kind: spurious
@@ -90,7 +90,7 @@ sentence: वर्तमान वित्तीय वर्ष के अं
 gold:  (nothing)
 model: [ORG] मेक इन इंडिया
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 10. row 245 | automatic kind: spurious
@@ -100,7 +100,7 @@ sentence: कृपया सरदार साहब का ध्यान �
 gold:  (nothing)
 model: [PER] सरदार साहब
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 11. row 264 | automatic kind: missed
@@ -110,7 +110,7 @@ sentence: पार्टी मुख्यालय में राष्ट�
 gold:  [LOC] पार्टी मुख्यालय
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 12. row 368 | automatic kind: boundary / too short: content words dropped
@@ -120,7 +120,7 @@ sentence: गृह मंत्रालय के एक अधिकारी
 gold:  [LOC] जम्मू - कश्मीर
 model: [LOC] कश्मीर
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 13. row 384 | automatic kind: type
@@ -130,7 +130,7 @@ sentence: खिलाड़ी और सपोर्ट स्टाफ भा
 gold:  [PER] साई
 model: [ORG] साई
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 14. row 458 | automatic kind: spurious
@@ -140,7 +140,7 @@ sentence: लगातार कॉलेज कला कला और वि�
 gold:  (nothing)
 model: [ORG] बीबीओयू
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 15. row 469 | automatic kind: boundary / too long: extra content words
@@ -150,7 +150,7 @@ sentence: लघु उद्योग भारती के पूर्व �
 gold:  [PER] एमएम राकेश
 model: [PER] ईडी एमएम राकेश
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 16. row 469 | automatic kind: boundary_and_type / too long: extra content words
@@ -160,7 +160,7 @@ sentence: लघु उद्योग भारती के पूर्व �
 gold:  [ORG] आबिदी
 model: [PER] एसएन आबिदी
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 17. row 492 | automatic kind: missed
@@ -170,7 +170,7 @@ sentence: ग्रेटर नोएडाः EROS TIMES : जैसा कि
 gold:  [LOC] कासना
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 18. row 520 | automatic kind: boundary_and_type / too long: extra content words
@@ -180,7 +180,7 @@ sentence: सुमन मल्लाैर की , सुखबीर बन�
 gold:  [LOC] बड़ौली
 model: [PER] सुखबीर बने बड़ौली
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 19. row 530 | automatic kind: boundary / too long: extra content words
@@ -190,7 +190,7 @@ sentence: बिजली विभाग ने आज गांव चिड�
 gold:  [LOC] चिडाव
 model: [LOC] गांव चिडाव
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 20. row 535 | automatic kind: type
@@ -200,7 +200,7 @@ sentence: अखिलेश और राहुल पर हमला कर�
 gold:  [LOC] यूपी
 model: [ORG] यूपी
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 21. row 550 | automatic kind: missed
@@ -210,7 +210,7 @@ sentence: ब्रिटिश अधिकारियों ने रूस 
 gold:  [LOC] रूस
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 22. row 574 | automatic kind: spurious
@@ -220,7 +220,7 @@ sentence: अब आर - पार की लड़ाई लड़ने क�
 gold:  (nothing)
 model: [ORG] आर
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 23. row 580 | automatic kind: spurious
@@ -230,7 +230,7 @@ sentence: नई दिल्लीः निर्वाचन आयोग न
 gold:  (nothing)
 model: [ORG] एनआरसी
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 24. row 611 | automatic kind: spurious
@@ -240,7 +240,7 @@ sentence: ये भी पढ़ेंः CAA विरोध - प्रदर
 gold:  (nothing)
 model: [ORG] CAA
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 25. row 628 | automatic kind: spurious
@@ -250,7 +250,7 @@ sentence: अगर आप यह जारी रखेंगे तो मै�
 gold:  (nothing)
 model: [LOC] नाली
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 26. row 636 | automatic kind: spurious
@@ -260,7 +260,7 @@ sentence: हरे व नीले डस्टबिन्स पर पो�
 gold:  (nothing)
 model: [ORG] पीजी होस्टल सीज
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 27. row 656 | automatic kind: missed
@@ -270,7 +270,7 @@ sentence: इंगलैंड के खिलाफ टेस्ट शृृ
 gold:  [LOC] शृृंखला
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 28. row 668 | automatic kind: spurious
@@ -280,7 +280,7 @@ sentence: यह भी पढ़ेंः धनतेरस , यम दीप
 gold:  (nothing)
 model: [PER] भैयादूज
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 29. row 674 | automatic kind: type
@@ -290,7 +290,7 @@ sentence: - रवी कांबळे , कामगार , भोसरी 
 gold:  [LOC] भोसरी
 model: [PER] भोसरी
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 30. row 713 | automatic kind: boundary / too short: content words dropped
@@ -300,7 +300,7 @@ sentence: जत तालुक्यातील राजकुमार र�
 gold:  [PER] दादासाहेब नामदेव हिप्परकर
 model: [PER] दादासाहेब नामदेव
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 31. row 730 | automatic kind: spurious
@@ -310,7 +310,7 @@ sentence: पार्थी ने उस पर विश्वास कर�
 gold:  (nothing)
 model: [PER] पार्थी
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 32. row 742 | automatic kind: spurious
@@ -320,7 +320,7 @@ sentence: जैसे गुरु पूर्णिमा ( गुरु श�
 gold:  (nothing)
 model: [PER] करवाचौथ
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 33. row 754 | automatic kind: missed
@@ -330,7 +330,7 @@ sentence: खगड़िया अस्पताल में भर्ती 
 gold:  [ORG] जीआरपी
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 34. row 755 | automatic kind: spurious
@@ -340,7 +340,7 @@ sentence: लंबी कूद में दीक्षा धुधला �
 gold:  (nothing)
 model: [ORG] बेस्ट एथलेटिक्स
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 35. row 770 | automatic kind: boundary / too long: extra content words
@@ -350,7 +350,7 @@ sentence: प्रारंभिक सत्र में नोएडा म
 gold:  [ORG] आईजीबीसी
 model: [ORG] आईजीबीसी प्लैटिनम
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 36. row 779 | automatic kind: boundary / too long: extra content words
@@ -360,7 +360,7 @@ sentence: रजबी रोड के अकबर मैरिज हाल �
 gold:  [LOC] रोड
 model: [LOC] रजबी रोड
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): N, gold boundary too short | who is right? (M/G/A): M
 
 
 ## 37. row 795 | automatic kind: missed
@@ -370,7 +370,7 @@ sentence: विपिन राठौर को भूरे भालू क�
 gold:  [ORG] वैश्विक जीव विज्ञान संग्रहण
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): A
 
 
 ## 38. row 800 | automatic kind: missed
@@ -380,7 +380,7 @@ sentence: रांचीः रांची युनिवर्सिटी �
 gold:  [ORG] कॉलेजों
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M
 
 
 ## 39. row 820 | automatic kind: boundary / too long: extra content words
@@ -390,7 +390,7 @@ sentence: मंडी , 30 नवंबर निस सरकाघाट क�
 gold:  [LOC] सरकाघाट
 model: [LOC] निस सरकाघाट
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): G
 
 
 ## 40. row 860 | automatic kind: missed
@@ -400,4 +400,4 @@ sentence: कांग्रेस समेत कई विपक्षी द
 gold:  [ORG] शोकसभा
 model: (nothing)
 
-your check -> kind OK? (Y/N; if N, the right kind): ____ | who is right? (M/G/A): ____
+your check -> kind OK? (Y/N; if N, the right kind): Y | who is right? (M/G/A): M

@@ -1,0 +1,341 @@
+{
+  "items": [
+    {
+      "n": 1,
+      "row": 28,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 2,
+      "row": 85,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 3,
+      "row": 111,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 4,
+      "row": 145,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 5,
+      "row": 168,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 6,
+      "row": 172,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 7,
+      "row": 180,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 8,
+      "row": 181,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 9,
+      "row": 242,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 10,
+      "row": 245,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 11,
+      "row": 264,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 12,
+      "row": 368,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 13,
+      "row": 384,
+      "kind": "type",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 14,
+      "row": 458,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 15,
+      "row": 469,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 16,
+      "row": 469,
+      "kind": "boundary_and_type",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 17,
+      "row": 492,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 18,
+      "row": 520,
+      "kind": "boundary_and_type",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 19,
+      "row": 530,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 20,
+      "row": 535,
+      "kind": "type",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 21,
+      "row": 550,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 22,
+      "row": 574,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 23,
+      "row": 580,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 24,
+      "row": 611,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 25,
+      "row": 628,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 26,
+      "row": 636,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 27,
+      "row": 656,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 28,
+      "row": 668,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 29,
+      "row": 674,
+      "kind": "type",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 30,
+      "row": 713,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 31,
+      "row": 730,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 32,
+      "row": 742,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 33,
+      "row": 754,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 34,
+      "row": 755,
+      "kind": "spurious",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 35,
+      "row": 770,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 36,
+      "row": 779,
+      "kind": "boundary",
+      "kind_ok": false,
+      "verdict": "M"
+    },
+    {
+      "n": 37,
+      "row": 795,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "A"
+    },
+    {
+      "n": 38,
+      "row": 800,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "M"
+    },
+    {
+      "n": 39,
+      "row": 820,
+      "kind": "boundary",
+      "kind_ok": true,
+      "verdict": "G"
+    },
+    {
+      "n": 40,
+      "row": 860,
+      "kind": "missed",
+      "kind_ok": true,
+      "verdict": "M"
+    }
+  ],
+  "summary": {
+    "n_items": 40,
+    "kind_ok": 39,
+    "verdicts": {
+      "G": 24,
+      "M": 9,
+      "A": 7
+    },
+    "gold_wrong_M": {
+      "k": 9,
+      "n": 40,
+      "wilson95": [
+        0.1231595325467853,
+        0.3750339640409305
+      ]
+    },
+    "not_clean_M_plus_A": {
+      "k": 16,
+      "n": 40,
+      "wilson95": [
+        0.2634811061240136,
+        0.5540438017260649
+      ]
+    },
+    "by_kind": {
+      "spurious": {
+        "n": 15,
+        "G": 8,
+        "M": 3,
+        "A": 4
+      },
+      "boundary": {
+        "n": 10,
+        "G": 8,
+        "M": 1,
+        "A": 1
+      },
+      "missed": {
+        "n": 10,
+        "G": 5,
+        "M": 3,
+        "A": 2
+      },
+      "type": {
+        "n": 3,
+        "G": 2,
+        "M": 1,
+        "A": 0
+      },
+      "boundary_and_type": {
+        "n": 2,
+        "G": 1,
+        "M": 1,
+        "A": 0
+      }
+    }
+  }
+}
