@@ -5,16 +5,19 @@ Fine-tune a small open model (<2B params) to extract PER / ORG / LOC entities
 from Hindi sentences as JSON, starting from noisy machine-labelled data
 (`ai4bharat/naamapadam`, config `hi`).
 
-**Resume:** [PASTE YOUR RESUME LINK HERE](https://example.com)
+**Resume:** https://drive.google.com/file/d/1p0x4YhfYvmx4KcYRal7Pl2JfDzcUfmxz/view?usp=sharing
 
 **Built with Llama.** This project fine-tunes `meta-llama/Llama-3.2-1B-Instruct` under the
 Llama 3.2 Community License.
-**Processed dataset:** ____ (CC0).
-**Model adapter:** https://huggingface.co/Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA (LoRA on Llama-3.2-1B-Instruct, built with Llama)
 
-**Status:** work in progress
+- **Processed dataset:** https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean (CC0)
+- **Model adapter:** https://huggingface.co/Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA (LoRA on Llama-3.2-1B-Instruct, built with Llama)
+- **Predictions:** `predictions.jsonl` (867 lines, one per test row, in test order)
 
-## 1. Results:
+**Status:** Parts 1-5 are complete. Section 6 (reproduction steps) is being finalised.
+
+## 1. Results
+
 ### Evaluation protocol (`src/score.py`, covered by `tests/test_score.py`)
 - **Valid output:** a JSON object with exactly the key `entities`, a list of objects with exactly `text`
   (non-empty string) and `type` (PER/ORG/LOC). Text around the JSON, markdown fences or extra keys = invalid.
@@ -40,7 +43,7 @@ Llama 3.2 Community License.
 | **Overall (micro)** | **0.5077** | **0.4977** | **0.5026** | **[0.4739, 0.5302]** |
 
 Invalid outputs: 48 of 867 (5.54%), counted as "no entities" for that row: 16 not JSON, 32 with a type outside
-PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test. 
+PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test.
 
 ### Test results (867 human-labelled sentences, entity-level, normalised exact match)
 | System | PER F1 | ORG F1 | LOC F1 | Overall P | Overall R | Overall F1 (95% CI) | Invalid JSON |
@@ -58,9 +61,13 @@ Paired bootstrap (2,000 resamples of the test rows, 95% interval of the F1 diffe
 
 **The gain from fine-tuning is far larger than the noise. The effect of filtering is not distinguishable from noise.**
 The intervals measure test-sampling noise only. Each condition was trained once (seed 0).
+The ablation adapter is not published (the code and both datasets are).
 
-Cost (Tesla T4, batch 16, fp16): 59.48 tokens per Hindi test sentence, 45.39 answer tokens, 269.9 s for the whole test
-split (0.312 s per sentence), peak memory 3.22 GB.
+Ignoring entity type, the fine-tuned model's overall F1 is 0.8173, so about 2 points of the gap to a perfect
+score come from type confusions. It predicts 2,084 entities against 1,929 gold ones (it over-predicts).
+
+Cost (Tesla T4, batch 16, fp16, adapter not merged): 59.48 tokens per Hindi test sentence, 45.39 answer tokens,
+269.9 s for the whole test split (0.312 s per sentence), peak memory 3.22 GB.
 
 
 ### Error analysis (Part 4, item 5)
@@ -94,7 +101,7 @@ against the gold labels as published, so I did not change any of them.
 
 
 ## Model choice
-**Base model:** `meta-llama/Llama-3.2-1B-Instruct`, 1,235,814,400 parameters counted on the loaded model(model card states: 1.23B).
+**Base model:** `meta-llama/Llama-3.2-1B-Instruct`, 1,235,814,400 parameters counted on the loaded model (model card states: 1.23B).
 Licence: Llama 3.2 Community License (research use allowed).
 
 Candidates were compared on three things, in this order: fit with the GPU's numeric precision, Hindi
@@ -124,19 +131,34 @@ Colab Tesla T4 (15.6 GB, no bf16): fp16 autocast, fp32 LoRA weights, GradScaler.
 | Checkpoint choice | lowest validation loss (validation only), evaluated every 100 steps |
 | GPU time | 54.5 min for training plus validation, peak memory 9.18 GB |
 
-Validation loss fell from 0.2147 to 0.0577 per answer token (`outputs/runs/main/loss_curve.png`). This is
-agreement with machine labels, not an F1 gain; test results are in the Results section. The loss was still
-falling at the end of the epoch, so the model is probably under-trained.
+Rows longer than 512 tokens are dropped, which is why 30,000 rows give 936 steps rather than 938 (counts in
+`outputs/runs/main/run_info.json`). Validation loss fell from 0.2147 to 0.0577 per answer token
+(`outputs/runs/main/loss_curve.png`). This is agreement with machine labels, not an F1 gain; test results are
+in the Results section. The loss was still falling at the end of the epoch, so the model is probably under-trained.
 
 
 ## 2. Data decisions
+
+Source: `ai4bharat/naamapadam`, Hindi config. Train and validation labels are machine-projected through word
+alignment; the test split is human-labelled. The dataset card says 437 test rows, but the file has 867 (3 are
+empty); I use the file and score all 867.
+
+**How noisy are the machine labels?** On the 357 sentences that occur in both the machine-labelled validation
+split and the human-labelled test split, the machine labels score overall F1 0.77 against the human ones
+(ORG 0.70), 56% of those sentences have identical entity lists, and 44% differ. That is a ceiling worth keeping
+in mind for every number in this report.
+
+The cleaned data is published as
+[Mayank2803/hindi-ner-naamapadam-clean](https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean)
+(filtered `default` config and an `unfiltered_ablation` config).
 
 ### Entity definition (implemented in `src/ner_utils.py`, covered by `tests/test_ner_utils.py`)
 1. **Token cleaning:** remove U+200E, U+200F, U+2061, U+202A (the only invisible characters found in raw data),
    normalise to Unicode NFC, and strip edge whitespace. NFC only rewrites canonically equivalent text. It changes
    940 of 22.0M train tokens (908 rows) and 26 val tokens, and **0 test tokens**, so the test gold is identical to
    the raw data. ZWNJ/ZWJ are kept (legitimate in Devanagari). Tokens that become empty are dropped together with
-   their tags. Applied identically to train, val and test.
+   their tags. Applied identically to train, val and test. (NFC was added after finding that Qwen tokenizers
+   normalise text to NFC, which would have broken exact character matching.)
 2. **Sentence text** = cleaned tokens joined by a single space.
 3. **Entity text** = the entity's tokens joined by a single space (always a substring of the sentence).
 4. **BIO decoding (lenient):** an `I-X` continues the current entity only if that entity has type X,
@@ -144,7 +166,7 @@ falling at the end of the epoch, so the model is probably under-trained.
    human-labelled test set: train 0.39% of rows, val 0.42%, test 0.81%.)
 5. **Empty rows** (3 in test: rows 156, 272, 331) keep their position and output `{"entities": []}`.
 6. **JSON format:** `json.dumps(obj, ensure_ascii=False)`, key order `text`, `type`.
-7. **Scoring duplicates:** count-aware matching (to be implemented in the scorer).
+7. **Scoring duplicates:** count-aware matching (implemented in `src/score.py`).
 
 
 ### Training set construction (Step 12)
@@ -152,11 +174,13 @@ Code: `src/dataset_rules.py`, `src/build_dataset.py`. Counts: `outputs/dataset_s
 
 1. **Leak control uses sentences only.** Test labels are never read for building the data. Matching is exact
    and also after normalisation (NFC, letters and combining marks only, casefolded). The normalised check
-   found 61 more train rows and 7 more validation rows than exact matching.
+   found 61 more train rows and 7 more validation rows than exact matching. In total 81 train rows
+   (20 exact + 61 normalised) were removed for overlapping the test split.
 2. **Duplicates** are removed within each split (22,605 in train, first copy kept). Step 4 found zero label
-   conflicts among repeats.
-3. **Validation** excludes every sentence that is in test or in train (357 + 7 + 543 rows), is cleaned with
-   the same rules as train, and is sampled to 1,000 rows (seed 0) for fast checkpoint selection.
+   conflicts among repeats. The pool went from 985,787 to 963,101 train rows.
+3. **Validation** excludes every sentence that is in test or in train (357 + 7 + 543 rows; 5 further rows were
+   removed by the other pool rules), is cleaned with the same rules as train, and is sampled to 1,000 rows
+   (seed 0) for fast checkpoint selection. 994 of these fit in 512 tokens and were used.
 4. **Quality rules** were chosen from train evidence and from reading 8 examples per detector (Step 11).
    "Removed" counts credit the first rule that fires; "flagged alone" counts every hit.
 
@@ -174,6 +198,8 @@ Code: `src/dataset_rules.py`, `src/build_dataset.py`. Counts: `outputs/dataset_s
 | Q10 sentence under 50% Devanagari | 8,552 | 9,140 |
 | Q11 violation left by the honorific fix | 6 | n/a |
 
+   These removed 72,261 rows in total, leaving 890,840. Full rule text: `outputs/dataset_rules.md`.
+
 5. **Honorific fix:** a leading honorific (and a following ".") in a PER entity is retagged O. 72.9% of
    train PER entities already follow this convention (41,194 against 15,317). 11,839 rows changed.
 6. **Kept on purpose:** very long entities (6+ tokens). In the reading they were mixed, and filtering them
@@ -185,9 +211,13 @@ Code: `src/dataset_rules.py`, `src/build_dataset.py`. Counts: `outputs/dataset_s
    so most label noise is not removable by rules. The filtered set also has fewer entities per row
    (2.04 against 2.21), which the ablation cannot separate from label quality.
 
-_More decisions are added as the cleaning rules are built._
-
 ## 3. What did not work
+- **The data filtering did not measurably help.** Filtered against unfiltered 30k-row training gave +0.7 F1 points
+  (95% CI -0.5 to +2.0, includes zero). Most label noise is invisible to rules (about 10% of rows flagged, 44% of
+  audited sentences differ from human labels), and the filter also changed entities per row and sentence length.
+  One seed per condition, so seed variance is not measured.
+- **Prompting alone was not enough.** The few-shot baseline produced invalid output on 5.54% of sentences and was
+  weak on ORG (F1 0.39).
 - **Gemma-3-1b-it** has the cheapest Hindi tokens (28.3 per sentence) but used 93% of the fp16 range in a
   single forward pass on a T4 and generated 2x slower than Llama.
 - **Qwen3.5-0.8B** fell back to slow reference kernels, needed 11.9 GB at batch 4 and skipped 7 of 20 optimiser
@@ -195,15 +225,39 @@ _More decisions are added as the cleaning rules are built._
 - **Qwen2.5-1.5B-Instruct** works but needs 2.35x the tokens per training example.
 - **Qwen3-1.7B** was dropped before any GPU run: 2.032B parameters on the Hub (card says 1.7B) and an
   identical tokenizer to Qwen2.5.
+- **Noisy gold labels cap the score.** In my hand review of 40 random errors, 9 were wrong gold labels and 7 were
+  ambiguous, so part of the remaining error is not the model's fault. I did not change the test labels.
+- **Small planning slip:** I estimated 938 training steps and got 936, because rows longer than 512 tokens are dropped.
 - The probe's un-tuned generations used a prompt without the output schema, so they are not baseline numbers.
 - Full details: EXPERIMENT_LOG.md.
-- **The data filtering did not measurably help.** Filtered against unfiltered 30k-row training gave +0.7 F1 points (95% CI -0.5 to +2.0, includes zero). Most label noise is invisible to rules (about 10% of rows flagged, 44% of audited sentences differ from human labels), and the filter also changed entities per row and sentence length. One seed per condition, so seed variance is not measured.
 
 ## 4. Next steps (one more week / bigger GPU)
-_TBD_
+
+These are plans, not results.
+
+**With one more week (same free hardware):**
+1. Train 3 seeds per condition, so the filtering comparison has a real variance estimate instead of one run each.
+2. Hand-label 100 validation sentences to measure label noise directly instead of inferring it.
+3. Add hard negatives (generic nouns, festivals, abbreviations labelled outside) and extend the honorific rule to
+   prefixes such as "गांव" and "ईडी". These target the two largest error groups (spurious 45%, boundary 28%).
+4. Compare against an encoder token-classification baseline, to see whether generation is needed at all.
+
+**With a bigger GPU (A100 or similar):**
+1. Train on the full 890k filtered rows instead of 30k, in bf16. The loss was still falling after one epoch.
+2. Try a larger base model (3B-8B) and check whether the LOC/ORG confusions shrink.
+3. Merge the adapter for faster inference and re-measure the cost numbers.
 
 ## 5. Resources used
-See [RESOURCES.md](RESOURCES.md).
+- Data: `ai4bharat/naamapadam` (Mhaske et al., "Naamapadam: A Large-Scale Named Entity Annotated Data for Indic
+  Languages", ACL 2023).
+- Base model: `meta-llama/Llama-3.2-1B-Instruct` (Llama 3.2 Community License).
+- Method: LoRA (Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models", 2021).
+- Libraries: PyTorch, Hugging Face `transformers`, `peft`, `accelerate`, `datasets`, `huggingface_hub`.
+- Compute: Google Colab (Tesla T4, 15.6 GB). Logged in `outputs/gpu_ledger.md`.
+- **AI assistance:** I used Claude (Anthropic) as a coding and planning assistant throughout: step-by-step
+  design, code, tests and drafting of this report. I ran every script myself, every number in this report is
+  produced by code in this repo, and I read and judged the 40 sampled errors myself.
+- Full list: [RESOURCES.md](RESOURCES.md).
 
 ## 6. How to reproduce
-_TBD_
+_Being finalised: exact commands and a fresh-clone check._
