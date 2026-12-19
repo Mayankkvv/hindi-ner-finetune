@@ -152,6 +152,18 @@ Source: `ai4bharat/naamapadam`, Hindi config. Train and validation labels are ma
 alignment; the test split is human-labelled. The dataset card says 437 test rows, but the file has 867 (3 are
 empty); I use the file and score all 867.
 
+### Dataset card versus the data
+
+I checked the dataset card and the loading script against the downloaded files. What does not match:
+
+| Card or script says | The data shows |
+|---|---|
+| Test split of 437 rows | `hi_test.json` has **867** rows (the assessment brief also says 867); 3 have no entities |
+| Licence CC0 (card) | The loading script's header says **CC BY-NC 4.0**. I kept CC0 for my derived dataset because the card and the brief both say CC0, but anyone reusing it beyond this assessment should check the original source's terms |
+| Field names: card `words` / `ner`, loading script `tokens` / `ner_tags` | Raw files use `words` / `ner` with string tags such as `B-ORG`; the script renames the fields |
+
+Found by checking, and not mentioned on the card: broken BIO sequences in every split (0.39% of train rows, 0.42% of validation, and 0.81% of the human-labelled test split); 22,605 exact duplicate rows in train; and sentence overlap between splits (357 validation sentences also in test, 16 distinct train sentences exact in test, 559 shared by train and validation). All are handled as described below.
+
 **How noisy are the machine labels?** On the 357 sentences that occur in both the machine-labelled validation
 split and the human-labelled test split, the machine labels score overall F1 0.77 against the human ones
 (ORG 0.70), 56% of those sentences have identical entity lists, and 44% differ. That is a ceiling worth keeping
