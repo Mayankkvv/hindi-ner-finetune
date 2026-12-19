@@ -131,8 +131,8 @@ Colab Tesla T4 (15.6 GB, no bf16): fp16 autocast, fp32 LoRA weights, GradScaler.
 | Checkpoint choice | lowest validation loss (validation only), evaluated every 100 steps |
 | GPU time | 54.5 min for training plus validation, peak memory 9.18 GB |
 
-Rows longer than 512 tokens are dropped, which is why 30,000 rows give 936 steps rather than 938 (counts in
-`outputs/runs/main/run_info.json`). Validation loss fell from 0.2147 to 0.0577 per answer token
+50 of the 30,000 rows were longer than 512 tokens and were dropped (29,950 used), which is why there are 936
+optimizer steps rather than 938. Validation loss fell from 0.2147 to 0.0577 per answer token
 (`outputs/runs/main/loss_curve.png`). This is agreement with machine labels, not an F1 gain; test results are
 in the Results section. The loss was still falling at the end of the epoch, so the model is probably under-trained.
 
@@ -260,4 +260,67 @@ These are plans, not results.
 - Full list: [RESOURCES.md](RESOURCES.md).
 
 ## 6. How to reproduce
-_Being finalised: exact commands and a fresh-clone check._
+## 6. How to reproduce
+
+Everything is seeded (seed 0). Model and dataset versions are pinned: base model revision
+`9213176726f574b556790deb65791e0c5aa438b6`, dataset revision `79c2a1344cf30d17264b391d3566c50814276140`
+(both recorded in `outputs/runs/main/run_info.json`). GPU numerics can differ slightly between GPU types,
+and timings depend on the hardware.
+
+**0. Access.** Accept the Llama 3.2 licence on the `meta-llama/Llama-3.2-1B-Instruct` page and log in
+(`huggingface-cli login`, or a Colab secret named `HF_TOKEN`).
+
+**1. Setup** (CPU is enough for steps 1-3; steps 5-6 need a GPU and `requirements-gpu.txt`):
+
+    git clone https://github.com/Mayankkvv/hindi-ner-finetune
+    cd hindi-ner-finetune
+    python -m venv .venv
+    .venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+    pip install -r requirements.txt pytest
+
+**2. Data and gold labels:**
+
+    python -m src.download_data
+    python -m src.build_gold        # writes data/processed/test_gold.jsonl
+
+**3. Check the reported numbers without a GPU** (re-scores the committed raw outputs; seeded bootstrap,
+so the score files are reproduced exactly):
+
+    python -m pytest -q             # 89 tests
+    python -m src.score --pred outputs/predictions/main/raw_test.jsonl --name finetuned_main --baseline outputs/baseline/test_few_shot.jsonl
+    python -m src.score --pred outputs/predictions/ablation_unfiltered/raw_test.jsonl --name ablation_unfiltered
+    python -m src.score --pred outputs/predictions/main/raw_test.jsonl --name main_vs_unfiltered --baseline outputs/predictions/ablation_unfiltered/raw_test.jsonl
+    python -m src.score --pred outputs/baseline/test_few_shot.jsonl --name baseline_strict
+    python -m src.score --pred predictions.jsonl --name final   # F1 0.7974
+
+**4. Rebuild the training data** (optional: training downloads the published dataset at the pinned
+revision; the SHA-256 of the file used for training is in `run_info.json`). Needs the full raw download
+and takes a while:
+
+    python -m src.build_dataset     # defaults: 30,000 train rows, 1,000 validation rows, seed 0
+
+**5. Baseline** (GPU, few-shot prompt v1; writes `outputs/baseline/`):
+
+    python -m src.baseline
+
+**6. Fine-tune** (GPU; about 55 minutes on a Colab T4; the default checkpoint folder is `/content/checkpoints`,
+change it with `--ckpt-dir` elsewhere; `--no-hub-push` stops it pushing to the Hub):
+
+    python -m src.train_lora --run-name main --train-file train --no-hub-push
+    python -m src.train_lora --run-name ablation_unfiltered --train-file train_unfiltered --no-hub-push
+
+**7. Predict with the published adapter** (GPU; greedy decoding, batch 16, prints the cost numbers):
+
+    python -m src.predict --adapter Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA --name main_repro
+
+Pass a local adapter folder to `--adapter` to evaluate your own training run. The ablation adapter is not
+published; retrain it with the second command in step 6, or re-score its committed predictions in step 3.
+
+**8. Final predictions, error analysis and the manual review tally:**
+
+    python -m src.make_predictions --raw outputs/predictions/main/raw_test.jsonl
+    python -m src.error_analysis
+    python -m src.review_tally      # reads my hand-filled outputs/error_sample.md
+
+Expected overall F1 (95% CI): baseline 0.5026 (0.4739-0.5302), fine-tuned 0.7974 (0.7759-0.8176),
+unfiltered ablation 0.7903 (0.7668-0.8113).

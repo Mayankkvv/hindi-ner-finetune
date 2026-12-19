@@ -368,3 +368,17 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
   and the code/data are public).
 - Not yet done: an end-to-end run of the published adapter from a fresh clone
   (planned for the final reproduction check).
+
+  ## Step 18: README report
+
+- Added data decisions, what did not work, next steps, resources and AI-tool
+  disclosure, resume link and "Built with Llama" line.
+- Filled the remaining blanks (dropped-row count, token figures, ledger).
+- Not yet done: exact reproduction commands and a fresh-clone run (Step 19).
+
+## Step 19: reproduction check
+
+- Fresh clone, CPU only: 89 tests passed; re-scored all committed outputs;
+  score files reproduced (git status clean / differences: ____).
+- Colab T4, published adapter: raw_test.jsonl IDENTICAL / F1 ____ (committed: 0.7974).
+- Main run dropped 50 of 30,000 train rows (>512 tokens): 29,950 used, 936 steps.
