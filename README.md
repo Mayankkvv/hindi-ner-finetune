@@ -5,7 +5,7 @@ Fine-tune a small open model (<2B params) to extract PER / ORG / LOC entities
 from Hindi sentences as JSON, starting from noisy machine-labelled data
 (`ai4bharat/naamapadam`, config `hi`).
 
-**Resume:** https://drive.google.com/file/d/1p0x4YhfYvmx4KcYRal7Pl2JfDzcUfmxz/view?usp=sharing
+**Resume:** https://drive.google.com/file/d/1MvmyGZDnE56LITdewWTkZIn_IjSruN-b/view?usp=drive_link
 
 **Built with Llama.** This project fine-tunes `meta-llama/Llama-3.2-1B-Instruct` under the
 Llama 3.2 Community License.
@@ -51,6 +51,15 @@ PER/ORG/LOC. Prompt variant chosen on a validation dev set, never on test.
 | Baseline (Llama-3.2-1B-Instruct, 6-shot) | 0.6031 | 0.3856 | 0.4925 | 0.5077 | 0.4977 | 0.5026 (0.4739-0.5302) | 5.54% |
 | **Fine-tuned (LoRA, filtered 30k)** | **0.8459** | **0.7297** | **0.7933** | 0.7678 | 0.8294 | **0.7974 (0.7759-0.8176)** | 0.00% |
 | Ablation: LoRA, unfiltered 30k | 0.8385 | 0.7287 | 0.7825 | 0.7589 | 0.8243 | 0.7903 (0.7668-0.8113) | 0.00% |
+
+Fine-tuned model, per type (95% bootstrap CI on F1):
+
+| Type | Precision | Recall | F1 | F1 95% CI |
+|---|---:|---:|---:|---|
+| PER | 0.8092 | 0.8861 | 0.8459 | [0.8144, 0.8751] |
+| ORG | 0.6923 | 0.7714 | 0.7297 | [0.6936, 0.7628] |
+| LOC | 0.7808 | 0.8062 | 0.7933 | [0.7558, 0.8274] |
+| **Overall (micro)** | **0.7678** | **0.8294** | **0.7974** | **[0.7759, 0.8176]** |
 
 Paired bootstrap (2,000 resamples of the test rows, 95% interval of the F1 difference):
 
@@ -148,9 +157,26 @@ split and the human-labelled test split, the machine labels score overall F1 0.7
 (ORG 0.70), 56% of those sentences have identical entity lists, and 44% differ. That is a ceiling worth keeping
 in mind for every number in this report.
 
+### Kinds of label error in the machine labels (examples)
+
+Found by running one detector per kind over train and reading 8 examples each (all in `outputs/noise_examples.md`, counts in `outputs/noise_analysis.json`). Entities are shown as `[tokens]TYPE`, exactly as labelled. Row numbers are train rows.
+
+| Kind | Train row | Labels as given | What is wrong |
+|---|---|---|---|
+| Function words glued to entities | 207846 | `[इन्फैंट्री ब्रिगेड और]ORG [जम्मू - कश्मीर]LOC [में राष्ट्रीय]ORG रायफल बटालियन` | "और" (and) is glued to the end of one entity and "में" (in) to the start of the next; "रायफल बटालियन" is left outside the Rashtriya Rifles battalion |
+| Entity swallows a whole clause | 256218 | `[मानहानि विरोधी लीग के अध्यक्ष इब्राहीम फोक्समन ने की उस आज्ञा की तुलना]ORG` | A full clause ("the Anti-Defamation League's president Abraham Foxman compared that order") is one ORG; the real entities are the league and the person |
+| Wrong type on a fragment | 514053 | `[मानव संसाधन विकास मंत्रालय जम्मू - कश्मीर छात्र विनिमय कार्यक्रम मैत्री यात्रा संपन्न हुआ]PER` | A headline fragment ("... Maitri Yatra concluded") is tagged as a person |
+| Place or noun tagged as a person | 636686 | `[दिल्ली के]PER [रानी झांसी रोड]LOC [पर अनाज]PER मंडी` | "दिल्ली के" (of Delhi) and "पर अनाज" (on grain) are tagged PER, with the postposition inside the span |
+| Split names | 592403 | `[शिवाजी]PER पार्क चौपाटी , [बड़ा]LOC [मस्जिद बांद्रा]LOC` | "Shivaji Park Chowpatty" gets only its first word, as a person; "Bada Masjid Bandra" is cut into two adjacent places |
+| Punctuation inside spans | 93767, 68076 | `[आईएएस ) ,]ORG [भारतीय विदेश सेवा (]ORG` ; `[शॉन मार्श ,]PER` | Brackets, commas and "और" (and) are part of the entity spans |
+
+The quality rules below target these structural kinds (broken tag sequences, adjacent same-type spans, spans starting or ending with function words or punctuation). Wrong-type labels on a well-formed span are mostly invisible to them, which is why 44% of audited sentences still differ from the human labels after filtering.
+
 The cleaned data is published as
 [Mayank2803/hindi-ner-naamapadam-clean](https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean)
 (filtered `default` config and an `unfiltered_ablation` config).
+
+
 
 ### Entity definition (implemented in `src/ner_utils.py`, covered by `tests/test_ner_utils.py`)
 1. **Token cleaning:** remove U+200E, U+200F, U+2061, U+202A (the only invisible characters found in raw data),

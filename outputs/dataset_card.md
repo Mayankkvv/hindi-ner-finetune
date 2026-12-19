@@ -167,3 +167,4 @@ python -m src.build_dataset --n-train 30000 --n-val 1000 --seed 0
 
 Source data: Mhaske et al., "Naamapadam: A Large-Scale Named Entity Annotated Data for Indic Languages", ACL 2023
 (ai4bharat/naamapadam, CC0).
+Licence note: the source dataset card says CC0, but the source's loading script header says CC BY-NC 4.0. I kept CC0 following the card and the assessment brief; check the original terms before reusing this data beyond this assessment.
