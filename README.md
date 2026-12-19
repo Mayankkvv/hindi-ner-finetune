@@ -170,7 +170,7 @@ Found by running one detector per kind over train and reading 8 examples each (a
 | Split names | 592403 | `[शिवाजी]PER पार्क चौपाटी , [बड़ा]LOC [मस्जिद बांद्रा]LOC` | "Shivaji Park Chowpatty" gets only its first word, as a person; "Bada Masjid Bandra" is cut into two adjacent places |
 | Punctuation inside spans | 93767, 68076 | `[आईएएस ) ,]ORG [भारतीय विदेश सेवा (]ORG` ; `[शॉन मार्श ,]PER` | Brackets, commas and "और" (and) are part of the entity spans |
 
-The quality rules below target these structural kinds (broken tag sequences, adjacent same-type spans, spans starting or ending with function words or punctuation). Wrong-type labels on a well-formed span are mostly invisible to them, which is why 44% of audited sentences still differ from the human labels after filtering.
+The quality rules below target these structural kinds (broken tag sequences, adjacent same-type spans, spans starting or ending with function words or punctuation). Wrong-type labels on a well-formed span are mostly invisible to them, which is why 44% of audited sentences still differ from the human labels after filtering.  
 
 The cleaned data is published as
 [Mayank2803/hindi-ner-naamapadam-clean](https://huggingface.co/datasets/Mayank2803/hindi-ner-naamapadam-clean)
@@ -285,7 +285,7 @@ These are plans, not results.
   produced by code in this repo, and I read and judged the 40 sampled errors myself.
 - Full list: [RESOURCES.md](RESOURCES.md).
 
-## 6. How to reproduce
+
 ## 6. How to reproduce
 
 Everything is seeded (seed 0). Model and dataset versions are pinned: base model revision
