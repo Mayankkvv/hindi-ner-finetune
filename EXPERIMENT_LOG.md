@@ -11,8 +11,8 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 ## Step 2: Raw data download and dataset-card check
 - Downloaded hi_IndicNER_v1.0.zip directly via huggingface_hub, pinned to the repo commit in
   outputs/data_source.json (load_dataset() not used: repo uses a loading script).
-- Row counts found: train = ____, val = ____, test = ____ (card says test = 437, PDF says 867).
-- Raw keys found: ____ (card says words/ner; loading script renames to tokens/ner_tags).
+- Row counts found: train = 985,787, val = 13,460, test = 867 (card says test = 437, PDF says 867).
+- Raw keys found: words, ner (card says words/ner; loading script renames to tokens/ner_tags).
 - RESOLVED in Step 3: the raw files store tags as STRINGS (e.g. 'B-PER'), not integers, so
   the card's integer example and the loading script's ClassLabel order are irrelevant when
   reading the raw files directly. My earlier worry about an ORG/LOC swap was wrong.
@@ -290,7 +290,7 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 
 
 ## Step 14: LoRA fine-tune, main run (src/prompts.py, src/ft_data.py, src/train_lora.py -> outputs/runs/main/)
-- Base model meta-llama/Llama-3.2-1B-Instruct. Data: published dataset commit 79c2a1344cf30d17264b391d3566c50814276140, train.jsonl (30,000 rows; ____ dropped for exceeding 512 tokens), validation.jsonl (1,000 rows). The test split is never read by the training script.
+- Base model meta-llama/Llama-3.2-1B-Instruct. Data: published dataset commit 79c2a1344cf30d17264b391d3566c50814276140, train.jsonl (30,000 rows; 50 dropped for exceeding 512 tokens, 29,950 used), validation.jsonl (1,000 rows). The test split is never read by the training script.
 - Prompt ft-v1 (short system prompt, built by build_ft_messages for both training and inference). Loss only on the
   answer tokens plus <|eot_id|>; prompt and answer tokenised separately so the boundary matches inference.
 - LoRA r=16, alpha=32, dropout 0.05 on q,k,v,o,gate,up,down. 1 epoch, micro-batch 4 x 8 accumulation = effective 32,
@@ -313,7 +313,7 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 - Predictions generated from the adapters on the Hub (main: Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA/best_checkpoint).
   Greedy, fp16 autocast, batch 16, adapter not merged, 864 sentences sent to the model, 3 empty rows answered by rule.
 - Main adapter: 269.9 s over the test split (0.312 s/sentence), peak 3.22 GB, 0 outputs hit the token limit, 0.0% invalid
-  by the quick view. Tokens per Hindi test sentence (mean) ____, mean answer tokens ____.
+  by the quick view. Tokens per Hindi test sentence (mean) 59.48, mean answer tokens 45.39.
 - Ablation (identical command, seed and validation set; only the training file changed, train_unfiltered):
   934 optimizer steps, 29,867 rows used (133 dropped as longer than 512 tokens), 0 skipped steps, validation loss
   0.2147 -> 0.05967 (best at step 934), 2,959.4 s loop (378.6 s validation), peak 9.36 GB. Inference 277.3 s, 0.0% invalid.
@@ -378,7 +378,15 @@ Newest entries at the bottom. For each entry: what I tried, what happened, what 
 
 ## Step 19: reproduction check
 
-- Fresh clone, CPU only: 89 tests passed; re-scored all committed outputs;
-  score files reproduced (git status clean / differences: ____).
-- Colab T4, published adapter: raw_test.jsonl IDENTICAL / F1 ____ (committed: 0.7974).
+- Fresh clone on Windows, CPU only: 89 tests passed; re-scored every committed
+  raw output. All printed scores and confidence intervals identical to the
+  report. The regenerated score JSON files differ only in the download
+  timestamp and in Windows path separators (backslashes).
+- First re-run of the ablation score omitted --baseline, so its paired block was
+  missing; re-run with the flag matched. README command corrected.
+- Colab T4, published adapter Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA, loaded
+  fresh from the Hub: overall F1 0.7974, PER 0.8459, ORG 0.7297, LOC 0.7933,
+  0% invalid, 270.3 s for 864 sentences, peak 3.22 GB. Identical to committed.
+- First Colab attempt failed with 401 on the gated base model because the
+  notebook had no HF token; fixed by enabling the secret for the notebook.
 - Main run dropped 50 of 30,000 train rows (>512 tokens): 29,950 used, 936 steps.

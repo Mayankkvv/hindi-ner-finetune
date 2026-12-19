@@ -14,7 +14,7 @@ Llama 3.2 Community License.
 - **Model adapter:** https://huggingface.co/Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA (LoRA on Llama-3.2-1B-Instruct, built with Llama)
 - **Predictions:** `predictions.jsonl` (867 lines, one per test row, in test order)
 
-**Status:** Parts 1-5 are complete. Section 6 (reproduction steps) is being finalised.
+**Status:** complete. Reproduction checked from a fresh clone (CPU re-scoring of all committed outputs) and on a Colab T4 with the published adapter (overall F1 0.7974, identical).
 
 ## 1. Results
 
@@ -288,7 +288,7 @@ so the score files are reproduced exactly):
 
     python -m pytest -q             # 89 tests
     python -m src.score --pred outputs/predictions/main/raw_test.jsonl --name finetuned_main --baseline outputs/baseline/test_few_shot.jsonl
-    python -m src.score --pred outputs/predictions/ablation_unfiltered/raw_test.jsonl --name ablation_unfiltered
+    python -m src.score --pred outputs/predictions/ablation_unfiltered/raw_test.jsonl --name ablation_unfiltered --baseline outputs/baseline/test_few_shot.jsonl
     python -m src.score --pred outputs/predictions/main/raw_test.jsonl --name main_vs_unfiltered --baseline outputs/predictions/ablation_unfiltered/raw_test.jsonl
     python -m src.score --pred outputs/baseline/test_few_shot.jsonl --name baseline_strict
     python -m src.score --pred predictions.jsonl --name final   # F1 0.7974
